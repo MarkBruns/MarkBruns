@@ -1,2239 +1,1223 @@
-***The best way to catch up is my CURRENT thinking captured in [the daily journal](https://markbruns.github.io/Journal.html) ... OR my [microblogging on X](https://x.com/MarkBruns) ... OR my [Gist of Gists](https://gist.github.com/MarkBruns/4b3290aaff421f167b8e47ee59c7b25b)***  
+***The best way to catch up is my CURRENT thinking ... MIGHT BE captured in my [MZB.me](https://markbruns.github.io/) gratitude book.***
 
-*My plan is to update this page on a roughly monthly basis ... this plan currently NEEDS refactoring in order to be ready for September.*
+***I need to do a better job of [microblogging on X](https://x.com/MarkBruns) ... OR maintaining my [Gist of Gists](https://gist.github.com/MarkBruns/4b3290aaff421f167b8e47ee59c7b25b), or skills templates for multi-agent harness engineering.***  
 
-# **Personal Manifesto**
+---
 
-I am committed to working at being more religiously be grateful and in a constant state of prayerful adoration of the Holy Triune God as I building my life with fierce discipline. 
-
-This manifesto reflects that commitment. I need to work hard and harder at improving every moment, and turning side hustles into lasting capital and career growth. Gratitude drives me to exercise my freedoms fully. I see others’ wins as roadmaps, not threats. Rock bottom is simply a signal to change course. Freedom is forged through self-reliance, removing failure modes, and real-world learning that classroom division can never provide. Reliable independence comes through discipline, focused attention on revising, rebuilding, refactoring and polishing preparations, one action at a time. This does NOT happen through tolerance of excuses and excuse-makers, which is exactly what most of the current practice of the wimpy, wishy-washy, irrelevant Christian church actually is, ie nothing but a building with a sound system for irrelevant scripture-absent lessons, empty sermonizing and dreadfully unjoyous music that is not especially worthy of serious celebration of a Holy Triune God. 
-
-The Church might be DEAD. If it is actually *alive*, it really needs to **MOVE** into the daily workflow and daily lifestyles of Christians. 
-
-I am *disappointed* with limp, ineffective, ultra-passive defenses of **Christian focus** ***on loving God above all else, loving others as we love ourselves.***  I see no reason to be involved in WEAKNESS -- you could even say that [my tolerance of bitch-ass low-agency whiners is almost gone](https://youtu.be/qZTagZ0R53M?si=bJ9NYA-oLFXi4Skq) or that I find now find Nature or AI more capable of intelligent inspiring thought than most old excusemakers, although the pathetic hysterical whining does provide entertainment. 
-
-As I have gotten older, it has been made painfully apparent to me that I need ditch people who are committed to nostalgia and living in the past, just I find that I need to ditch people motivated by fear, such as fear of prison or fear of significant political change. The NEW success of others inspires me and informs my appreciation for what actually was great about the past (ie *it's really not all that much, but ...* ). It is too bad but I am compelled to give up on people who are threatened by new success. I have no tolerance or resources left for manipulators, whiners, or those who divide and indoctrinate. Success demands embracing hardship, failure, and recovery through autodidactic effort validated by reality. 
-
-I have choosen disciplined, hyper-austere self-reliance and asceticism as my path to freedom -- I no longer really ***need*** anything that any human business has to offer; my solution is that *I'll get by without it*. This also applies to humans, BUT I still love humans as I love myself and I would certainly offer anything that I had and someone needed, if I believed that they represented the highest and best use of what I have.  I am committed to open source and freely sharing all of my content without charge, because maybe somebody else can use it. The prayerful nature of my lifestyle drives how ***mind*** my investments, business, daily life. Lives are not so much about what we DO as much as they are about what we ***invest*** in. I have to *invest* relentlessly in myself—capital, my skills, my connections, my intelligence gathering capability—while using every moment with intention. I spend a lot of time looking at things like pre-print research or ideas for new enterprises or what people are creating with new technologies, like those from the AI realm. 
-
-Success is simple, but necessarily HARD and incredibly difficult intellectually and emotionally. This is because real success comes only ***through*** failure and the pain of recovery from focused re-building and the autodidactic ideation, refactoring, simplification. 
-Success is simple enough to write about, but doing it is HARD, SCARY and certain to involve pain. We can grow ONLY through rebuildin after failure and applying relentless discipline of finding even better opportunities, seeing the world through others' eyes, making new acquaintances and being grateful for the success of others. 
-
-My mission therefore is radical personal independence and more freedom from addictions to comfort. I ignore identities and politics until they are forced upon me, and I reject blame-shifting, historical revisionism or engineered divison and suicidal empathy. Focusing on better **minding** my own BUSINESS ***and investments*** has always come through relentlessly building the [mental mindset that grows out of side-hustles](https://x.com/grok/status/2045593477820432548). This side-hustle mindset is definitive because it is about taking greater risks, building different skills, deploying capital and especially the skill of going outside one's comfort zone to find new genuine connections. 
+*My daily life is roughly defined by my prison/jail ministry and martial arts lifestyle ... I have found that planning and implementing the plan helps keep me healthier. The following gives you an idea of what this means ... my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world ... this plan currently NEEDS refactoring in order to be usable, but this offers a rough idea of kind of I am working on in my PARA system.*
 
 --- 
 
-# **How Does A Disciple of Christ Behave As A Better Citizen?**
+# LOOKING FORWARD To The Best Fifty-Two Weeks In The History of Fifty-Two Week Periods
 
-*To examine this question and what it means in DETAILS of a practical life, I am developing a list [100 Practical Applications of The Principles of Christian Citizenships](#100-practical-applications-of-the-principles-of-christian-citizenship) and a daily devotional training curriculum of [200 modules, Phase 0 thru Phase 4](#make-citizenship-great-again)*
+***Planning the lifestyle, then living and improving the plan.***  Plans are always imperfect, but the whole point of planning is not the document, but the process of implementing, refactoring, revising and changing the plan ... the POINT of a plan is to have a starting roadmap to work from, while realizing that as soon as *the battle* starts, the plan will need to be completely overhauled and adjusted, because new OPPORTUNITIES will arise.  
 
-**Man is born for contention.** From the womb, the drive to strive pulses through our veins, a divine spark demanding outlet in sparring of body and mind. Without it, societies soften and decay. [Proverbs 27:17](https://www.bibleref.com/Proverbs/27/Proverbs-27-17.html) reminds us that iron sharpens iron; so too do men sharpen one another through honest clash.
+The MOST IMPORTANT part of planning is **gratitude discipline** which is ALWAYS, ALWAYS, ALWAYS realizing that the situation is far better than one hoped for, although almost certainly not exactly what one hoped for, ie the plan will NEED TO BE adjusted -- that's the REASON for why planning and preparation are key.
 
-**Aggression, rightly ordered, propels human existence forward.** Markets reward the bold competitor, sports forge character, and open debates expose truth. To deny this hardwired nature is to invite pathology, where aggression turns inward or finds perverse expression in passive spectatorship.
 
-***It is too much to hope for absolute imitation of the perfection of Christ***. We were not created to be a duplicate of Christ, but **perhaps we can emulate [Peter in his willingness to fully embrace and live the way of the cross](https://en.wikipedia.org/wiki/Crucifixion_of_Saint_Peter_(Caravaggio))**. This is where the philosophy of ventures like Real American Freestyle Wrestling proves its worth. Humans are drawn to fights, competition, and combat — but only when the action is unscripted, raw, and real. Such contests deliver lessons directly applicable to real lives and real situations. 
+## A Jesus-First Martial Arts and Bible Study Curriculum for an Outdoor, Drop-In Group
 
-In a world overflowing with fake AI slop and fantasy realms, genuine rivalries emerge, sparking vigorous debate on training, diet, mindset, and spirit. Far from destroying, this controversy revitalizes. For controversy creates cashflow, as the promoters of old knew well. Real stakes draw real attention and real investment. Fake drama fades before the authentic struggle, which offers lessons applicable to life itself. This is the path to cultural and economic renewal.
+*Free. Peer-led. No ranks. No branding. To God be the glory.*
 
-**Discipline becomes freedom**, through the process of being forged in difficulty  ... we do HARD things because freedom that is given is never respected in the way that freedom is earned through disciplined, determined struggle to build, develop, create things and to compete. One builds resilience, DAILY, hourly, by each moment ... for enduring hard times, but most importantly for seizing and exploiting opportunity. As the athlete trains his body, so must the citizen exercise the muscle of discipline for build his intellect and caring for his soul. [1 Corinthians 9:24-27](https://www.bibleref.com/1-Corinthians/9/1-Corinthians-9-24.html) calls us to run the race with purpose, to ***master ourselves.***
-
-**Live simply. Imitate Christ,** who faced the ultimate contest without excess or evasion. In sparring without malice, in competition that elevates, we follow His example of purposeful living amid opposition. [Ephesians 5:1](https://www.bibleref.com/Ephesians/5/Ephesians-5-1.html)
-
-**Optimize cynicism**. Question all claims, test every spirit, yet accept minimal government that interferes least with free contention. Overweening authority stifles the sparring that strengthens a people. The wise man examines all things, as did the Bereans. [Acts 17:11](https://www.bibleref.com/Acts/17/Acts-17-11.html)
-
-**Make citizenship great again.** Engage actively through efficiency improving efforts, eg improving/overhauling the USPTO system to make innovative knowledge wealth a bigger factor in driving economic growth.  Engage in contentious debate RATHER than following the news. Sharpen the intellect by sparring with other citizens competing with legitimate virtue and vision RATHER than regurgitating virtue signalling or stupid talking points of the day. Passive subjects breed tyranny; sparring by intellectual knowledge-forging citizens helps to lay foundations for republics that endure.
-
-Open source. SHARE the hard-won insights from your contests freely. Generosity multiplies strength, as the open hand reaps abundance. Hoarding knowledge weakens the whole; broadcasting it builds resilient communities. [2 Corinthians 9:6](https://www.bibleref.com/2-Corinthians/9/2-Corinthians-9-6.html)
-
-In the end, human advancement demands we embrace sparring as essential. Through disciplined aggression, real controversy, and open exchange, we honor our nature and our Creator. Let the contests begin, for in them lies our path to excellence.
-
-## Preamble To My Personal Constitution 
-
-1) **Gratitude as Foundation.** Gratitude is the most essential practice of human existence. I have lived a spectacular life—not through my own efforts, nor through the efforts of my family, but through pure blessing. No human being earns a spectacular life; we receive it. The awareness that I cannot possibly be grateful enough is itself the greatest gift. I am simply, flat-out LUCKY, and I am not alone in this blessing. Human beings, individually and collectively, take far too much for granted and fail to live lives saturated with gratitude and appreciation for the blessings all around us.
-
-2) **Created as Originals.** We are created to be *originals*, not duplicates or copies of others. This does not mean we should fail to appreciate differences, but we must never worship other human beings. I was born with this blessing—it requires no discipline to acquire; it is purely good fortune. I have never found lasting satisfaction in copying anyone else, despite being surrounded by worthy examples. Each of us was created to be UNIQUELY ourselves. We are not made to imitate but to explore what we were designed to become. With profound humility, I acknowledge that discovering what "being me" truly means requires walking with the Lord. My path, therefore, is not about following any crowd, attending church out of obligation, or doing something merely because everyone else does.
-
-3) **Material Emptiness.** I find no meaning whatsoever in material things—very little when I was younger, and now, after bearing the burden of maintaining possessions, my desire for them is less than none. Soon I will be entirely free of these distractions. Being a minimalist does not mean I fail to appreciate food, shelter, or utilities—these are blessings to be grateful for. But I find no meaning in ownership or accumulation. Material things are a BURDEN: something I am obligated to care for, only rarely and fleetingly a blessing.
-
-4) **Structural Over Personal.** In social matters, I am a structuralist—focused not on myself but detached so as to attend to the *good of the order*. I detest concern for my feelings or another individual's feelings when it comes to relationships. I am apersonal; I detest ego-driven manipulations. I care about the structure of relationships rather than my feelings or individual interactions. This means personal relationships do not "stick" for me. Individual relationship dynamics have often proven to be distractions from my path. This includes professional colleagues, friends, and family. I do not mean that I do not love my family, but I have found that I must focus on the overall goal rather than worry about feelings. I must walk my own path, and the path with my Lord generally leaves little room for concern about whether family, friends, or colleagues *like* me.
-
-5) **The Creator's Infinitude.** Everything about our Universe is exponentially greater than everything humans are capable of understanding. Moreover, I believe this one Universe—all that humans can begin to contemplate—is an infinitesimally small fraction of all different universes our Creator can create. Accordingly, my personal agenda from now on is to try to focus much more on paying even more attention, rather than just doing things or being an active busybody, to minimize my footprint, to first do no harm, and to maintain gratitude and appreciation for all blessings received. The proof of the Creator's existence is entirely ontological and philosophical, a matter of definition of terms, not faith, see item 10. My only doubt concerns the anthropomorphic conception of the Creator—no human being can begin to understand the Creator or His many mansions. The anthropocentric language humans use to tell stories of God is driven entirely by human limitations. The weakness in contemplating the Creator's reality lies entirely in the limits of human consciousness, imagination, and expression. I use the traditional language of Christian tradition because nothing has shaped my consciousness more—but though the language is insufficient, it remains the best approximation of Reality available to me. I must respect the language of all my elders, even knowing with certainty that all elders are imperfect mortals doing their best, neither God nor anything like a supernatural god.
-
-6) **Intentional Discovery Through Humility.** Living intentionally is the process of discovering the Creator's will through prayer, contemplation, and above all, **humility**. Not only am I not God—though that acknowledgment must come first—I must also recognize that I do not truly know who I am, why I exist, or what should be important in my life. It is abundantly clear that other humans, and the mass of humanity in total, are either completely wrong or woefully misguided regarding life's purpose.
-
-7) **Submission as Blessing.** Some see **submission** as a duty, when in reality it is the most profound, exquisite blessing—to be free of one's ego and actually able to walk with the Lord rather than chart one's own course. One must truly understand why the ability to meet one's most basic needs is so much better than the alternative of power, fame, fortune, and the need to feed one's ego. Finding the discipline to appreciate the ability to **submit** to the Lord is the most profound blessing any human can possess. The discipline of submission—rather than, or more correctly over and above, the discipline to impose one's will on one's surroundings—is the root of all freedom.
-
-8) **Detachment as Liberation.** The discipline of aggressive **detachment**—overcoming attachment—allows one to experience the most sublime beauty and perfect peace of the eternities. To BE WITH GOD, to be in communion with one's Creator, requires a consciousness capable of releasing the burden of all things and all entanglements. This begins with forgiveness of others and oneself, but detachment builds upon that foundation. The ability to detach from all things, all relationships, all possessions, all desires is the root of spiritual freedom. Though I cannot know with certainty, it seems that one of the first and most necessary tasks of heaven is for every soul to love the Creator with infinite love, desiring nothing more than to spend eternities contemplating the perfection of detachment and the beauty of pure forgiveness.
-
-9) **Solitude and Emptiness.** As fasting's importance lies not merely in self-control and appetite optimization but in the appreciation of fullness that can only be experienced from emptiness, most of the great gains in human experience arise from what comes after excesses are removed. When one is able to bask in **solitude** and ponder the essential core of what matters, true insight becomes possible.
-
-10) **God Is Creative Love.** The most creative, eternally unfolding love **IS** God—the definition of the word "God" means **LOVE**. The most divine form of love: "***I AM*** becoming everything ***I AM***"—Yahweh—LOVE of an eternal, self-existent, and unchanging nature. Beyond the human experience of growth, spiritual transformation, and fulfilling potential lies alignment with God's creative being, manifesting God's eternal character through developing selves, experiencing God's sufficiency and promises. There are scriptural echoes in Exodus 3:14-15, Malachi 3:6, Jeremiah 32:27, and other places—including our own lives. God IS, ***by definition*** and NOT BY ANYONE'S BELIEF, the most original, most profoundly creative LOVE. Genesis 1:1 opens Scripture with this operational DEFINITION of exactly what the word "God" means. We must BEGIN our understanding of God by contemplating the PUREST, truest, most eternal LOVE of eternal CREATION—the reason we were ever allowed to exist. God **is** LOVE—not a sappy human *likey* form of love, but a *love supreme*, in the parlance of Coltrane's saxophone: something beyond human expression, yet reflected in the most beautiful things humans have ever done. The greatest expression of CREATIVE love is the ability to **trust** completely in the Lord's plan for one's life—especially when one cannot be certain what that plan is. The way to exercise pure, true, creative love is to constantly seek first the purest, truest, most creative love of our CREATIVE Lord. Trusting in the Lord with all one's heart, might, mind, and being—never leaning on the crutch of simple, easy, false truths or giving in to the egotism of one's own understanding—is the root of all spiritual freedom. In all one's ways acknowledging Him, and He will make straight one's path to CREATIVE, eternal, everlasting joy.
-
 ---
-# 100 Practical Applications of The Principles of Christian Citizenship
-
-What follows are 100 practical applications—ways to live out the principles articulated in the Preamble. Each represents a distinct pathway, a summarized practical purpose that flows from these foundational commitments.
 
-## 1. The Uniqueness Imperative
+## 1. What this document is, and what it is not
 
-**I was not created to copy anyone else. I was created to be UNIQUELY me—but discovering what that means requires walking with the Lord, not following the crowd.**
+This is a full year of weekly sessions for a small group that meets outdoors, in all weather, and expects people to arrive and leave at will. It is written so that a person who has never been to a martial arts class, has never read the Bible seriously, and has no idea what anyone is talking about can walk up on any Saturday of the year and be genuinely included rather than politely tolerated.
 
-> *"I praise you, for I am fearfully and wonderfully made. Wonderful are your works; my soul knows it very well."*  
-> — [**Psalm 139:14**](https://www.bibleref.com/Psalms/139/Psalm-139-14.html)
+It is not a belt program. There are no stripes, no ranks, no attendance sheet, no graduation, and no test. Nothing in this document gives one person authority over another, and nothing in it makes one participant's presence more important than another's. The person who came for the first time last week is exactly as welcome as the person who has come for three years.
 
-I am not really about copying anyone else; I was created to be UNIQUELY me, but I don't claim to know what being me really is. With the most profound humility, I must claim that I have to walk with the Lord in order to find my own unique way. Of course, this means that my path is not generally going to be about following any crowd, going to church or doing something simply because it is what everyone else is doing. David recognized that God's creative work in each person is distinct and purposeful. No two souls are identical, and no one else can fulfill the calling God has placed on my life. To copy others is to reject the unique masterpiece God intended me to be. The crowd offers safety in numbers but poverty of purpose. The path with God is often solitary, often misunderstood, but it is the only path that leads to becoming who I was truly made to be. *"I praise you, for I am fearfully and wonderfully made."*
+It is also not a fighting program in the competitive sense. Most weeks are spent on balance, movement, structure, breathing, carrying, and restraint. Striking appears only as bag or pad work on a bag or pads, and only in the autumn, and never to the head. Live sparring does not appear in this document at all.
 
----
-
-## 2. The Revelation Principle
-
-**Meaning is not discovered by searching; it is SHOWN by the Lord. What gives life purpose is revealed, not invented.**
+Every week has five parts: a body-work assignment, a breath-work assignment, one idea to carry, one verse to sit with, and about five sentences of teaching for the person leading. The teaching is deliberately written out rather than summarized, because the aim of this document is that nobody has to improvise a lesson they do not feel ready to give.
 
-> *"Before I formed you in the womb I knew you, and before you were born I consecrated you."*  
-> — [**Jeremiah 1:5**](https://www.bibleref.com/Jeremiah/1/Jeremiah-1-5.html)
+One last thing before the details. This material assumes the leader is not a pastor and the participants are not students. It assumes a room full of ordinary people, some of whom are having a very bad year. Everything below is written to make those people comfortable enough to stay for an hour, and to come back next week if they want to.
 
-It is perhaps wrong to say that I have *found* what gives my life meaning; primarily the things that give my life meaning have been SHOWN to me by the Lord rather than something I have found on my own. This distinction matters profoundly. The self-help industry promises that meaning can be manufactured through goal-setting, vision boards, and positive thinking. But genuine purpose is not a human construction—it is a divine revelation. God knew me before I existed. He consecrated me—set me apart—before my first breath. My task is not to invent meaning but to receive it, not to create purpose but to discover what was already embedded in my design. This posture of receptivity requires humility that the modern world finds almost incomprehensible. We are taught to seize, to achieve, to make our own way. But the soul formed for eternity can only find its purpose from the One who formed it. *"Before I formed you in the womb I knew you."*
-
 ---
 
-## 3. The Humble Uncertainty
+## 2. How to read a week's entry
 
-**I don't claim to know what being me really is. Walking with the Lord is the only way to find my own unique way.**
+Every week is laid out the same way, so that a leader can open to any page and know where they are.
 
-> *"Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths."*  
-> — [**Proverbs 3:5-6**](https://www.bibleref.com/Proverbs/3/Proverbs-3-5.html)
+- **Body work.** What the group does with their bodies, and whether this is a *teach* week, a *repetition* week, a *capacity* week, or a *flow* week. These four words are explained in section 5.
+- **Breath practice.** A named breathing exercise, written out with actual counts, done as its own separate segment of the session. It is not a warm-up and not a cooldown; it is a class inside the class.
+- **Concept.** One idea, in a single sentence, for the week.
+- **Verse.** One passage from Scripture, quoted where it is short enough, cited where it is not.
+- **Teaching.** About five sentences to read aloud or paraphrase. It says what the idea means, why it matters to a person who is tired or afraid or new, and how it connects to what the body just did.
 
-With the most profound humility, I must claim that I have to walk with the Lord in order to find my own unique way. This admission feels like weakness in a culture that celebrates self-knowledge and self-actualization. "Know thyself," the ancient philosophers commanded. But what if the self is too deep, too mysterious, too entangled with eternal purposes to be known apart from its Creator? I do not fully understand myself. I cannot see around the corners of my own soul. My understanding is limited by my finitude, distorted by my fallen nature, and insufficient for the task of navigating eternity. But the Lord sees. He knows. He guides. To lean on my own understanding is to trust a flickering candle in a vast darkness. To trust the Lord is to follow the One who *is* light. The paths He makes straight are not always the paths I would have chosen—but they are the paths that lead home. *"Trust in the Lord with all your heart, and do not lean on your own understanding."*
+Read the teaching out loud if you want. Read it in your own words if you can. Either is fine. What is *not* fine is skipping it, because the five sentences are the actual lesson and the physical work is the illustration.
 
 ---
-
-## 4. The Anti-Conformity Calling
 
-**My path is not about following any crowd, going to church, or doing something simply because everyone else is doing it.**
+## 3. The whole person: four things we are actually training
 
-> *"For am I now seeking the approval of man, or of God? Or am I trying to please man? If I were still trying to please man, I would not be a servant of Christ."*  
-> — [**Galatians 1:10**](https://www.bibleref.com/Galatians/1/Galatians-1-10.html)
+A martial arts class that only trains the body produces a person who is stronger and still afraid. This curriculum is organized so that each session touches four dimensions of a person, and each week names which one it is leaning on.
 
-My path is not generally going to be about following any crowd, going to church or doing something simply because it is what everyone else is doing. This sounds like rebellion, but it is actually the deepest form of obedience. Paul understood that serving Christ and pleasing people are often mutually exclusive pursuits. The crowd has its own logic, its own momentum, its own destinations—and they are rarely God's destinations. Even religious crowds can miss the mark. Church attendance, ritual observance, social conformity to Christian culture—none of these are substitutes for the solitary walk with God. The prophets were rarely popular. Jesus was crucified by consensus. The saints throughout history have often stood alone against the tides of their time. To follow God is to be willing to be misunderstood, marginalized, and out of step with the age. The approval of man is a cheap currency; the approval of God is the only treasure that endures. *"If I were still trying to please man, I would not be a servant of Christ."*
-
----
+**The physical dimension** is the obvious one. Posture, balance, breath, grip, load, endurance, and the ability to get up off the ground. These are trainable in an hour and measurable in a season. They are also, for many men and women, the first experience in years of their body being useful rather than disappointing.
 
-## 5. The Material Emptiness
+**The mental and intellectual dimension** is attention. Learning the name of a thing, understanding why it works, and being able to describe it to someone else. A person who can explain why a low stance is more stable than a wide one has gained something no amount of drilling alone gives them. This is why the teaching sentences exist, and why the leader asks questions rather than only issuing instructions.
 
-**I don't find ANY meaning whatsoever in material things—NONE. Being a minimalist means recognizing that ownership is a burden, not a blessing.**
+**The emotional and psychological dimension** is what happens under mild pressure. Getting winded, being off balance, being corrected in front of others, being the least skilled person in the circle. These are small stresses, but they are real ones, and they arrive in a place where nobody is allowed to mock anybody. That combination — real stress plus guaranteed safety — is most of what this program is for. It is also the reason we do not tell people their trauma is being healed here; we simply provide the conditions and let time do its work.
 
-> *"Do not lay up for yourselves treasures on earth, where moth and rust destroy and where thieves break in and steal, but lay up for yourselves treasures in heaven."*  
-> — [**Matthew 6:19-20**](https://www.bibleref.com/Matthew/6/Matthew-6-19.html)
+**The spiritual dimension** is attention to God. One verse, read twice, sat with in silence, and answered with one sentence if a person wants to speak. Not a sermon, not a lecture, not a debate. The verse is the teacher and the leader is the person who keeps the room quiet long enough for it to be heard.
 
-I don't find ANY meaning whatsoever in material things ... NONE. Being a minimalist does not mean that I don't need to eat or that I don't appreciate shelter or utilities—of course, these things are blessings to be grateful for—but I do not find any meaning whatsoever in ownership or from the things I have accumulated. Material things are a BURDEN to me, something that I am obligated to take care of and only rarely a fleeting blessing. Jesus was explicit: earthly treasures are temporary, vulnerable, and ultimately worthless as sources of meaning. Moths devour, rust corrodes, thieves steal. Every possession requires maintenance, storage, insurance, attention. The more you own, the more owns you. Minimalism is not an aesthetic preference or a lifestyle trend—it is a spiritual recognition that stuff cannot satisfy the soul. The pursuit of possessions is a detour from the pursuit of God. Those who find meaning in accumulation are building on sand. The only treasures worth laying up are those that transcend decay and theft—treasures stored in heaven, where neither moth nor rust can reach. *"Lay up for yourselves treasures in heaven."*
+The breath practice is the hinge between all four. It is physical, because breathing is a body function. It is mental, because counting requires attention. It is emotional, because a long exhale is the fastest known way to reduce arousal. And it is spiritual, because almost every passage in Scripture about waiting on God assumes a person who has learned to be still.
 
 ---
 
-## 6. The Contentment Economy
+## 4. The fixed shape of every session
 
-**Godliness with contentment is great gain. Food, clothing, shelter—these are blessings, not sources of meaning.**
+The session is the same every week of the year. That sameness is not laziness; it is the single most important design decision in this document. A person who drops in twice a year should recognize the shape immediately. A person who is anxious about new situations should not have to learn a new format on top of learning new people.
 
-> *"But godliness with contentment is great gain, for we brought nothing into the world, and we cannot take anything out of the world. But if we have food and clothing, with these we will be content."*  
-> — [**1 Timothy 6:6-8**](https://www.bibleref.com/1-Timothy/6/1-Timothy-6-6.html)
+| Minutes | Segment | What happens |
+|---|---|---|
+| 0–5 | Arrival | Waiver and emergency contact check for anyone new. Shoes and gear check. Name tags if the group is larger than twelve. |
+| 5–10 | Circle | Welcome. One safety sentence for the day. A short prayer, out loud, by whoever is leading. |
+| 10–22 | Joint and movement preparation | Joints from the neck down, in the same order every week, plus whatever the day's body work requires. |
+| 22–45 | Main body work | Teach, repetition, capacity, or flow, depending on the week. |
+| 45–52 | Conditioning | The week's capacity task. Ten minutes at most, scaled by whoever is present. |
+| 52–62 | **Breath practice** | The week's named breathing exercise, taught as its own segment. Explained in section 6. |
+| 62–72 | Verse circle | The verse read twice. One question. Two to three minutes of silence. One sentence each from anyone who wants to speak. |
+| 72–75 | Close | Prayer requests, prayer out. Anyone who wants to stay and talk is welcome to stay and talk. |
 
-Being a minimalist does not mean that I don't need to eat or that I don't appreciate shelter or utilities—of course, these things are blessings to be grateful for. Paul's economy is radically different from the world's. In the world's economy, gain is measured in accumulation. In God's economy, gain is measured in godliness plus contentment. The equation is complete with food and clothing. Everything beyond basic provision is bonus, not necessity. We entered the world with nothing; we will exit with nothing. The interval between is an opportunity to pursue what matters—not the endless expansion of our material footprint. Contentment is not settling for less; it is recognizing that *more* is often *less* when it comes to spiritual vitality. The person who needs little is wealthy indeed, for their security rests not in barns and portfolios but in the God who provides daily bread. Gratitude for basic blessings is the foundation of contentment; contentment is the foundation of freedom. *"If we have food and clothing, with these we will be content."*
+That is seventy-five minutes. In heat, it is cut to fifty by shortening the main body and the conditioning. In cold, it is cut to sixty by shortening the movement preparation and moving the verse circle indoors or into vehicles if that is what the group needs.
 
 ---
 
-## 7. The Burden of Ownership
+## 5. The four-week rhythm inside every block
 
-**Material things are a BURDEN—something I am obligated to take care of and only rarely a fleeting blessing.**
+The year is divided into thirteen blocks of four weeks. Each block has one body-work theme — stance, or footwork, or ground movement, or carrying — and inside each block the four weeks follow the same pattern. Learning this pattern once means you can predict any week of the year.
 
-> *"For where your treasure is, there your heart will be also."*  
-> — [**Luke 12:34**](https://www.bibleref.com/Luke/12/Luke-12-34.html)
+**Week one of a block: Teach.** Slow movement, no fatigue, no partner resistance, and a great deal of talking. The goal is that everyone leaves able to name the thing and describe it. If people are tired, the teaching was too long. If people cannot say the name of the thing at the end, the teaching was too short.
 
-Material things are a BURDEN to me, something that I am obligated to take care of and only rarely a fleeting blessing. Every possession demands attention. The house requires maintenance. The car needs repairs. The clothes must be washed, sorted, stored. The gadgets become obsolete and require replacement. Each item in our lives is a claim on our time, energy, and mental bandwidth. The heart follows the treasure—this is Jesus' diagnosis of the human condition. Where we invest our resources, there our attention fixates. Those who accumulate much find their hearts fragmented across a thousand possessions, a thousand concerns, a thousand anxieties about protection and preservation. But the person who travels light can fix their heart on a single treasure: the kingdom of God. Ownership feels like freedom but often functions as bondage. The minimalist discovers a paradox: in releasing the burden of things, the soul finds room to breathe, to pray, to attend to what actually matters. *"For where your treasure is, there your heart will be also."*
+**Week two of a block: Repetition.** The same thing, many times, with a cooperative partner or alone. Volume without speed. This is where the body starts to accept the idea. Correction is offered quietly and individually, never as a public demonstration of someone's error.
 
----
-
-## 8. The Relational Paradox
-
-**I don't find much meaning in relationships either; most often, relationships have proven to be a distraction from my own path.**
+**Week three of a block: Capacity.** The same thing, under fatigue, in a controlled dose. This is the week that trains the emotional dimension, because fatigue is what makes people revert to their habits. Nobody is pushed past what they can recover from by the next morning.
 
-> *"Whoever loves father or mother more than me is not worthy of me, and whoever loves son or daughter more than me is not worthy of me."*  
-> — [**Matthew 10:37**](https://www.bibleref.com/Matthew/10/Matthew-10-37.html)
+**Week four of a block: Flow and circle.** Light, integrated movement that uses the block's theme without demanding anything new, followed by a longer verse circle. This is the week where a person can bring a friend, miss half the session, arrive late, or leave early without disrupting anything.
 
-I don't find much meaning in relationships either; most often, relationships have proven to be a distraction from my own path. This includes family relationships. This confession sounds harsh in a culture that idolizes family and friendship as the highest goods. But Jesus Himself made clear that following Him might require prioritizing the divine relationship over human ones. This is not about hating family—Scripture commands us to honor parents and love one another. It is about ordering loves correctly. When human relationships compete with the call of God, when family expectations conflict with divine purpose, when social bonds would pull us from the narrow path, we must choose. The person called to a solitary walk with God may find that many relationships, however precious, function as distractions from their unique calling. This is not a universal prescription—many are called to deep community. But for some, the path requires a certain holy solitude that others cannot understand or enter. *"Whoever loves father or mother more than me is not worthy of me."*
-
 ---
 
-## 9. The Solitary Path
+## 6. Why the breath practice sits where it does
 
-**I must walk my own path, and the path with my Lord generally does not include my family. This is love properly ordered, not love abandoned.**
+The breath segment comes *after* the physical work and *before* the verse circle, and it is placed there on purpose.
 
-> *"If anyone comes to me and does not hate his own father and mother and wife and children and brothers and sisters, yes, and even his own life, he cannot be my disciple."*  
-> — [**Luke 14:26**](https://www.bibleref.com/Luke/14/Luke-14-26.html)
+After forty-five minutes of movement, most people are mildly aroused: heart rate up, breathing fast, attention narrowed. A verse read in that state lands on a nervous system that cannot receive it. Eight to ten minutes of slow breathing with a long exhale brings the heart rate down, widens attention, and makes the room quiet enough that a single sentence of Scripture can actually be heard instead of merely recited.
 
-I do not mean that I don't love my family, but I have found that I must walk my own path, and the path with my Lord generally does not include my family. Jesus' language here is deliberately shocking—"hate" in the Semitic idiom means to love less by comparison. The point is not emotional rejection but hierarchical ordering. God must come first, and "first" means that everything else—including the most sacred human bonds—must take second place. Some are called to serve God *through* family; others are called to serve God *despite* family resistance or incomprehension. The monastic tradition understood this: sometimes following Christ requires leaving behind even good things for the sake of the one necessary thing. This is not abandonment but properly ordered love. I can love my family truly while recognizing that my deepest walk is one they cannot share. The path with the Lord is ultimately solitary—no one else can walk it for me, and not everyone can walk it with me. *"He cannot be my disciple."*
-
----
+The practice is also where this curriculum trains the thing that most martial arts programs train badly: **gentle, intense awareness of surroundings.** Most self-defense teaching creates a person who scans for threats. That person is exhausting to be around and is not actually safer, because vigilance without calm degrades judgment. What we want instead is a person whose eyes are soft, whose field of vision is wide, who has heard the sounds of the space they are standing in, and whose breathing has not changed. That is a physical skill. It can be practiced in eight minutes. It is practiced fifty-two times a year in this program.
 
-## 10. The Unfinished Obituary
+Each week's breath practice therefore has three jobs, and the leader should name them out loud the first time a practice is introduced:
 
-**My obituary is still in progress. Working out its ideas and themes is basically what life is—a continuous discovery of meaning revealed by the Lord.**
+1. **Down-regulate.** Long exhale, slow count, no strain. This is the stress-management job.
+2. **Widen.** Soft eyes, peripheral vision, listening to the edges of the space. This is the awareness job.
+3. **Attend.** One word, one name of God, one person, one verse. This is the prayerful job.
 
-> *"For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand, that we should walk in them."*  
-> — [**Ephesians 2:10**](https://www.bibleref.com/Ephesians/2/Ephesians-2-10.html)
+If a practice only does the first job, it is relaxation. If it only does the second, it is a tactical drill. If it only does the third, it is a devotional. All three together is what this program is trying to build.
 
-I have STARTED trying to write it of course ... working out the ideas and themes of one's obituary is basically what life is. The obituary cannot be finished because the life is not finished. Each day adds new lines to the story, new chapters to the narrative that only God can see in full. Paul calls us God's "workmanship"—the Greek word is *poiema*, from which we get "poem." We are God's poem, His artistic creation, shaped for purposes He determined before we drew breath. The good works were prepared beforehand; our task is to walk in them, to discover them day by day, to live into the meaning that was always there waiting. The obituary will one day be complete—but not by my hand. The final draft belongs to the One who began the work and will bring it to completion. Until then, I live in the tension of the unfinished, the not-yet-revealed, the still-being-written. Life is the working out; death is the final punctuation. Until that day, the pen remains in motion. *"For we are his workmanship, created in Christ Jesus for good works, which God prepared beforehand."*
+**One rule about breath work that the leader must enforce:** nobody holds their breath to the point of strain, and nobody is corrected for breathing "wrong." If someone gets dizzy, they stop, sit down, and breathe normally. If someone is pregnant, has asthma, has a heart condition, or has panic attacks, they do the practice at half the count and skip every hold. Say this out loud before the first session and every time a new person arrives, because it gives people permission to participate without explaining themselves.
 
 ---
 
-## 11. The Gratitude Imperative
+## 7. Words we use, and what they mean
 
-**Gratitude is the most essential practice of human existence. I cannot possibly be grateful enough—and this very awareness is itself the greatest blessing.**
+Nothing in this document assumes prior training. If you are leading and you use a word your group does not know, define it before you use it again. Here is the vocabulary, spelled out.
 
-> *"Give thanks in all circumstances; for this is the will of God in Christ Jesus for you."*  
-> — [**1 Thessalonians 5:18**](https://www.bibleref.com/1-Thessalonians/5/1-Thessalonians-5-18.html)
+**Movement and position**
 
-Gratitude is perhaps the most important thing a human being can do. I have lived a spectacular life—not through my efforts or even through those of my family—but through pure blessing. No human being truly *earns* a spectacular life; we receive it. The awareness that I cannot possibly be grateful enough is itself a gift of grace. I am simply, flat-out LUCKY, and countless others share in this unearned fortune. Yet humanity, individually and collectively, takes far too much for granted. We fail to live lives saturated with thanksgiving and appreciation for the blessings that surround us at every moment. The practice of gratitude is not mere positive thinking; it is the recognition that all we have comes from a Source beyond ourselves. To live ungratefully is to live a lie. To give thanks in all circumstances—even suffering—is to align oneself with reality. *"Give thanks in all circumstances; for this is the will of God in Christ Jesus for you."*
+- **Stance** — how you arrange your feet, knees, and hips while standing. A low stance has bent knees and a lower center of gravity; a wide stance has feet far apart.
+- **Center of gravity** — roughly your hips. Where they go, your balance goes.
+- **Frame** — using your forearm and elbow as a rigid structure against someone, without grabbing them. A frame creates space; a grip takes it away.
+- **Post** — putting a hand or forearm on the ground or on a partner to hold a position.
+- **Brace** — tightening your trunk muscles, the way you would before lifting something heavy, so that your spine stays still.
+- **Breakfall** — a rehearsed way of landing on the ground so that you spread the impact instead of catching it on one joint. Also called *ukemi* in Japanese martial arts. We teach it on mats only, and never on frozen ground.
+- **Technical stand-up** — the specific way of getting off the ground that keeps your hands and head safe while you rise. It is the single most useful skill in this entire curriculum and it is taught in week thirteen.
+- **Shrimp** — a hip escape. Lying on your back, you push with one foot and slide your hips away from an imagined weight.
+- **Bridge** — lying on your back, feet planted, lifting your hips off the ground.
+- **Sit-out** — from your hands and knees, threading one leg under your body to change your facing direction.
+- **Ground work** — anything done on the floor. In this program, ground work happens on mats or soft grass, and only when the ground is not frozen.
+- **No-gi** — training without the traditional jacket and trousers of Japanese and Brazilian martial arts, in ordinary shorts and a shirt. It means there is less to grab, so control comes from positioning rather than cloth. We are a no-gi program by default, because it requires no uniform and no money.
+- **Collar tie** — a hand behind a partner's neck, used to control posture. Taught in week seventeen as a no-gi equivalent of grabbing a jacket collar.
+- **Single-leg hip hinge** — bending forward on one leg while the other leg extends behind you, keeping your back flat. Often abbreviated in gyms as a "single-leg deadlift"; we say the long version.
+- **Hold and strip** — one person grips, the other removes the grip. Practiced slowly and cooperatively.
 
----
-
-## 12. The Discipline of Unearned Blessing
-
-**My spectacular life is NOT through my efforts. I have simply been blessed—and recognizing this is the foundation of humility.**
+**Conditioning**
 
-> *"Every good gift and every perfect gift is from above, coming down from the Father of lights, with whom there is no variation or shadow due to change."*  
-> — [**James 1:17**](https://www.bibleref.com/James/1/James-1-17.html)
-
-My better life is NOT through my efforts or even the efforts of my parents or grandparents and family—in fact, I don't really see that ANY human has earned a spectacular life. Everything good in life is a gift. Every breath, every relationship, every moment of beauty or joy descends from the Father of lights. There is no self-made man in God's economy. Those who believe they have created their own success have simply failed to trace the chain of causation far enough back. The DNA that gave us capacity, the circumstances that provided opportunity, the thousand invisible hands that guided us away from disaster—none of these were self-generated. To recognize this is not to diminish effort or responsibility. It is to situate human striving within a larger context of grace. We plant and water; God gives the growth. This awareness obliterates pride while amplifying gratitude. Every good gift comes from above—where there is no shadow, no variation, no caprice, only generous, constant giving. *"Every good gift and every perfect gift is from above."*
-
----
+- **Isometric** — a contraction where nothing moves. A wall sit is an isometric.
+- **Carry** — walking while holding something heavy. A *farmer carry* is one weight in each hand. A *suitcase carry* is one weight in one hand. A *yoke carry* is a bar across the shoulders.
+- **Ruck** — a walk with weight in a backpack.
+- **Sled push** — pushing a weighted sled across the ground. If the group has no sled, pushing a loaded wheelbarrow or a car in neutral works, and is safer than it sounds if the ground is flat.
+- **Medicine ball** — a heavy ball, usually ten to twenty pounds, thrown or carried. In this program it is never thrown overhead.
+- **Intervals** — alternating harder and easier effort. Written as work-to-rest, for example "thirty seconds of effort, thirty seconds of walking."
+- **Rating of perceived exertion** — how hard an effort feels, on a scale from one to ten, where one is sitting still and ten is the hardest thing you have ever done. We say the whole phrase, because the number only means something if you know what it measures. A useful anchor: a six is "I could still hold a conversation," an eight is "I could answer in short words."
+- **Heart-rate ceiling** — the highest heart rate we allow in a session. For most adults in this program, that is a number where the person can still speak in full sentences. If you cannot speak a sentence, you are over the ceiling.
+- **Recovery** — the time it takes for breathing to return to normal after effort. Learning your own recovery time is a skill, and it is taught explicitly in week seven.
 
-## 13. The Cosmological Humility
+**Partner work and supervision**
 
-**Our Universe is exponentially greater than human capacity—and this Universe is but an infinitesimal fraction of what the Creator can create.**
+- **Cooperative partner work** — both people are trying to make the drill work, not trying to win. Errors are gifts, not openings.
+- **Resisted-cooperative** — a partner supplies light, predictable resistance, at a level both people agree on out loud before starting.
+- **Positional work** — starting from a specific position and working only from there, with a defined stopping point.
+- **Referee-supervised** — a third person watches a pair and stops the action at any sign of confusion, anger, or loss of control. The referee is not a coach and does not score anything.
+- **Live round** — continuous practice against a fully resisting partner. **This program does not include live rounds.**
+- **Pad work** — striking a held pad or a heavy bag. No partner is struck. No head contact, ever.
+- **Verbal de-escalation** — the words and body language used to lower a tense situation without touching anyone. Practiced as a drill in week forty-two, because it is a skill and not a personality trait.
+- **Flow** — continuous, slow movement through positions without resistance. Cooperative flow means both people move at roughly half speed.
 
-> *"For as the heavens are higher than the earth, so are my ways higher than your ways and my thoughts than your thoughts."*  
-> — [**Isaiah 55:9**](https://www.bibleref.com/Isaiah/55/Isaiah-55-9.html)
+**Breathing**
 
-I see everything about our Universe as being exponentially greater than everything that humans are capable of. Moreover, I believe that this one Universe—or everything that humans can begin to contemplate—is an infinitesimally small fraction of all the universes that our Creator can create. This cosmological humility shatters the anthropocentric illusion that humans occupy the center of reality. We are peripheral beings in a reality whose center is God alone. The gap between divine and human understanding is not merely quantitative but qualitative—infinite, unbridgeable from our side. This is not cause for despair but for wonder. The God whose thoughts exceed ours as the heavens exceed the earth is the God who condescends to walk with us. The incomprehensibility of God is not a barrier to relationship; it is the foundation for awe. Those who think they have God figured out have merely constructed an idol small enough to fit in their minds. The true God overflows all categories. *"My thoughts are not your thoughts, neither are your ways my ways."*
+- **Counted breathing** — a pattern written as four numbers: inhale, hold, exhale, hold, each in seconds. "Four-four-four-four" is box breathing.
+- **Extended exhale** — an exhale longer than the inhale, for example four seconds in and six seconds out. This is the workhorse of stress management and it appears in some form most weeks.
+- **Physiological sigh** — two inhales through the nose, the second a short top-up, followed by a long sigh out through the mouth. It is the fastest way to discharge acute stress and it requires no skill.
+- **Resonance breathing** — breathing at roughly five and a half seconds in and five and a half seconds out, which tends to synchronize heart rate and breathing. It is the most reliable long, slow practice for most people.
+- **Nasal-only breathing** — breathing in and out through the nose with the mouth closed. It paces effort, warms and filters air in cold weather, and is the default in this program unless a practice says otherwise.
+- **Valsalva maneuver** — straining while holding your breath against a closed throat. Common in heavy lifting. **We do not do it.** Exhale on effort instead, and never hold your breath while pushing.
+- **Wide field** — soft eyes, focused on nothing in particular, taking in the edges of vision rather than the center. It is a trainable skill, it is what allows a person to notice what is happening beside them, and it appears in roughly a third of the breath practices below.
+- **Orienting** — slowly turning your head and eyes to look around the space, letting your breath stay slow, so that your body registers where you are. Used after startle and after hard effort.
 
 ---
 
-## 14. The Language of Limitation
+## 8. The four rules that make a drop-in group work
 
-**The anthropocentric language humans use to describe God is driven entirely by human limitations—yet it remains the best approximation we have.**
+**Rule one: no ladder.** No ranks, no belts, no stripes, no attendance records, no graduation, no "level two." Ranking is the fastest way to turn a newcomer into a spectator, and a spectator does not come back. The thirteen blocks are a rotation, not a staircase. Someone who joins in week forty-three gets the refuge block in autumn and the stance block in the following spring, and has lost nothing.
 
-> *"Now we see in a mirror dimly, but then face to face. Now I know in part; then I shall know fully, even as I have been fully known."*  
-> — [**1 Corinthians 13:12**](https://www.bibleref.com/1-Corinthians/13/1-Corinthians-13-12.html)
+**Rule two: every week is complete.** No week assumes the previous week happened. If a person attends only week thirty-four all year, they should have received a full session: a useful body skill, a breath practice they can use that night, one idea, one verse, and one honest conversation.
 
-The anthropocentric language that humans use to tell stories of God is entirely driven by human limitations. The weakness or inability to contemplate the reality of the Creator is entirely about the limits of human consciousness and the limits of human imagination and what humans are capable of expressing. I use the traditional language of the Christian traditions because those traditions have done more to shape my consciousness than anything else—so although the language is insufficient, it is still the very best approximation of Reality that I can possibly have. We must respect the language of all our elders, even though we know with certainty that all these elders are imperfect mortals doing their best. Every human word about God is a finger pointing at the moon—necessary for direction, useless if mistaken for the destination. Theology is always a stammering attempt to speak the unspeakable. We see in a mirror dimly; full clarity awaits eternity. Until then, we use the words we have been given, holding them humbly, knowing they are vessels insufficient to contain what they carry. *"Now we see in a mirror dimly, but then face to face."*
+**Rule three: the leader rotates.** Any regular participant can lead, using this document. Rotating leadership prevents a personality cult, prevents burnout, and keeps the group from becoming one man's project. A leader who has led twice should be teaching someone else to lead.
 
----
-
-## 15. The Prayer of Discovery
-
-**Living intentionally is the process of discovering the Creator's will through prayer, contemplation, and above all, humility.**
+**Rule four: nothing is for sale.** No fees, no donations, no merchandise, no curriculum for purchase, no fundraising, no sponsor logo, no church budget line that comes with an expectation. Gear is borrowed, not sold. If someone offers money, the answer is "no, but come back next week." The only money the ministry touches is the fixed, invisible kind that pays for insurance, and that is held by an entity, not by a person.
 
-> *"If any of you lacks wisdom, let him ask God, who gives generously to all without reproach, and it will be given him."*  
-> — [**James 1:5**](https://www.bibleref.com/James/1/James-1-5.html)
-
-The process of living intentionally is the process of discovering the Creator's will through prayer, contemplation, and above all humility. This is not the kind of planning the world admires—strategic goals, five-year plans, self-directed destiny. Divine guidance comes through receptivity, not assertion. Prayer is not informing God of our preferences; it is positioning ourselves to hear His. Contemplation is not naval-gazing but attentiveness to the One who speaks in silence. And humility—humility is the prerequisite for all the rest. Only the humble can receive; the proud are too full of themselves. The discovery of God's will is a lifelong process because God reveals progressively, step by step, as much as we can bear, as much as we are ready for. The path unfolds one step at a time to those willing to ask, to listen, to follow. *"If any of you lacks wisdom, let him ask God, who gives generously."*
-
 ---
-
-## 16. The Confession of Ignorance
 
-**I must acknowledge that I don't even really know who I am, why I should exist, or what should be important in my life.**
+## 9. Seasonal operating modes
 
-> *"Such knowledge is too wonderful for me; it is high; I cannot attain it."*  
-> — [**Psalm 139:6**](https://www.bibleref.com/Psalms/139/Psalm-139-6.html)
+This curriculum assumes a temperate climate in the northern hemisphere, with four real seasons, cold winters, and hot summers. If your climate does not match, rotate the whole grid by twenty-six weeks or shift the seasonal labels; the week numbers are the unit and the dates are a convenience.
 
-Not only am I not God, although that must come first—I must also acknowledge that I don't even really know who I am, why I should exist, or what should be important in my life. This confession scandalizes modernity. We are supposed to know ourselves, define ourselves, create ourselves. But honest introspection reveals depths beyond our plumbing. Why do I exist? What should matter most? These questions have no self-generated answers. The soul cannot lift itself by its own bootstraps. Only the One who created me knows the blueprint, the purpose, the destination. David marveled at knowledge too wonderful, too high to attain—the knowledge of what God was doing in his innermost being. This is not despair but wonder. The mystery of the self is doorway to the mystery of God. Self-knowledge comes not from introspection alone but from divine revelation. To know myself, I must be known by the One who made me. *"Such knowledge is too wonderful for me."*
+| Season | Weeks | What the weather does | How the program responds |
+|---|---|---|---|
+| **Winter** | 1–12 | Frozen or near-frozen ground, short daylight, layers | No falling on frozen ground, no exceptions. Stance, footwork on flat hard surfaces, structure, and carrying. Session moves indoors, under cover, or into daylight hours. Verse circle is shorter and warmer. |
+| **Spring** | 13–24 | Wet, muddy, soft ground returns | Ground work resumes, on mats or soft grass only. Boots give way to shoes. Grip work gets messy; tape fingers if the group has tape. |
+| **Summer** | 25–36 | Heat is the primary hazard, not cold | Sessions move to early morning. Water on the line. Forty-five to fifty minute ceiling. Conditioning volume is cut. Technique and slow flow replace load. Written heat call: if the heat index is at or above 103 degrees Fahrenheit, the session relocates or cancels. Nobody argues about this in the moment; it is decided in advance. |
+| **Autumn** | 37–52 | The best conditions of the year | Peak load returns. Ground work returns. Bag and pad work appears for the first time since last year. The year closes with teaching back, hospitality, and a shared meal. |
 
----
-
-## 17. The Blessing of Submission
-
-**Submission is not duty but the most profound blessing—to be free of ego and able to walk with the Lord rather than chart one's own course.**
+**Weather calls that are made in advance, in writing, and are not negotiated at the field:**
 
-> *"Take my yoke upon you, and learn from me, for I am gentle and lowly in heart, and you will find rest for your souls. For my yoke is easy, and my burden is light."*  
-> — [**Matthew 11:29-30**](https://www.bibleref.com/Matthew/11/Matthew-11-29.html)
+- **Thunder or lightning** — session cancels. If you can hear thunder, you are close enough to be struck. There is no version of this program that is worth that risk.
+- **Ice on the ground** — no ground work, no falling, no running drills. Stance and structure only. If it is icy enough that walking is uncertain, cancel.
+- **Heat index at or above 103 degrees Fahrenheit** — relocate to shade and water, halve the session, or cancel.
+- **Wind chill below 20 degrees Fahrenheit** — shorten to forty minutes, no exposed skin, no standing still for the verse circle; do it in a vehicle or a borrowed room.
 
-Some will see submission as a duty, when in reality it is the most profound, exquisite blessing—to be free of one's ego and actually able to walk with the Lord rather than charting my own course. The world hears "submission" and thinks "oppression." But Jesus offers a yoke that brings rest, a burden that is light. The freedom the world offers—autonomy, self-determination, being your own god—is exhausting. It requires carrying the weight of an entire universe on shoulders never designed for it. Submission to God is not the end of freedom but its beginning. It is the freedom of a fish in water rather than a fish flopping on the dock claiming independence. The discipline to submit is harder than the discipline to dominate—and infinitely more liberating. Those who have tasted this blessing never return to the slavery they once called freedom. *"You will find rest for your souls."*
-
 ---
-
-## 18. The Freedom of Littleness
 
-**The ability to meet one's basic needs is far better than power, fame, fortune, and the need to feed one's ego.**
+## 10. The eleven things that never change
 
-> *"Better is a little with the fear of the Lord than great treasure and trouble with it."*  
-> — [**Proverbs 15:16**](https://www.bibleref.com/Proverbs/15/Proverbs-15-16.html)
+These are not seasonal and they are not optional. They are what keeps a good group alive past its second year.
 
-One must truly understand why the ability to pay one's bills for one's most basic needs is so much better than the alternative of power, fame, fortune, and the need to feed one's ego. The world cannot fathom this arithmetic. How can less be more? How can obscurity be preferable to fame? How can modest provision surpass great wealth? The answer lies in what comes with the package. Great treasure brings great trouble—anxiety about preservation, envy from others, the corruption of the soul by what it possesses. But a little with the fear of the Lord brings peace that transcends circumstances. The person who needs little has little to lose. The person content with basic provision has already arrived where the wealthy are still striving to reach. Ego is an expensive addiction; simplicity is liberation. The discipline of littleness is the narrow gate to the spacious place. *"Better is a little with the fear of the Lord."*
+1. It is free, and there is no collection.
+2. There is a written liability waiver for adults and a signed parental permission for anyone under eighteen, and the group does not meet without them.
+3. There is a written injury log. It records date, what happened, who was present, and what was done. It is boring and it is the most valuable document the group owns.
+4. There is written permission to use the space, with a named contact and a cancellation path.
+5. There are written drill-partner rules, distributed before the first mixed-gender partner session, not after a problem.
+6. There is no striking of a person. Ever. Pads and bags only.
+7. There is no head contact of any kind.
+8. There are no ranks, and no one is called "coach," "sensei," "professor," or "master." First names.
+9. One person speaks at a time in the circle, and no one is required to speak.
+10. Nobody is photographed for promotion, and nothing is posted publicly without the specific, spoken permission of every person in the frame.
+11. The last five minutes belong to prayer requests and prayer. They are not cut for time.
 
 ---
-
-## 19. The Discipline of Detachment
-
-**Aggressive detachment—overcoming attachment—allows one to experience sublime beauty and perfect peace.**
 
-> *"And everyone who has left houses or brothers or sisters or father or mother or children or lands, for my name's sake, will receive a hundredfold and will inherit eternal life."*  
-> — [**Matthew 19:29**](https://www.bibleref.com/Matthew/19/Matthew-19-29.html)
+## 11. What we say and what we refuse to say
 
-The discipline of aggressive detachment over and above overcoming attachment allows one to experience the most sublime beauty and perfect peace of the eternities. Detachment is not indifference; it is freedom. It is the ability to hold all things with open hands rather than grasping fingers. The person attached to possessions suffers with every loss; the detached person possesses everything because nothing possesses them. Jesus promises a paradoxical arithmetic: those who leave behind receive a hundredfold. This is not transactional but transformative. When the soul releases its grip on lesser goods, it becomes capable of receiving the greater. The letting go is painful—it feels like death—but it is the death that leads to life. Detachment from things, relationships, outcomes, even from one's own identity as the world defines it, opens space for God to fill. The detached soul floats; the attached soul drowns. *"Will receive a hundredfold and will inherit eternal life."*
+Words create expectations, and expectations become promises, and promises become liabilities that land on the volunteers. So the group says this:
 
----
-
-## 20. The Communion of Release
-
-**To BE WITH GOD requires a consciousness capable of releasing the burden of all things and all entanglements.**
+**We say:** a sustained weekly group, accountability, physical practice, caring adults who are not family, and a structured, non-competitive way of teaching. We say that people who come every week tend to get stronger, calmer, and better at getting up off the ground, and that we have seen it happen.
 
-> *"Martha, Martha, you are anxious and troubled about many things, but one thing is necessary. Mary has chosen the good portion, which will not be taken away from her."*  
-> — [**Luke 10:41-42**](https://www.bibleref.com/Luke/10/Luke-10-41.html)
+**We do not say:** that this program is evidence-based; that it debriefs trauma; that it is proven to de-escalate anything; that it reduces anyone's liability; that it improves how a community sees the police; or that it heals anybody. We do not put a number on how many people it has helped.
 
-In order to BE WITH GOD, to BE in communion with one's Creator requires a consciousness that is capable of releasing the burden of all things and all entanglements. Martha busied herself with many things; Mary sat at Jesus' feet. Both responses seem legitimate, but Jesus commended Mary. The good portion is not doing but being—being with, being present, being available. Our busyness, however productive, can be a barrier to communion. Our entanglements, however worthy, can crowd out the One Thing Necessary. Communion with God requires what the mystics called "holy leisure"—not laziness but availability, not passivity but receptivity. The consciousness cluttered with concerns cannot perceive the still, small voice. The soul tangled in a thousand threads cannot follow the single thread that leads to God. To be with God, we must let go of everything that competes for God's place. *"Mary has chosen the good portion."*
+And when somebody asks whether the program works, the honest answer is the one that costs the least and is worth the most: *"Come for eight weeks and tell me."*
 
 ---
 
-## 21. The Foundation of Forgiveness
+## 12. The year, at a glance
 
-**Spiritual freedom begins with forgiveness of others and oneself, upon which detachment builds.**
+| Block | Weeks | Body-work theme | Season | Spiritual thread |
+|---|---|---|---|---|
+| 1 | 1–4 | Stance, posture, base | Winter | The One we follow |
+| 2 | 5–8 | Footwork and distance | Winter | Who you are |
+| 3 | 9–12 | Structure and frame | Winter | Fear and courage |
+| 4 | 13–16 | Ground movement and rising | Spring | Falling and getting up |
+| 5 | 17–20 | Grip and release | Spring | Holding on and letting go |
+| 6 | 21–24 | Load and carrying | Spring | Bearing burdens |
+| 7 | 25–28 | Breath and pacing | Summer | Breath as gift |
+| 8 | 29–32 | Balance and uneven ground | Summer | Where your eyes are |
+| 9 | 33–36 | Cooperative flow and mercy | Summer | Peacemaking |
+| 10 | 37–40 | Power under authority | Autumn | Restraint |
+| 11 | 41–44 | Escape and refuge | Autumn | Where you run |
+| 12 | 45–48 | Endurance and rest | Autumn | Rest as obedience |
+| 13 | 49–52 | Teaching back and sending | Autumn | Release the outcome |
 
-> *"For if you forgive others their trespasses, your heavenly Father will also forgive you, but if you do not forgive others their trespasses, neither will your Father forgive your trespasses."*  
-> — [**Matthew 6:14-15**](https://www.bibleref.com/Matthew/6/Matthew-6-14.html)
-
-This, of course, begins with forgiveness of others and oneself, but detachment builds upon that. Unforgiveness is the heaviest chain—it binds us to the one who wronged us more surely than any physical bond. The one who refuses to forgive carries the offender everywhere, reliving the injury, nursing the wound. Forgiveness severs this chain. It releases the other and releases the self. But forgiveness is only the foundation; detachment builds higher. We must forgive not only persons but outcomes, not only wrongs but disappointments. We must release our grip on how we thought life should have gone, on what we thought we deserved, on who we thought we should have become. Each act of forgiveness and release removes another weight until the soul is light enough to ascend. The Father who forgives us empowers us to forgive. And in forgiving, we find we have been freed. *"If you forgive others their trespasses, your heavenly Father will also forgive you."*
-
 ---
-
-## 22. The Gain of Emptiness
 
-**As fasting reveals the fullness that can only be experienced from emptiness, most great gains arise from the removal of excess.**
+# Part Two: The Weeks
 
-> *"Is not this the fast that I choose: to loose the bonds of wickedness, to undo the straps of the yoke, to let the oppressed go free, and to break every yoke?"*  
-> — [**Isaiah 58:6**](https://www.bibleref.com/Isaiah/58/Isaiah-58-6.html)
-
-As with fasting's importance for not just self-control and appetite optimization and the appreciation of fullness of tastes and the senses that can be experienced only from emptiness, most of the big gains in the human experience arise out of what comes after the excesses are removed. The via negativa—the negative way—is the path of subtraction rather than addition. We are conditioned to think that more is better, that progress means acquisition. But the soul grows not by adding but by shedding. Fasting teaches this viscerally: hunger sharpens the senses, emptiness creates capacity for filling. The same principle applies to every domain. Remove the noise to hear the signal. Remove the clutter to see what matters. Remove the excess to make room for the essential. True fasting, Isaiah says, is not merely abstaining from food but loosing bonds, undoing yokes, setting free. It is the removal of everything that oppresses the soul. Emptiness is not poverty but possibility. *"Is not this the fast that I choose?"*
-
 ---
-
-## 23. The Gift of Solitude
 
-**When one is able to bask in solitude and ponder the essential core of what matters, true insight becomes possible.**
+## Block 1 — Stance, Posture, Base
+**Weeks 1–4 · Winter · January 3 to January 24 · Body-work rhythm: teach, repetition, capacity, flow**
 
-> *"But when you pray, go into your room and shut the door and pray to your Father who is in secret. And your Father who sees in secret will reward you."*  
-> — [**Matthew 6:6**](https://www.bibleref.com/Matthew/6/Matthew-6-6.html)
+**Why this block, why now.** January is cold, the ground is hard, and the group contains people who have not moved their bodies deliberately in a decade. Falling is off the table, ground work is off the table, and running is off the table. What is left is the most foundational thing in all of martial arts and the least interesting to teach: how to stand. Four weeks on feet, knees, and hips will feel slow, and slow is correct. Everything later in the year — footwork, frame, escape, carrying — sits on top of what happens this month.
 
-Most of the big gains in the human experience arise out of what comes after the excesses are removed and one is able to bask in solitude and able to ponder the essential core of what matters. Solitude is not loneliness; it is the soil in which insight grows. Jesus regularly withdrew from crowds, even from disciples, to be alone with the Father. In solitude, the clamor of competing voices fades. In silence, the still small voice becomes audible. The essential core of what matters cannot be discovered in noise and distraction. It requires the discipline of withdrawal, the courage to face oneself without entertainment or escape. In the secret place, with the door shut, the soul meets God unmediated. What happens there is invisible to the world but more real than anything the world can see. The Father who sees in secret rewards openly—but the reward is not what the world values. It is the reward of knowing and being known, of hearing and being heard. *"Your Father who sees in secret will reward you."*
+**What a newcomer should expect.** Nobody will be thrown, struck, or put on the floor. There is no contact this month beyond a partner's hand on your forearm at low effort in weeks nine through twelve, and you may decline even that. If you can stand up and sit down, you can do every session in January.
 
 ---
-
-## 24. The Definition of God as Love
-
-**God IS by definition the most original, most profoundly creative LOVE—not sappy sentiment but love supreme, eternal, and creative.**
-
-> *"Anyone who does not love does not know God, because God is love."*  
-> — [**1 John 4:8**](https://www.bibleref.com/1-John/4/1-John-4-8.html)
 
-The most creative, eternally unfolding love IS God—in other words, the definition of what the word "God" means IS LOVE. God IS, by definition and NOT BY ANYONE'S BELIEF, the most original, most profoundly creative LOVE. This is not theological speculation but ontological definition. God does not merely have love as an attribute; God is love in His very being. All genuine love participates in and derives from this Source. The love that creates universes, that sustains existence moment by moment, that pursues the lost and redeems the broken—this is not sappy sentiment but fierce, creative, self-giving reality. John Coltrane's "A Love Supreme" gestures toward it; the greatest human art reflects a fraction of it. To know this Love is to know God; to miss this Love is to miss God entirely, regardless of theological correctness. Those who love know God; those who do not love cannot know Him, whatever their creed. *"Anyone who does not love does not know God, because God is love."*
+### Week 1 · Saturday, January 3, 2026
 
----
+**Body work — teach week.** The low stance: where the feet go, how far the knees bend, and which direction the hips point. Practiced against a wall first, then in open space, with a wall sit and a slow breathing ladder to finish.
 
-## 25. The Trust That Creates Freedom
+**Breath practice — "Cold Nose."** Standing, mouth closed, breathe only through the nose. Four seconds in, six seconds out, ten rounds, hands relaxed at your sides. Then keep the same breath and, with your eyes soft, name three sounds you can hear. This trains two things at once: warming and filtering cold air, and the habit of arriving somewhere before you speak.
 
-**The greatest expression of creative love is the ability to trust completely in the Lord's plan—especially when that plan is not clear.**
+**Concept.** The invitation comes before the ability.
 
-> *"Trust in the Lord with all your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths."*  
-> — [**Proverbs 3:5-6**](https://www.bibleref.com/Proverbs/3/Proverbs-3-5.html)
+**Verse.** Mark 1:17 — *"Come, follow me," Jesus said, "and I will send you out to fish for people."*
 
-The greatest expression of CREATIVE love is the ability to trust completely in the Lord's plan for one's life—especially when one cannot be sure of exactly what that plan is. This is the summit of faith: not trust based on certainty but trust extended into mystery. The Lord's plan rarely unfolds according to our blueprints. It takes turns we would not have chosen, includes losses we would have avoided, leads through valleys we would have gone around. Yet the path He makes straight is straight according to His geometry, not ours. To trust completely is to release the need to understand before obeying, to see before stepping, to know before believing. This kind of trust is not passive resignation but active love—love that believes the Beloved knows best even when appearances suggest otherwise. Acknowledging Him in all our ways means bringing every decision, every circumstance, every unknown into His presence and leaving it there. This is the creative love that corresponds to Creative Love. This is the trust that sets us free. *"Trust in the Lord with all your heart."*
+**Teaching.** Before Jesus teaches anything, he says two words: follow me. He does not ask for a resume, a fitness level, or a reason, and he does not say "get ready, and then come." The order matters for a group like this one, because the most common reason people never start anything is the belief that they should already be good at it. Today we will hold a stance that is deliberately a little awkward, and we will do it badly together. Nobody here has to earn the ground before standing on it.
 
 ---
 
-## 26. The Refusal to Envy
+### Week 2 · Saturday, January 10, 2026
 
-**Envy is the confession that God has not given enough—gratitude is the declaration that He has given more than deserved.**
+**Body work — repetition week.** Moving between stances without standing up in between: step, settle, hold for twenty seconds, step again. Two hundred small repetitions, no speed, no partner.
 
-> *"A tranquil heart gives life to the flesh, but envy makes the bones rot."*  
-> — [**Proverbs 14:30**](https://www.bibleref.com/Proverbs/14/Proverbs-14-30.html)
-
----
+**Breath practice — "Ten Exhales."** Sit or stand still. Breathe in through the nose for four, out for six, and count each exhale silently, from one to ten. When you reach ten, begin again at one. If you lose count, and you will, begin again without criticizing yourself. This is a concentration practice disguised as a breathing practice, and the moment you notice you have drifted is the moment it is working.
 
-## 27. The Practice of Anonymity
+**Concept.** Curiosity counts as discipleship.
 
-**Do good without needing credit; the Father who sees in secret is the only audience that matters.**
+**Verse.** John 1:39 — *"Come," he replied, "and you will see."*
 
-> *"Beware of practicing your righteousness before other people in order to be seen by them, for then you will have no reward from your Father who is in heaven."*  
-> — [**Matthew 6:1**](https://www.bibleref.com/Matthew/6/Matthew-6-1.html)
+**Teaching.** Two of John's disciples ask Jesus where he is staying, and instead of a lecture he gives them an address: come and see. Curiosity is treated in that passage as a completely legitimate way to begin. Most of us arrived at faith the same way, by hanging around people who seemed to have something and wanting a closer look. Today is repetition, which is the least exciting and most honest form of curiosity, because it is what you do when you actually want to understand something. If the drill feels boring, the drill is working.
 
 ---
 
-## 28. The Silence Before Speaking
+### Week 3 · Saturday, January 17, 2026
 
-**Words multiply confusion; silence cultivates wisdom. Speak only when silence would be a disservice.**
+**Body work — capacity week.** Holding positions under mild fatigue: wall sits, slow squats with a three-second descent, and short carries across the space with whatever is heavy and available. Everything stops well before failure.
 
-> *"When words are many, transgression is not lacking, but whoever restrains his lips is prudent."*  
-> — [**Proverbs 10:19**](https://www.bibleref.com/Proverbs/10/Proverbs-10-19.html)
+**Breath practice — "Weight and Breath."** While holding a wall sit, breathe in through the nose for four and out through the mouth for six, and never hold your breath. Take the hold only as long as you can keep the breathing slow and unbroken, then stand up. This teaches the single most useful physical skill in the whole curriculum: staying calm while your legs are complaining. It also teaches you that the complaining is not an instruction.
 
----
+**Concept.** A rhythm, not a burden contest.
 
-## 29. The Indifference to Reputation
+**Verse.** Matthew 11:29–30 — *"Take my yoke upon you and learn from me, for I am gentle and humble in heart, and you will find rest for your souls. For my yoke is easy and my burden is light."*
 
-**What others think of me is none of my business; what God knows of me is everything.**
+**Teaching.** A yoke is a wooden beam that ties two animals together so that a load is shared and a pace is set by something other than the stronger animal's ambition. Jesus says his yoke is easy, which is a strange thing to say to people who are already exhausted. He is not offering a lighter load so much as a different arrangement, one in which you are not carrying it alone. Today we hold positions and find out how much of our effort is actually necessary, because most people discover they are working about thirty percent harder than the task requires. That extra thirty percent is almost always anxiety.
 
-> *"Woe to you, when all people speak well of you, for so their fathers did to the false prophets."*  
-> — [**Luke 6:26**](https://www.bibleref.com/Luke/6/Luke-6-26.html)
-
 ---
-
-## 30. The Stewardship of Attention
 
-**Attention is the currency of the soul; spend it only on what returns eternal dividends.**
+### Week 4 · Saturday, January 24, 2026
 
-> *"Look carefully then how you walk, not as unwise but as wise, making the best use of the time, because the days are evil."*  
-> — [**Ephesians 5:15-16**](https://www.bibleref.com/Ephesians/5/Ephesians-5-15.html)
+**Body work — flow and circle week.** Continuous, unhurried movement through the month's stances: stance, step, settle, breathe, step again. No counting, no corrections, no new material. The circle afterward runs long.
 
----
+**Breath practice — "The Lower Place."** Standing in a low stance, breathe four in and eight out, only six rounds, then stand normally and let the breath return to whatever it wants. Then sit for two minutes in silence with no counting at all. The long exhale is the practice; the silence afterward is where you notice its effect.
 
-## 31. The Courage to Be Misunderstood
+**Concept.** The posture is downward.
 
-**Those who walk with God will be incomprehensible to those who do not. Accept this as confirmation, not rejection.**
+**Verse.** Philippians 2:5–8 — *"In your relationships with one another, have the same mindset as Christ Jesus... he humbled himself by becoming obedient to death."*
 
-> *"The natural person does not accept the things of the Spirit of God, for they are folly to him, and he is not able to understand them because they are spiritually discerned."*  
-> — [**1 Corinthians 2:14**](https://www.bibleref.com/1-Corinthians/2/1-Corinthians-2-14.html)
+**Teaching.** Paul tells the church at Philippi to have the same mind as Christ, and then describes what that mind did: it went down. Not down in the sense of defeat, but down in the sense of choosing the lower place on purpose. Every stance we worked on this month is a lower place than standing tall, and that is the point — stability comes from getting low, not from looking impressive. In the circle today, ask yourself where else in your week the low position would be the strong one. The answer is usually a conversation you have been avoiding.
 
 ---
 
-## 32. The Acceptance of Smallness
+## Block 2 — Footwork and Distance
+**Weeks 5–8 · Winter · January 31 to February 21 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**Embrace insignificance in the world's eyes; significance in God's eyes operates by inverse proportion.**
+**Why this block, why now.** Distance is the first thing that keeps a person safe and the last thing anyone teaches them. It is also the only skill in this entire year that can be practiced alone, in a coat, on frozen ground, with no equipment and no partner. February is the right month for it for exactly that reason. Nothing this month requires a mat, a partner's body, or a warm surface.
 
-> *"But many who are first will be last, and the last first."*  
-> — [**Matthew 19:30**](https://www.bibleref.com/Matthew/19/Matthew-19-30.html)
+**What a newcomer should expect.** All footwork this month is solo except for week eight, which is mirroring at a distance with no contact. You will not be touched. Wear shoes with some tread; a smooth-soled boot on cold grass is the most likely injury in the entire year.
 
 ---
 
-## 33. The Resistance to Hurry
+### Week 5 · Saturday, January 31, 2026
 
-**Hurry is the enemy of depth. God is never rushed, and those who walk with Him learn His pace.**
+**Body work — teach week.** The three movements that make distance real: the entry step, the pivot, and the angle-out. Practiced along a painted line or a rope on the ground, first walking, then at a controlled shuffle.
 
-> *"But they who wait for the Lord shall renew their strength; they shall mount up with wings like eagles; they shall run and not be weary; they shall walk and not faint."*  
-> — [**Isaiah 40:31**](https://www.bibleref.com/Isaiah/40/Isaiah-40-31.html)
-
----
+**Breath practice — "Threshold."** Before you step onto the line, stop. Three slow breaths, four in and six out, and on the last exhale one sentence of prayer, spoken silently, in your own words. Then step on. This practice is about intention: it teaches the body that crossing a line means something, which is the beginning of the awareness we want in a real situation.
 
-## 34. The Hospitality of Listening
+**Concept.** Identity comes before performance.
 
-**To truly listen to another is to offer them the hospitality of presence—a gift rarer than speech.**
+**Verse.** Matthew 3:17 — *"This is my Son, whom I love; with him I am well pleased."*
 
-> *"Know this, my beloved brothers: let every person be quick to hear, slow to speak, slow to anger."*  
-> — [**James 1:19**](https://www.bibleref.com/James/1/James-1-19.html)
+**Teaching.** Before Jesus does a single thing in public, a voice says this is my beloved Son, in whom I am well pleased. The approval comes before the work rather than after it, which is backwards from how most of us were raised. In training, that means the person who cannot do the footwork yet is not a beginner version of a human being; they are a beloved one learning footwork. Today's drill is about where you put your foot, and the reason it matters is that distance is the one thing that keeps a situation from becoming a fight. Step off the line of approach, and notice how much less there is to manage when you are not standing directly in front of someone.
 
 ---
 
-## 35. The Poverty of Opinion
+### Week 6 · Saturday, February 7, 2026
 
-**Hold opinions loosely; only revelation deserves certainty. Most convictions are merely preferences in disguise.**
+**Body work — repetition week.** Figure-eight patterns, ladder patterns, and three-step entries, all on a line, all slow. Plenty of repetitions with a pause between each, because accuracy is built in the pause and not in the repetition.
 
-> *"The way of a fool is right in his own eyes, but a wise man listens to advice."*  
-> — [**Proverbs 12:15**](https://www.bibleref.com/Proverbs/12/Proverbs-12-15.html)
+**Breath practice — "Step-Locked."** Walking the line, breathe in for four steps and out for four steps, keeping the pattern locked to the feet rather than the clock. If you change speed, the breathing changes with it. This is coordination training for the diaphragm, and it is also a way of noticing that your breath and your movement are usually doing two unrelated things.
 
----
-
-## 36. The Ministry of Presence
+**Concept.** You are not training to earn a place.
 
-**Sometimes the most profound service is simply being present—no words, no solutions, just witness.**
+**Verse.** Romans 8:15 — *"The Spirit you received does not make you slaves, so that you live in fear again; rather, the Spirit you received brought about your adoption."*
 
-> *"Rejoice with those who rejoice, weep with those who weep."*  
-> — [**Romans 12:15**](https://www.bibleref.com/Romans/12/Romans-12-15.html)
+**Teaching.** Paul says the Spirit you received does not make you a slave again to fear, but an adopted child. Slaves work to avoid punishment; children work because they are already home. That distinction decides what a bad repetition means, and it is the difference between a group that people stay in and a group that people quietly leave. In a slavery frame, a clumsy repetition is evidence against you, and in an adoption frame it is simply a clumsy repetition. Today, do the footwork two hundred times and let a third of them be bad on purpose.
 
 ---
 
-## 37. The Discipline of Beginning Again
+### Week 7 · Saturday, February 14, 2026
 
-**Every morning is resurrection. The mercy that is new each day invites perpetual fresh starts.**
+**Body work — capacity week.** Shuttle intervals on flat ground, thirty seconds of effort and forty-five seconds of walking, six rounds. Or stairs, or a gentle hill, if the ground is clear and dry. The effort is meant to leave you able to speak in short sentences at the top of each round.
 
-> *"The steadfast love of the Lord never ceases; his mercies never come to an end; they are new every morning; great is your faithfulness."*  
-> — [**Lamentations 3:22-23**](https://www.bibleref.com/Lamentations/3/Lamentations-3-22.html)
-
----
+**Breath practice — "Recovery Ladder."** Immediately after your last effort, stand tall with your hands resting on your lower ribs — not on your head, and not bent over with your hands on your knees — and breathe only through your nose. Count the breaths until your breathing is fully normal, and remember the number. Next week, try to beat it by one. This teaches you what your own recovery looks like, which is a piece of self-knowledge most adults never acquire.
 
-## 38. The Release of Outcomes
+**Concept.** Belonging is not something you achieve.
 
-**Do the work; release the results. Outcomes belong to God; obedience belongs to us.**
+**Verse.** 1 Peter 2:9 — *"But you are a chosen people, a royal priesthood, a holy nation, God's special possession."*
 
-> *"I planted, Apollos watered, but God gave the growth."*  
-> — [**1 Corinthians 3:6**](https://www.bibleref.com/1-Corinthians/3/1-Corinthians-3-6.html)
+**Teaching.** Peter calls the church a chosen people, a royal priesthood, a people belonging to God, and every one of those phrases is stated as an accomplished fact rather than a goal. Nobody in the New Testament is told to become what they already are; they are told to live like it. Fatigue is where the difference shows, because tired people revert to whatever they actually believe about themselves. Today you will get out of breath on purpose, and the only thing to notice is whether your self-talk changes when you do. If it does, remember what it said, and bring it to the circle.
 
 ---
 
-## 39. The Contentment with Obscurity
+### Week 8 · Saturday, February 21, 2026
 
-**Most faithful lives are invisible to history. God's ledger records what the world never notices.**
+**Body work — flow and circle week.** Footwork to a slow count, then partner mirroring at arm's length plus one step, with no contact and no speed. One person leads, the other matches exactly, then you switch.
 
-> *"Your Father who sees in secret will reward you."*  
-> — [**Matthew 6:4**](https://www.bibleref.com/Matthew/6/Matthew-6-4.html)
+**Breath practice — "Mirror."** Facing a partner at a comfortable distance, both of you breathe four in and six out and try to synchronize without speaking. The leader of the drill leads the breath; the other follows. Then swap. This is attention training for another person, and it is surprisingly difficult, because most of us would rather perform than attune.
 
----
+**Concept.** The self that needs to win.
 
-## 40. The Vigilance Against Self-Pity
+**Verse.** Galatians 2:20 — *"I have been crucified with Christ and I no longer live, but Christ lives in me."*
 
-**Self-pity is ingratitude wearing a victim's mask. Suffering is real; wallowing is a choice.**
+**Teaching.** Paul writes that he has been crucified with Christ and no longer lives, and yet he plainly still has a personality, a temper, and opinions. What he is denying is not that he exists but that his existence is the point. There is a self in each of us that needs to win, needs to be right, and needs the other person to be worse. Today's mirroring drill makes that self visible, because the instant your partner moves, something in you wants to beat them to it. Try instead to be matched exactly, which is harder than winning and is the beginning of the character this program is actually after.
 
-> *"Count it all joy, my brothers, when you meet trials of various kinds."*  
-> — [**James 1:2**](https://www.bibleref.com/James/1/James-1-2.html)
-
 ---
 
-## 41. The Practice of Incremental Faithfulness
+## Block 3 — Structure and Frame
+**Weeks 9–12 · Winter · February 28 to March 21 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**Grand gestures impress humans; small daily obediences please God. Faithfulness is measured in inches, not miles.**
+**Why this block, why now.** Late winter is when a group loses people, so this block is built to be taught standing still, in a coat, with gloves on. It is also the block where a participant first experiences another person's weight against them, at a level that could not hurt a child. Frame work is the alternative to strength: it replaces muscle with arrangement, which is exactly the lesson most people need and none of them expect.
 
-> *"One who is faithful in a very little is also faithful in much."*  
-> — [**Luke 16:10**](https://www.bibleref.com/Luke/16/Luke-16-10.html)
+**What a newcomer should expect.** A partner's hand, forearm, or shoulder will be placed against your forearm, and they will push gently after you say out loud that it is all right to. Nobody grips you. Nobody moves you. You may sit out the partner portion of any drill in this block and still take part in the whole session.
 
 ---
-
-## 42. The Avoidance of Defensiveness
 
-**Defending oneself is exhausting and usually unnecessary. Let God be your advocate; silence is often the better answer.**
+### Week 9 · Saturday, February 28, 2026
 
-> *"He was oppressed, and he was afflicted, yet he opened not his mouth; like a lamb that is led to the slaughter."*  
-> — [**Isaiah 53:7**](https://www.bibleref.com/Isaiah/53/Isaiah-53-7.html)
+**Body work — teach week.** The frame: elbow down, forearm up, shoulder connected to the ribs, weight through the whole foot. Practiced alone against a wall, then with a partner's palm on your forearm at about thirty percent effort, and only after both of you agree out loud on that number.
 
----
+**Breath practice — "Braced Breath."** In a plank or a standing frame, breathe in through the nose for four and out for six while holding your trunk tight enough that your spine does not move. The test is simple: if your hips sag when you exhale, you are holding your breath instead of bracing. This is the practice that separates people who can be calm under load from people who can only be strong in a burst.
 
-## 43. The Surrender of Control
+**Concept.** Courage is commanded, not felt.
 
-**The illusion of control is the last idol to fall. Surrender it daily, hourly, moment by moment.**
+**Verse.** Joshua 1:9 — *"Be strong and courageous. Do not be afraid; do not be discouraged, for the Lord your God will be with you wherever you go."*
 
-> *"Come now, you who say, 'Today or tomorrow we will go into such and such a town and spend a year there and trade and make a profit'—yet you do not know what tomorrow will bring."*  
-> — [**James 4:13-14**](https://www.bibleref.com/James/4/James-4-13.html)
+**Teaching.** God tells Joshua three times in one paragraph to be strong and courageous, which is a very strong hint that Joshua was afraid. Courage in Scripture is not the absence of fear; it is a command given to a frightened person and repeated until he moves. Notice that the command comes attached to a reason — the Lord your God will be with you wherever you go — and not to a pep talk about how capable Joshua is. Today we build a frame, which is simply the shape your skeleton makes when it is asked to hold something. A frame does not require you to be strong, only to be arranged correctly.
 
 ---
 
-## 44. The Willingness to Appear Foolish
+### Week 10 · Saturday, March 7, 2026
 
-**The wisdom of God looks like foolishness to the world. Accept the appearance for the sake of the substance.**
+**Body work — repetition week.** Frame and post, many times: build the frame, post a hand, recover the frame, step out. With a partner at the same agreed low effort, and with the wall when no partner is available. No grabbing is allowed at any point, and if a hand closes into a grip the pair resets.
 
-> *"For the word of the cross is folly to those who are perishing, but to us who are being saved it is the power of God."*  
-> — [**1 Corinthians 1:18**](https://www.bibleref.com/1-Corinthians/1/1-Corinthians-1-18.html)
-
----
+**Breath practice — "Stillness."** Sit or stand for three minutes with no counting, no technique, and no words. Eyes open, gaze soft, breathing however it wants to breathe. Psalm 46:10 says to be still, and this is the closest most of us get in a week, so it will feel longer than three minutes and that is the practice.
 
-## 45. The Simplicity of Yes and No
+**Concept.** Stillness in the presence of God.
 
-**Complexity in commitment often masks duplicity of heart. Let your yes be yes and your no be no.**
+**Verse.** Psalm 46:10 — *"Be still, and know that I am God."*
 
-> *"Let what you say be simply 'Yes' or 'No'; anything more than this comes from evil."*  
-> — [**Matthew 5:37**](https://www.bibleref.com/Matthew/5/Matthew-5-37.html)
+**Teaching.** Be still and know that I am God is not an invitation to relax; it is an instruction issued to a city in an uproar. The stillness in that verse is the stillness of a person who has stopped trying to manage the outcome. In today's drill your partner will lean on your frame and nothing will happen if you are arranged well, and that is the whole verse, in miniature. Most of us answer pressure by pushing back harder, and the frame quietly teaches the opposite. The right structure needs no pushback at all.
 
 ---
 
-## 46. The Embrace of Limitation
+### Week 11 · Saturday, March 14, 2026
 
-**Finitude is not a curse but a gift. Boundaries create the shape in which purpose can grow.**
+**Body work — capacity week.** Brace ladders: hold a brace for ten seconds, rest for ten, six rounds. Then low-load pressing with anything odd and heavy — a jug of water, a sandbag, a toolbox — with an exhale on the effort and never a held breath.
 
-> *"And he made from one man every nation of mankind to live on all the face of the earth, having determined allotted periods and the boundaries of their dwelling place."*  
-> — [**Acts 17:26**](https://www.bibleref.com/Acts/17/Acts-17-26.html)
+**Breath practice — "Physiological Sigh."** Two inhales through the nose, the second a short top-up, then a long sigh out through the mouth as if you were fogging a window. Five of those, then let the breath return to normal for one minute. This is the fastest reliable way to discharge acute stress, it requires no training, and it is worth using in the parking lot before you walk into a hard conversation.
 
----
+**Concept.** A sound mind under pressure.
 
-## 47. The Refusal of Anxiety
+**Verse.** 2 Timothy 1:7 — *"For God has not given us a spirit of fear, but of power and of love and of a sound mind."*
 
-**Anxiety is practical atheism—the belief that God cannot handle what concerns us. Cast it on Him who cares.**
+**Teaching.** Paul tells Timothy that God did not give us a spirit of timidity, but of power, love, and a sound mind. The phrase translated sound mind means something closer to self-discipline or settled judgment, the capacity to think clearly while something is happening. That is a trainable quality, and it is the entire reason this program does capacity work rather than only technique. Today you will hold a brace until it is uncomfortable and then be asked a simple question, and the question is the point. If you cannot produce your own middle name while bracing, you have found the edge, and the edge is where the practice lives.
 
-> *"Casting all your anxieties on him, because he cares for you."*  
-> — [**1 Peter 5:7**](https://www.bibleref.com/1-Peter/5/1-Peter-5-7.html)
-
 ---
-
-## 48. The Slowness to Judgment
 
-**Judge not the path of another; you do not know their starting point or the weight they carry.**
+### Week 12 · Saturday, March 21, 2026
 
-> *"Judge not, that you be not judged. For with the judgment you pronounce you will be judged."*  
-> — [**Matthew 7:1-2**](https://www.bibleref.com/Matthew/7/Matthew-7-1.html)
+**Body work — flow and circle week.** Frame, post, and step out, continuously and slowly, with a partner at low effort. The quarter closes with a review: anyone who wants to may demonstrate one thing from January, February, or March, and be applauded for it.
 
----
+**Breath practice — "Cold Close."** Standing outside, four in and six out, ten rounds, hands relaxed and shoulders down. Then one sentence of thanks, spoken out loud if you are willing. The practice ends the quarter the way it began, with the body quiet and the attention wide.
 
-## 49. The Cultivation of Wonder
+**Concept.** Authority over the storm.
 
-**Wonder is the posture of the soul before mystery. Cultivate it as the antidote to cynicism and despair.**
+**Verse.** Mark 4:39 — *"He got up, rebuked the wind and said to the waves, 'Quiet! Be still!' Then the wind died down and it was completely calm."*
 
-> *"When I look at your heavens, the work of your fingers, the moon and the stars, which you have set in place, what is man that you are mindful of him?"*  
-> — [**Psalm 8:3-4**](https://www.bibleref.com/Psalms/8/Psalm-8-3.html)
+**Teaching.** The disciples wake Jesus in a storm and accuse him of not caring, which is the most honest line in the whole passage. He gets up, speaks to the wind, and then turns and asks them why they are afraid, in that order. This month's frame work was about becoming a person who does not add to the noise in a room, and that is a small version of the same authority. A settled body in the middle of chaos changes what everyone else in the room is able to do. Close this quarter by naming one situation in the coming weeks where you want to be the unreasonable calm.
 
 ---
 
-## 50. The Preference for Depth Over Breadth
+## Block 4 — Ground Movement and Rising
+**Weeks 13–16 · Spring · March 28 to April 18 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**Know few things deeply rather than many things superficially. Depth is where treasure hides.**
+**Why this block, why now.** The ground thaws in late March, and with it comes the part of the year that most people are quietly afraid of. So this block is not about fighting on the ground. It is about the two things that make ground work safe and useful for an ordinary person: how to land, and how to get up. If a person leaves this month knowing only how to stand up off the floor without using their hands, the entire year has paid for itself.
 
-> *"The purpose in a man's heart is like deep water, but a man of understanding will draw it out."*  
-> — [**Proverbs 20:5**](https://www.bibleref.com/Proverbs/20/Proverbs-20-5.html)
+**What a newcomer should expect.** Falling is taught on mats, on soft grass, and only after you have practiced the specific landing several times at knee height. Nobody is thrown. Nobody is taken down. The first ten minutes of week thirteen are a ground inspection, and if the surface is frozen, rocky, or glassy, we do not do the falling portion and we do the standing portion instead.
 
 ---
 
-## 51. The Habit of Returning
+### Week 13 · Saturday, March 28, 2026
 
-**When you wander, return. God is not keeping score; the Father watches for the prodigal's silhouette.**
+**Body work — teach week.** Ground inspection first: walk the area, remove stones and glass, decide where mats go. Then the technical stand-up, taught in four steps and repeated at half speed, and the basic breakfall practiced first from sitting, then from a low squat, never from standing in the first session.
 
-> *"But while he was still a long way off, his father saw him and felt compassion, and ran and embraced him and kissed him."*  
-> — [**Luke 15:20**](https://www.bibleref.com/Luke/15/Luke-15-20.html)
-
----
+**Breath practice — "Breath on the Floor."** Lying on your back on the mat, one hand on your belly and one on your chest, breathe in for four and out for six, and let the lower hand move first. Four minutes, no talking. Lying down in a group of adults is oddly exposing, and doing it with a slow breath is how a room full of strangers becomes safe.
 
-## 52. The Freedom from Comparison
+**Concept.** Getting up is the practice.
 
-**Comparison is the death of contentment. Run your own race; no one else has your lane.**
+**Verse.** Psalm 40:2 — *"He lifted me out of the slimy pit, out of the mud and mire; he set my feet on a rock and gave me a firm place to stand."*
 
-> *"Let us run with endurance the race that is set before us."*  
-> — [**Hebrews 12:1**](https://www.bibleref.com/Hebrews/12/Hebrews-12-1.html)
+**Teaching.** The psalm does not say God kept David out of the pit; it says he lifted him out of it. That is a different promise, and a more useful one, because most of us have already been in the pit and know what the bottom looks like. The technical stand-up is a rehearsal of that verse with your body, and it is why we teach it before anything else on the floor. The first time you rise without scrambling, something in your chest relaxes that no amount of encouragement would have reached. That is the whole reason this block exists.
 
 ---
 
-## 53. The Acceptance of Weakness
+### Week 14 · Saturday, April 4, 2026
 
-**Weakness is not a flaw to overcome but a venue for grace. Strength perfected in weakness is God's preferred method.**
+**Body work — repetition week.** Shrimp, bridge, and sit-out, ten repetitions each side, done slowly and separately. Then the technical stand-up again, twenty times, alternating sides. No partner, no clock, no hurry.
 
-> *"But he said to me, 'My grace is sufficient for you, for my power is made perfect in weakness.'"*  
-> — [**2 Corinthians 12:9**](https://www.bibleref.com/2-Corinthians/12/2-Corinthians-12-9.html)
+**Breath practice — "Up and Down."** Pair the breath with the technical stand-up: exhale as you rise, inhale as you return to the ground. Eight slow repetitions, then four rounds where the breath is the only thing you are paying attention to. This teaches the pattern that keeps people from holding their breath during hard effort, and it teaches that breathing is part of technique rather than an interruption of it.
 
----
+**Concept.** Falling is normal, not failure.
 
-## 54. The Patience with Process
+**Verse.** Micah 7:8 — *"Do not gloat over me, my enemy! Though I have fallen, I will rise."*
 
-**Transformation is slow. The oak does not apologize for not being instant; neither should the soul.**
+**Teaching.** Micah writes to a people who have already been defeated and are telling their enemy not to celebrate too soon. He does not say the fall did not happen, and he does not say it was not serious. He says the falling is not the end of the story, and that the rising belongs to God rather than to the person's own effort. Today you will fall twenty times on purpose, which is the only way anyone ever learns that a fall can be boring. Boring is the goal this week; a fall that frightens you is a fall you will avoid for the rest of your life.
 
-> *"For everything there is a season, and a time for every matter under heaven."*  
-> — [**Ecclesiastes 3:1**](https://www.bibleref.com/Ecclesiastes/3/Ecclesiastes-3-1.html)
-
 ---
-
-## 55. The Lightness of Self-Regard
 
-**Take God seriously; take yourself lightly. The ability to laugh at oneself is a form of humility.**
+### Week 15 · Saturday, April 11, 2026
 
-> *"A joyful heart is good medicine, but a crushed spirit dries up the bones."*  
-> — [**Proverbs 17:22**](https://www.bibleref.com/Proverbs/17/Proverbs-17-22.html)
+**Body work — capacity week.** A ground circuit: get-ups, crawls, bridges, and shrimp, eight minutes continuous but slow, with the option of resting whenever needed. The rule of the circuit is that form breaks the set, not fatigue.
 
----
+**Breath practice — "Crawl Breath."** Nasal breathing only for the whole circuit, mouth closed. If you find yourself needing to open your mouth, that is your signal to slow down or take a break, not a signal to push through. This is a pacing practice, and it is the most portable training tool in this document, because you can use it on a staircase, on a hike, or while carrying groceries.
 
-## 56. The Preservation of Margin
+**Concept.** The repetition of rising.
 
-**Leave space in life for the unexpected. Overcommitment is a form of faithlessness—it assumes no divine interruptions.**
+**Verse.** Proverbs 24:16 — *"For though the righteous fall seven times, they rise again."*
 
-> *"The heart of man plans his way, but the Lord establishes his steps."*  
-> — [**Proverbs 16:9**](https://www.bibleref.com/Proverbs/16/Proverbs-16-9.html)
+**Teaching.** Seven times is a deliberately ridiculous number; it means more times than anyone would count. The proverb's point is not that righteous people are clumsy but that the rising is what marks them, and that it happens repeatedly rather than once. This is why the get-up is the center of the whole curriculum: it is the one skill you will use in old age, in illness, and after surgery, long after you have stopped caring about any of this. Today's circuit is eight minutes of that single verse, repeated until it is ordinary.
 
 ---
 
-## 57. The Discipline of Subtraction
+### Week 16 · Saturday, April 18, 2026
 
-**Growth often comes not by adding but by removing. Prune ruthlessly what does not bear fruit.**
+**Body work — flow and circle week.** A continuous get-up flow: lie down, breathe, rise, step, return, roll to one side, rise again. A partner shadows the same pattern beside you without touching. The circle afterward runs long, and this is the week to bring a friend.
 
-> *"Every branch in me that does not bear fruit he takes away, and every branch that does bear fruit he prunes, that it may bear more fruit."*  
-> — [**John 15:2**](https://www.bibleref.com/John/15/John-15-2.html)
-
----
+**Breath practice — "Long Circle."** Five and a half seconds in and five and a half seconds out, for five minutes, with the eyes soft and the jaw unclenched. This is called resonance breathing because at that pace the heart rate tends to rise and fall with the breath. It is the single most reliable long practice for most people, and it is the one to keep for the rest of your life.
 
-## 58. The Refusal to Retaliate
+**Concept.** The servant is the one on the floor.
 
-**Vengeance belongs to God. To take it is to steal His prerogative and poison your own soul.**
+**Verse.** John 13:14 — *"Now that I, your Lord and Teacher, have washed your feet, you also should wash one another's feet."*
 
-> *"Beloved, never avenge yourselves, but leave it to the wrath of God, for it is written, 'Vengeance is mine, I will repay, says the Lord.'"*  
-> — [**Romans 12:19**](https://www.bibleref.com/Romans/12/Romans-12-19.html)
+**Teaching.** Jesus washes feet in a room where nobody else has offered, and he does it knowing exactly who he is and where he is going. That is the detail worth noticing: he serves from security rather than from need. In this block, the person on the floor is the one doing the work, and in that position there is nothing impressive to look at. If you can be the lowest person in a room and remain unembarrassed, you have found the thing this program is trying to build.
 
 ---
 
-## 59. The Honoring of Limits
+## Block 5 — Grip and Release
+**Weeks 17–20 · Spring · April 25 to May 16 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**Know when to stop. The refusal to honor limits is a form of pride that exhausts the body and starves the soul.**
+**Why this block, why now.** Hands and fingers are the most frequently injured part of any grappling practice, by a wide margin, and almost all of those injuries come from holding on when the right answer was to let go. So this block is deliberately named for both halves: the grip and the release. Spring ground is wet and hands are soft after winter, so tape your fingers if there is tape, and cut your fingernails short before week seventeen.
 
-> *"It is in vain that you rise up early and go late to rest, eating the bread of anxious toil; for he gives to his beloved sleep."*  
-> — [**Psalm 127:2**](https://www.bibleref.com/Psalms/127/Psalm-127-2.html)
+**What a newcomer should expect.** Light grips on a sleeve, an elbow, or the back of the neck, always announced before they happen and always released the moment anyone says stop. Nobody will grab your fingers. If you have arthritis, a previous hand injury, or a ring you cannot remove, tell the leader and you will work the release half of each drill without the grip half.
 
 ---
 
-## 60. The Choice of Blessing Over Cursing
+### Week 17 · Saturday, April 25, 2026
 
-**Bless those who harm you; it breaks the cycle of evil and releases you from bondage to their offense.**
+**Body work — teach week.** Gripping without a jacket: the collar tie behind the neck, the sleeve-and-elbow control, and the release. Taught standing, at walking pace, with the partner's hand placed rather than applied.
 
-> *"Bless those who persecute you; bless and do not curse them."*  
-> — [**Romans 12:14**](https://www.bibleref.com/Romans/12/Romans-12-14.html)
+**Breath practice — "Loose Hands."** Make a fist as you inhale for four, then release completely as you exhale for six, letting the fingers fall open. Eight rounds, then sit for one minute and notice your hands without moving them. This is a practice in letting go, and it is astonishing how many people cannot fully open a hand on command.
 
----
+**Concept.** The grip that holds is not yours.
 
-## 61. The Practice of Secrecy
+**Verse.** John 10:28 — *"I give them eternal life, and they shall never perish; no one will snatch them out of my hand."*
 
-**Keep sacred things hidden. Not everything meant for the soul is meant for public consumption.**
+**Teaching.** Jesus describes his people as held in a hand that nothing can pry open, and he says it in the middle of a conversation about how insecure everything else is. Notice where the security is located: not in the strength of the sheep's grip on him, but in his grip on the sheep. In today's drill you will practice both halves, and the reason is that a person who cannot release a grip is a person being dragged. The one who can open their hand is the one who decides what happens next.
 
-> *"Do not give dogs what is holy, and do not throw your pearls before pigs."*  
-> — [**Matthew 7:6**](https://www.bibleref.com/Matthew/7/Matthew-7-6.html)
-
 ---
-
-## 62. The Readiness to Unlearn
 
-**What you thought you knew may be what blocks what you need to know. Hold knowledge with open hands.**
+### Week 18 · Saturday, May 2, 2026
 
-> *"If anyone thinks he knows something, he does not yet know as he ought to know."*  
-> — [**1 Corinthians 8:2**](https://www.bibleref.com/1-Corinthians/8/1-Corinthians-8-2.html)
+**Body work — repetition week.** Grip and strip, two-minute cooperative rounds, three rounds each, at half speed. The partner grips lightly; you remove the grip; then you swap. Anyone who accelerates gets a friendly reset, and this is said out loud before the first round rather than after.
 
----
+**Breath practice — "Soft Grip."** Hold a rolled towel or a rope in one hand and breathe four in and six out without tightening the hand at all. Six rounds. The instruction is to notice the involuntary squeeze that arrives with each inhale and to let it go. That involuntary squeeze is what this whole block is about.
 
-## 63. The Vigilance Over the Tongue
+**Concept.** Loosening what you are already carrying.
 
-**The tongue is a small rudder that steers the whole ship. Guard it as the helmsman of your destiny.**
+**Verse.** Matthew 11:28 — *"Come to me, all you who are weary and burdened, and I will give you rest."*
 
-> *"If anyone thinks he is religious and does not bridle his tongue but deceives his heart, this person's religion is worthless."*  
-> — [**James 1:26**](https://www.bibleref.com/James/1/James-1-26.html)
+**Teaching.** The invitation in that verse is not to the strong, the disciplined, or the sorted out; it is specifically to the weary and the burdened. There is no qualifying exam, which is fortunate, because the usual reason people do not come is the belief that they should arrive with less to carry. In the drill today the release is the technique, and the grip is only there to give the release something to work against. The same is true of most of the things you are holding this week.
 
 ---
-
-## 64. The Economy of Enough
 
-**Enough is a destination; more is an endless road. Learn to recognize arrival.**
+### Week 19 · Saturday, May 9, 2026
 
-> *"Give me neither poverty nor riches; feed me with the food that is needful for me."*  
-> — [**Proverbs 30:8**](https://www.bibleref.com/Proverbs/30/Proverbs-30-8.html)
+**Body work — capacity week.** Grip endurance: towel hangs if there is a bar, farmer carries if there is weight, and a rope pull if there is rope. Twenty to thirty seconds of work at a time, with full rest between, and an absolute rule against hanging to the point of losing the hand.
 
----
+**Breath practice — "Hang and Breathe."** While hanging from a bar or carrying a heavy weight in one hand, breathe four in and six out, and stop the moment the breathing changes shape. No breath holding, no straining, no closing the throat. This is where the earlier brace work pays off: the body learns that load and calm are not opposites.
 
-## 65. The Willingness to Wait
+**Concept.** Letting go of the old hold.
 
-**Waiting is not wasted time; it is the furnace where patience is forged and faith is refined.**
+**Verse.** Philippians 3:13 — *"Forgetting what is behind and straining toward what is ahead."*
 
-> *"Wait for the Lord; be strong, and let your heart take courage; wait for the Lord!"*  
-> — [**Psalm 27:14**](https://www.bibleref.com/Psalms/27/Psalm-27-14.html)
+**Teaching.** Paul had an impressive past he could have leaned on and a violent past he could have been crushed by, and he writes that he is forgetting both. Forgetting in that sentence does not mean losing the memory; it means no longer using it as a reference point. Most of us have a grip we keep out of habit long after the reason has gone, whether that is a grudge, a role, or a way of describing ourselves. Today's work is heavy on purpose, because it is easier to notice an old hold when your hands are tired.
 
 ---
-
-## 66. The Preference for Hiddenness
 
-**Seek the hidden life. The roots that matter most are underground, invisible, quietly drawing from deep wells.**
+### Week 20 · Saturday, May 16, 2026
 
-> *"For you have died, and your life is hidden with Christ in God."*  
-> — [**Colossians 3:3**](https://www.bibleref.com/Colossians/3/Colossians-3-3.html)
+**Body work — flow and circle week.** Hold, strip, and step, continuously and slowly, with a partner. The block closes with one sentence from each person about what they noticed, and no corrections from anyone. This is also the week to hand the leading of the warm-up to someone who has never done it.
 
----
+**Breath practice — "Open Palm."** Standing or sitting, turn both palms upward, rest them on your knees, and breathe four in and eight out for six rounds. Then let the breath go and sit for two minutes with the palms still open. The gesture is the practice: hands that are open cannot be clutching anything.
 
-## 67. The Mortification of Ambition
+**Concept.** What you carry into the room.
 
-**Ambition for self is a slow poison. Redirect it toward God's glory, and it becomes a different thing entirely.**
+**Verse.** Hebrews 12:1 — *"Let us throw off everything that hinders and the sin that so easily entangles."*
 
-> *"Do nothing from selfish ambition or conceit, but in humility count others more significant than yourselves."*  
-> — [**Philippians 2:3**](https://www.bibleref.com/Philippians/2/Philippians-2-3.html)
+**Teaching.** The image is of a runner taking off a coat, and the writer assumes the runner knows what the coat is. That is the hard part, because most of us are carrying something we have stopped noticing. This block was about hands for a practical reason — hands are where people get hurt — but it was also about the things you are holding that are not in your hands. Before the circle, name one of them to yourself. You do not have to say it out loud, and nobody will ask.
 
 ---
 
-## 68. The Recognition of Seasons
+## Block 6 — Load and Carrying
+**Weeks 21–24 · Spring · May 23 to June 13 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**Every season has its task. Do not grieve the passing of one or grasp at the coming of another.**
+**Why this block, why now.** This is the last block before the heat, so it carries the year's heaviest work, and it is the block that most directly teaches the most repeated command in the New Testament: bear one another's burdens. It is also the block with the best ratio of usefulness to skill, because the mechanics of lifting something heavy without hurting your back are transferable to every remaining day of a person's life.
 
-> *"He has made everything beautiful in its time. Also, he has put eternity into man's heart."*  
-> — [**Ecclesiastes 3:11**](https://www.bibleref.com/Ecclesiastes/3/Ecclesiastes-3-11.html)
+**What a newcomer should expect.** Weight is chosen by the person carrying it, every time, and anyone may drop it without explanation. Nothing is lifted overhead. Nothing is thrown. If a person has a back problem, a heart condition, or a hernia, they carry something light or nothing and they still coach the lift.
 
 ---
 
-## 69. The Surrender of Legacy
+### Week 21 · Saturday, May 23, 2026
 
-**Do not labor for a name that outlasts you. The only legacy that matters is written in heaven.**
+**Body work — teach week.** Safe lifting from the ground: feet under the load, chest up, breathe in, brace, exhale on the lift. Practiced with a sandbag, a water jug, and, for those who volunteer, a partner's upper body in a supported carry.
 
-> *"Do not rejoice in this, that the spirits are subject to you, but rejoice that your names are written in heaven."*  
-> — [**Luke 10:20**](https://www.bibleref.com/Luke/10/Luke-10-20.html)
-
----
+**Breath practice — "Before the Load."** Rehearse the sequence with an empty hand: inhale through the nose, brace the trunk, then exhale slowly through the mouth as you stand up. Eight repetitions with nothing in your hands, then eight with a light weight. This is the practice that prevents the injury, because it puts the breath in the right place in the sequence rather than at the end.
 
-## 70. The Fidelity to Small Things
+**Concept.** Load sharing, not load hiding.
 
-**Attend to the small. Eternity is built from moments, and holiness is forged in the mundane.**
+**Verse.** Galatians 6:2 — *"Carry each other's burdens, and in this way you will fulfill the law of Christ."*
 
-> *"His master said to him, 'Well done, good and faithful servant. You have been faithful over a little; I will set you over much.'"*  
-> — [**Matthew 25:21**](https://www.bibleref.com/Matthew/25/Matthew-25-21.html)
+**Teaching.** The word Paul uses for burden here is the word for a load that is genuinely too heavy for one person, not the ordinary daily weight everyone is expected to manage. That distinction is worth saying clearly to a room full of people who have been told their whole lives to handle it themselves. The command is not to feel bad about someone's load, and not to advise them about it; it is to pick up part of it. Today you will practice picking something up that is too heavy for you alone, with someone else taking the other side.
 
 ---
 
-## 71. The Abandonment of Self-Justification
+### Week 22 · Saturday, May 30, 2026
 
-**Stop explaining yourself. The need to be understood is a chain; freedom lies in being known only by God.**
+**Body work — repetition week.** Carries: twenty meters, rest, twenty meters, six or eight rounds, alternating one-handed and two-handed. Nothing is carried for time; everything is carried for distance and posture.
 
-> *"But with me it is a very small thing that I should be judged by you or by any human court. In fact, I do not even judge myself."*  
-> — [**1 Corinthians 4:3**](https://www.bibleref.com/1-Corinthians/4/1-Corinthians-4-3.html)
+**Breath practice — "Carry Breath."** While carrying, breathe only through the nose. If you cannot, put the weight down, rest, and reduce it. The weight you can carry with a closed mouth is your real working weight, and it is usually much less than the weight people choose.
 
----
+**Concept.** Do not put weights on people.
 
-## 72. The Practice of Ordinary Faithfulness
+**Verse.** Matthew 23:4 — *"They tie up heavy, cumbersome loads and put them on other people's shoulders, but they themselves are not willing to lift a finger to move them."*
 
-**Dramatic moments are rare; ordinary moments are constant. Be faithful in the unremarkable.**
+**Teaching.** Jesus says this about religious leaders, and it is the sharpest thing he says about anyone in the whole Gospel. The failure is not that they had standards; it is that they loaded people and did not help. Any group can drift into this, including this one, and the drift is always well intentioned. So the test we apply to ourselves is simple: does the person carrying the weight get stronger, or do they just get tired? If it is only the second, we have become the people in that verse.
 
-> *"Whatever you do, work heartily, as for the Lord and not for men."*  
-> — [**Colossians 3:23**](https://www.bibleref.com/Colossians/3/Colossians-3-23.html)
-
 ---
-
-## 73. The Willingness to Be Last
 
-**The race to be first reveals misunderstanding of the kingdom. Choose the last place before you are assigned it.**
+### Week 23 · Saturday, June 6, 2026
 
-> *"If anyone would be first, he must be last of all and servant of all."*  
-> — [**Mark 9:35**](https://www.bibleref.com/Mark/9/Mark-9-35.html)
+**Body work — capacity week.** A loaded walk or ruck, twenty-five minutes at a conversational pace, with one hill or stair section repeated three times. Water on the line, and the session ends the moment anyone stops talking.
 
----
+**Breath practice — "Hill Breath."** Four steps in and four steps out on the climb, and the moment nasal breathing fails, you stop and stand until it returns. Nobody advances on a hill by force in this program. This is also where the group learns the difference between the discomfort of effort and the warning of genuine distress, which is a skill that has saved lives.
 
-## 74. The Discipline of Single-Mindedness
+**Concept.** Strength for the weary.
 
-**A divided heart achieves nothing. Pursue one thing with all your being—the pearl of great price.**
+**Verse.** Isaiah 40:31 — *"But those who hope in the Lord will renew their strength. They will soar on wings like eagles."*
 
-> *"One thing I do: forgetting what lies behind and straining forward to what lies ahead, I press on toward the goal."*  
-> — [**Philippians 3:13-14**](https://www.bibleref.com/Philippians/3/Philippians-3-13.html)
+**Teaching.** The promise is made to the weary, and the mechanism in the verse is hope rather than effort. Even youths grow tired and young men stumble, Isaiah says, which is a remarkably honest concession for a promise this large. The renewing in the verse is something received rather than manufactured, and a long walk with weight is a good place to learn the difference. You cannot will your way up a hill; you can only keep breathing and keep going at the pace the hill allows.
 
 ---
 
-## 75. The Acceptance of Unanswered Questions
+### Week 24 · Saturday, June 13, 2026
 
-**Not every question has an answer accessible to mortals. Learn to dwell in mystery without demanding resolution.**
+**Body work — flow and circle week.** A load-sharing relay: pairs move an awkward heavy object across the space, passing it back and forth, with no clock and no winner. Then a mid-year circle, twice as long as usual, with one question: what are you carrying that you did not choose?
 
-> *"The secret things belong to the Lord our God, but the things that are revealed belong to us."*  
-> — [**Deuteronomy 29:29**](https://www.bibleref.com/Deuteronomy/29/Deuteronomy-29-29.html)
-
----
+**Breath practice — "What I Am Carrying."** Five slow breaths, four in and eight out, and on each exhale name silently one weight you are setting down for the next hour. Not forever; just for the next hour. This is the practice of temporary release, which is the only kind most people can believe in at first.
 
-## 76. The Resistance to Accumulation
+**Concept.** Capacity has a source.
 
-**Every possession is a responsibility. Before acquiring, count the cost—not in money, but in attention.**
+**Verse.** John 15:5 — *"Apart from me you can do nothing."*
 
-> *"Take care, and be on your guard against all covetousness, for one's life does not consist in the abundance of his possessions."*  
-> — [**Luke 12:15**](https://www.bibleref.com/Luke/12/Luke-12-15.html)
+**Teaching.** A branch does not work at bearing fruit; it stays attached, and the fruit is a consequence. That is the model Jesus gives for a life that produces anything worth having, and it is the opposite of how most of us were trained to think about effort. This block asked you to carry heavy things, and the reason is not that strength is the goal. The reason is that carrying something heavy is the fastest way to find out how much of your life you are trying to do on your own.
 
 ---
 
-## 77. The Gift of Incompleteness
+## Block 7 — Breath and Pacing
+**Weeks 25–28 · Summer · June 20 to July 11 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**You are unfinished, and that is grace. Completion belongs to the resurrection; process belongs to now.**
+**Why this block, why now.** The breath block arrives in the season when breathing is hardest, which is either bad planning or the whole point. It is the lightest block of the year physically, and that is deliberate: in heat, the correct training response is less work, not more. Sessions start early, last forty-five to fifty minutes, and carry water on the line. Everything this month is about finding the pace you can hold rather than the pace you can survive.
 
-> *"And I am sure of this, that he who began a good work in you will bring it to completion at the day of Jesus Christ."*  
-> — [**Philippians 1:6**](https://www.bibleref.com/Philippians/1/Philippians-1-6.html)
+**What a newcomer should expect.** Shorter sessions, slower movement, more shade, and more sitting still than any other month. If you arrive late and the group is already walking, you have missed nothing that will not be repeated. If you feel dizzy, sit down in the shade, drink water, and tell someone; nobody in this group will think less of you for it.
 
 ---
 
-## 78. The Habit of Praise in Darkness
+### Week 25 · Saturday, June 20, 2026
 
-**Praise when you do not feel it. The sacrifice of praise—offered against the grain—moves heaven.**
+**Body work — teach week.** Naming your own pace: a walk, a fast walk, and a jog, each held for two minutes while reciting a sentence out loud. Then the same three speeds with the mouth closed, so people can feel where nasal breathing forces them to slow down.
 
-> *"Through him then let us continually offer up a sacrifice of praise to God, that is, the fruit of lips that acknowledge his name."*  
-> — [**Hebrews 13:15**](https://www.bibleref.com/Hebrews/13/Hebrews-13-15.html)
+**Breath practice — "Box Breathing."** Inhale through the nose for four seconds, hold for four, exhale for four, hold for four, and repeat ten times. This is the plainest and most widely used breathing pattern there is, and it is worth knowing exactly: four counts, four sides of a square, no strain at any point. If four is uncomfortable, use three, and if you are pregnant or have a heart or lung condition, skip the holds entirely and make it a smooth four in and four out.
 
----
+**Concept.** Breathing is a gift, not a metric.
 
-## 79. The Refusal of Noise
+**Verse.** Genesis 2:7 — *"Then the Lord God formed a man from the dust of the ground and breathed into his nostrils the breath of life."*
 
-**Noise is the enemy of the soul. Guard your ears as you would guard your heart—they are connected.**
+**Teaching.** The first thing God gives the first human being is not a command, a purpose, or a warning; it is breath. Everything else in the story depends on that gift continuing, and none of us arranged for it. In a fitness culture, breathing becomes a number to improve, which is a strange way to treat a gift. This month, the only measurement we care about is whether you can still speak while you move.
 
-> *"For God alone, O my soul, wait in silence, for my hope is from him."*  
-> — [**Psalm 62:5**](https://www.bibleref.com/Psalms/62/Psalm-62-5.html)
-
 ---
-
-## 80. The Holding of Things Loosely
 
-**Grip nothing tightly but God. Everything else is on loan—hold it with open palms, ready to return.**
+### Week 26 · Saturday, June 27, 2026
 
-> *"Naked I came from my mother's womb, and naked shall I return. The Lord gave, and the Lord has taken away; blessed be the name of the Lord."*  
-> — [**Job 1:21**](https://www.bibleref.com/Job/1/Job-1-21.html)
+**Body work — repetition week.** Thirty seconds of easy jogging and thirty seconds of walking, ten rounds, on flat ground and in shade where possible. Everyone finishes able to talk. Anyone who cannot talk has permission to walk the rest.
 
----
+**Breath practice — "Talk Test."** Walk fast enough that you can recite a sentence comfortably but cannot sing. Hold that pace for three minutes with your mouth closed. This is the single most useful fitness tool in this document, because it needs no equipment, no watch, and no numbers, and it is accurate enough for everything this program does.
 
-## 81. The Resistance to Entertainment
+**Concept.** The point of the lungs.
 
-**Amusement means "not thinking." Guard against the anesthesia of constant entertainment that numbs the soul.**
+**Verse.** Psalm 150:6 — *"Let everything that has breath praise the Lord."*
 
-> *"All things are lawful for me, but not all things are helpful. All things are lawful for me, but I will not be dominated by anything."*  
-> — [**1 Corinthians 6:12**](https://www.bibleref.com/1-Corinthians/6/1-Corinthians-6-12.html)
+**Teaching.** The last line of the book of Psalms does not say let everything that is talented, or healthy, or confident; it says everything that has breath. That means the qualification for praise is the thing you are doing right now without thinking about it. If your breathing is the entry requirement, then nobody in this group is disqualified. This is why the breath practice comes before the verse circle rather than after it.
 
 ---
 
-## 82. The Practice of Remembrance
+### Week 27 · Saturday, July 4, 2026
 
-**Remember what God has done. Memory is the antidote to despair—past faithfulness guarantees future provision.**
+**Body work — capacity week.** Twenty to twenty-five minutes of steady movement at a conversational pace, with a heart-rate ceiling of "can still speak a full sentence." No intervals this week. Heat is the load.
 
-> *"I will remember the deeds of the Lord; yes, I will remember your wonders of old."*  
-> — [**Psalm 77:11**](https://www.bibleref.com/Psalms/77/Psalm-77-11.html)
-
----
+**Breath practice — "Heat Protocol."** In heat there are no breath holds, no long exhales that leave you lightheaded, and no counting games. Breathe in through the nose for four and out through the mouth for six, seated in shade, for six rounds only. Then drink water and stop. This is a practice in restraint, and it is the pattern to use on any hot day for the rest of your life.
 
-## 83. The Willingness to Decrease
+**Concept.** Life is on loan.
 
-**Growth in Christ often looks like shrinking in the world. The less of self, the more room for Him.**
+**Verse.** Job 33:4 — *"The Spirit of God has made me; the breath of the Almighty gives me life."*
 
-> *"He must increase, but I must decrease."*  
-> — [**John 3:30**](https://www.bibleref.com/John/3/John-3-30.html)
+**Teaching.** Job says this in the middle of an argument about whether he deserves what has happened to him, and it is his one unshakeable starting point. His life is not his own possession; it is on loan and held open by something outside him. A hot July session teaches the same thing more cheaply than Job learned it. You do not get to decide how much heat your body tolerates, and pretending otherwise is how people end up in an ambulance.
 
 ---
 
-## 84. The Pursuit of Purity
+### Week 28 · Saturday, July 11, 2026
 
-**A pure heart sees God. Guard against the thousand small compromises that cloud the vision.**
+**Body work — flow and circle week.** A slow, breath-led flow with no clock and no counting: stand, walk, stop, breathe, move on. The circle is held in shade and runs long, and this is the week to bring someone who has been curious but nervous.
 
-> *"Blessed are the pure in heart, for they shall see God."*  
-> — [**Matthew 5:8**](https://www.bibleref.com/Matthew/5/Matthew-5-8.html)
+**Breath practice — "In the Shade."** Five minutes of silence with a wide, soft gaze, looking at nothing in particular. Name silently, once, everything you can see at the edges of your vision, then everything you can hear, without turning your head. Then breathe four in and six out, six rounds, and stop. This is the awareness practice that the whole year is quietly building toward.
 
----
+**Concept.** Breathe in, sent out.
 
-## 85. The Stewardship of Energy
+**Verse.** John 20:22 — *"And with that he breathed on them and said, 'Receive the Holy Spirit.'"*
 
-**Energy is finite and sacred. Spend it on what matters; refuse to hemorrhage it on what does not.**
+**Teaching.** Jesus breathes on his frightened friends in a locked room and gives them the Spirit, and the next thing he does is send them. The breath and the sending are the same event, which is worth sitting with in a month devoted to breathing. The pattern in Scripture is consistent: God fills a person and then points them at somebody else. If this practice only ever makes you calmer, it has stopped halfway.
 
-> *"So teach us to number our days that we may get a heart of wisdom."*  
-> — [**Psalm 90:12**](https://www.bibleref.com/Psalms/90/Psalm-90-12.html)
-
 ---
 
-## 86. The Embrace of Dependence
+## Block 8 — Balance and Uneven Ground
+**Weeks 29–32 · Summer · July 18 to August 8 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**Independence is illusion. The sooner you accept dependence on God, the sooner you discover true strength.**
+**Why this block, why now.** Balance is the physical skill with the greatest effect on how long a person lives independently, and it is the one nobody trains because it is boring and it makes you look clumsy. Summer is the right time because it can be done barefoot on grass, at low intensity, in the shade, with a great deal of standing around. It is also the block where the awareness practice gets its fullest expression, because balance is what happens when attention and body finally cooperate.
 
-> *"I am the vine; you are the branches. Whoever abides in me and I in him, he it is that bears much fruit, for apart from me you can do nothing."*  
-> — [**John 15:5**](https://www.bibleref.com/John/15/John-15-5.html)
+**What a newcomer should expect.** No falling this month. Every balance drill has a wall, a partner's hand, or a chair within reach, and using the support is not cheating; it is the drill. You will be asked to stand on one leg with your eyes closed, which is harder than it sounds and which nobody does gracefully the first time.
 
 ---
-
-## 87. The Obedience Before Understanding
 
-**Sometimes you must obey before you understand. Clarity follows obedience more often than it precedes it.**
+### Week 29 · Saturday, July 18, 2026
 
-> *"If anyone's will is to do God's will, he will know whether the teaching is from God."*  
-> — [**John 7:17**](https://www.bibleref.com/John/7/John-7-17.html)
+**Body work — teach week.** Standing on one leg: eyes open and near a wall, then eyes open and away from the wall, then eyes closed with one fingertip on the wall. Twenty seconds each, both sides, three rounds. Barefoot on grass if the ground is clean.
 
----
+**Breath practice — "One Leg, One Breath."** Stand on one foot and breathe four in and six out, five breaths. Do not correct the wobble; let the ankle do its small work and keep the breath unchanged. Then swap feet. The practice is to notice that the wobble and the breath are connected, and that steadying the breath steadies the standing.
 
-## 88. The Gladness in Anonymity
+**Concept.** Ponder the path of your feet.
 
-**Rejoice when no one knows your name. The God who sees in secret is preparing public vindication in His time.**
+**Verse.** Proverbs 4:26 — *"Give careful thought to the paths for your feet and be steadfast in all your ways."*
 
-> *"Humble yourselves, therefore, under the mighty hand of God so that at the proper time he may exalt you."*  
-> — [**1 Peter 5:6**](https://www.bibleref.com/1-Peter/5/1-Peter-5-6.html)
+**Teaching.** The proverb assumes that feet go where attention sends them, and that most of us are not paying attention. Careful thought in that sentence is not worry; it is the ordinary deliberation of a person who knows where they are going. Standing on one leg makes the connection obvious, because the moment your mind drifts, your body follows. Anyone who has ever tripped while thinking about something else has already tested this verse.
 
 ---
 
-## 89. The Refusal of Self-Promotion
+### Week 30 · Saturday, July 25, 2026
 
-**Let another praise you; self-promotion diminishes what it attempts to magnify.**
+**Body work — repetition week.** Step-overs, walking a curb or a rope line, and the single-leg hip hinge with no weight. Slow, repeated, with a partner nearby and a great deal of standing around in the shade between sets.
 
-> *"Let another praise you, and not your own mouth; a stranger, and not your own lips."*  
-> — [**Proverbs 27:2**](https://www.bibleref.com/Proverbs/27/Proverbs-27-2.html)
-
----
+**Breath practice — "Curb Breath."** Walk a line or a curb and take one breath for every three steps: in for three steps, out for three steps. If you have to stop to keep the count, stop. This is coordination training with a low ceiling, which makes it suitable for heat and suitable for beginners.
 
-## 90. The Daily Dying
+**Concept.** A lamp to your feet.
 
-**Die daily to self. Resurrection power is available only to those who have first consented to death.**
+**Verse.** Psalm 119:105 — *"Your word is a lamp for my feet, a light on my path."*
 
-> *"I die every day!"*  
-> — [**1 Corinthians 15:31**](https://www.bibleref.com/1-Corinthians/15/1-Corinthians-15-31.html)
+**Teaching.** A lamp for the feet lights about one step ahead, not the whole road. That is a frustrating amount of light if you want a map, and it is exactly the amount you need if you are actually walking. The psalmist is not describing a plan; he is describing a person who can see the next step and takes it. This month's drills are all one step at a time, on purpose.
 
 ---
 
-## 91. The Guard Over the Heart
+### Week 31 · Saturday, August 1, 2026
 
-**The heart is the wellspring; everything flows from it. Guard it above all else, for it determines the course of life.**
+**Body work — capacity week.** A balance circuit at low intensity: single-leg stands, step-overs, slow line walking, and a low hurdle or log to step across. Three rounds with full rest between, in shade, with water.
 
-> *"Keep your heart with all vigilance, for from it flow the springs of life."*  
-> — [**Proverbs 4:23**](https://www.bibleref.com/Proverbs/4/Proverbs-4-23.html)
+**Breath practice — "Wide Field."** Stand still and look at the horizon, or at the furthest thing you can see. Without moving your eyes to the center of anything, let your attention spread out until you are aware of what is happening at the left and right edges of your vision. Hold that wide attention and breathe four in and six out for six rounds. Then keep the wide field while you stand on one leg. This is the core practice of the whole year: gentle, unhurried, and intensely aware of everything in the space.
 
----
-
-## 92. The Freedom of Low Expectations
+**Concept.** The gaze determines the balance.
 
-**Expect little from the world; expect everything from God. This reordering prevents both disappointment and idolatry.**
+**Verse.** Matthew 14:29–30 — *"Then Peter got down out of the boat, walked on the water and came toward Jesus. But when he saw the wind, he was afraid."*
 
-> *"Put not your trust in princes, in a son of man, in whom there is no salvation."*  
-> — [**Psalm 146:3**](https://www.bibleref.com/Psalms/146/Psalm-146-3.html)
+**Teaching.** Peter does the impossible thing while looking at Jesus, and then he shifts his gaze to the wind and immediately does the ordinary thing, which is sink. The text is careful about the sequence: he saw the wind, and then he was afraid, and then he went down. Attention came first. This is why we practice a wide field rather than a narrow stare, because a person whose attention is fixed on one threat cannot see the two exits beside it.
 
 ---
 
-## 93. Presence in the Present Hunt
+### Week 32 · Saturday, August 8, 2026
 
-**Be STILL and HUNT. Memories of past will come to you; the future on the distant horizon will be here soon enough, but only the present moment is the venue for faithfulness.**
+**Body work — flow and circle week.** A balance flow, unhurried: stand, shift, single leg, step over, walk the line, stop, breathe. A partner is available for a hand at any point. The season closes with a long circle, and this is the week to hand the warm-up to a first-time leader.
 
-> *"Therefore do not be anxious about tomorrow, for tomorrow will be anxious for itself. Sufficient for the day is its own trouble."*  
-> — [**Matthew 6:34**](https://www.bibleref.com/Matthew/6/Matthew-6-34.html)
-
----
+**Breath practice — "Gaze and Breath."** Fix your eyes on one small point for one minute while breathing four in and six out. Then soften your eyes to the wide field for one minute with the same breath. Alternate three times. Notice which one your body prefers, and notice that you can choose.
 
-## 94. The Long Obedience
+**Concept.** Fixing your eyes on Jesus.
 
-**Discipleship is not a sprint but a marathon. Perseverance matters more than intensity.**
+**Verse.** Hebrews 12:2 — *"Fixing our eyes on Jesus, the pioneer and perfecter of faith."*
 
-> *"And let us not grow weary of doing good, for in due season we will reap, if we do not give up."*  
-> — [**Galatians 6:9**](https://www.bibleref.com/Galatians/6/Galatians-6-9.html)
+**Teaching.** The verb in that sentence is a deliberate one: it means to look away from one thing and toward another, not simply to look. The runner in the image is not staring vaguely at the sky; they have chosen a point and are refusing to be turned. Today's practice gives you both settings, the narrow and the wide, and the point is that you can move between them on purpose. Fear grabs the narrow setting and will not let go. Faith chooses it, and then chooses again.
 
 ---
 
-## 95. The Wisdom of Delay
+## Block 9 — Cooperative Flow and Mercy
+**Weeks 33–36 · Summer · August 15 to September 5 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**Do not rush decisions. What feels urgent often is not; wisdom frequently wears the garment of patience.**
+**Why this block, why now.** This is the first block of the year with continuous partner movement, and it arrives eight months in, after people have learned to stand, to move, to escape, to carry, and to breathe. Even now, there are no live rounds, no submissions, no striking, and no scoring. What there is, is two people moving slowly through positions, one giving way to the other by agreement, with a third person watching. It is the least impressive block of the year and the one that changes people the most.
 
-> *"The plans of the diligent lead surely to abundance, but everyone who is hasty comes only to poverty."*  
-> — [**Proverbs 21:5**](https://www.bibleref.com/Proverbs/21/Proverbs-21-5.html)
+**What a newcomer should expect.** You will be paired with someone experienced, the pace is agreed out loud before every round, and either person can stop the round at any time by saying the word "reset." A referee watches every pair. Nobody will win anything, and there is nothing to win.
 
 ---
 
-## 96. The Treasure of Trials
+### Week 33 · Saturday, August 15, 2026
 
-**Trials are not interruptions but curriculum. The testing produces steadfastness, and steadfastness produces maturity.**
+**Body work — teach week.** Cooperative flow: one person moves slowly toward a position, the other responds slowly, and both stop before anything locks. Half speed, no resistance, no grabbing, and a spoken "reset" that returns both people to standing.
 
-> *"Count it all joy, my brothers, when you meet trials of various kinds, for you know that the testing of your faith produces steadfastness."*  
-> — [**James 1:2-3**](https://www.bibleref.com/James/1/James-1-2.html)
+**Breath practice — "Fifty Percent Breath."** In flow, breathe loudly enough that your partner can hear you. Your breathing is the pace signal: if they can hear you, the speed is right, and if they cannot, you are working too hard and the round slows down. This makes the breath a shared instrument instead of a private one.
 
----
+**Concept.** Peacemaking is an action.
 
-## 97. The Freedom from the Need to Fix
+**Verse.** Matthew 5:9 — *"Blessed are the peacemakers, for they will be called children of God."*
 
-**You cannot save anyone. Only God can. Release the burden of other people's outcomes.**
+**Teaching.** Notice that Jesus does not say blessed are the peacekeepers, and the difference is the whole block. A peacekeeper avoids the conflict; a peacemaker walks into it slowly and does something about it. That requires a body that is not afraid, which is why this drill comes in week thirty-three rather than week three. Half speed is not a compromise; it is the training condition that makes peacemaking possible.
 
-> *"For by grace you have been saved through faith. And this is not your own doing; it is the gift of God."*  
-> — [**Ephesians 2:8**](https://www.bibleref.com/Ephesians/2/Ephesians-2-8.html)
-
 ---
-
-## 98. The Acceptance of Mystery
 
-**Not everything will make sense on this side of eternity. Peace comes from accepting mystery, not resolving it.**
+### Week 34 · Saturday, August 22, 2026
 
-> *"Oh, the depth of the riches and wisdom and knowledge of God! How unsearchable are his judgments and how inscrutable his ways!"*  
-> — [**Romans 11:33**](https://www.bibleref.com/Romans/11/Romans-11-33.html)
+**Body work — repetition week.** Two-minute flow rounds, three each, referee-supervised, positional only, with no submissions and no finishing. The referee stops the round at the first sign of confusion, irritation, or speed, and everyone thanks the referee out loud.
 
----
+**Breath practice — "Referee Breath."** The person watching breathes four in and six out and scans the whole space, not just the pair in front of them. The pair breathes together at half speed. Afterward, the referee reports what they saw, and the report is about pace and breathing rather than about who did well.
 
-## 99. The Quiet Confidence
+**Concept.** As far as it depends on you.
 
-**True confidence is quiet; insecurity is loud. Rest in who God says you are, and words become unnecessary.**
+**Verse.** Romans 12:18 — *"If it is possible, as far as it depends on you, live at peace with everyone."*
 
-> *"For thus said the Lord God, the Holy One of Israel, 'In returning and rest you shall be saved; in quietness and in trust shall be your strength.'"*  
-> — [**Isaiah 30:15**](https://www.bibleref.com/Isaiah/30/Isaiah-30-15.html)
+**Teaching.** Paul adds two qualifiers that most people skip: if it is possible, and as far as it depends on you. That means peace is not always achievable, and that the part you are responsible for is only your part. This is a freeing sentence for anyone who has spent years trying to manage somebody else's temper. In the drill today, you are responsible for your own pace, your own hands, and your own words, and for nothing else.
 
 ---
-
-## 100. The Final Trust
-
-**In the end, there is only this: Trust. Trust the One who began the work, who sustains the work, and who will complete it.**
-
-> *"Into your hand I commit my spirit; you have redeemed me, O Lord, faithful God."*  
-> — [**Psalm 31:5**](https://www.bibleref.com/Psalms/31/Psalm-31-5.html)
-
-## Summary
-
-*God is able to "perfect" His people, when they choose to trust Him and allow themselves to be shaped by His grace. My obituary is still in progress because my life is still being written—not by my own hand, but by the Lord who knew me before I was formed and consecrated me before I was born.*
-
-> *"Trust in the Lord with ALL your heart, and do not lean on your own understanding. In all your ways acknowledge him, and he will make straight your paths."*  
-> — [**Proverbs 3:5-6**](https://www.bibleref.com/Proverbs/3/Proverbs-3-5.html)
-
-> *"He who calls you is faithful; the Creator who made you will perfect you."*  
-> — [**1 Thessalonians 5:24**](https://www.bibleref.com/1-Thessalonians/5/1-Thessalonians-5-24.html)
-
-
-# **Make CITIZENSHIP Great Again!** 
-
-### *[Eliminating Inefficiency In Goverment and Practicing Distributed Self-Defense in the Community](https://github.com/MarkBruns/Adopt-A-DOGE)*
-
-## *200 Modules -- Forty Modules/Each Phase*
-
-**Phase 0 though Phase 4**
-
-[Phase 0: Spiritual Foundation and Ignition](#phase-0-foundation--ignition)
-
-[Phase 1: Personal Mastery through Solo Drills and Discipline](#phase-1-personal-mastery-through-solo-drills-and-discipline)
-
-[Phase 2: Practical Testing and Validation with Real Conditions](#phase-2-practical-testing-and-validation-with-real-conditions)
-
-[Phase 3: Community Adaptation and Extension](#phase-3-community-adaptation-and-extension)
-
-[Phase 4: Regional Scaling and Intelligence Networks](#phase-4-regional-scaling-and-intelligence-networks)
-
-[Contact \& Collaboration {#contact}](#contact--collaboration-contact)
-
-
-## Phase 0: Foundation & Ignition
-
-**Module 0.1: Daily Adoration of the Holy Trinity**  
-Begin your day with gratitude jounaling as a contemplative prayer exercise centering on the Father, Son, and Holy Spirit as the ultimate source of strength and protection, establishing the spiritual core that undergirds all physical drills in Module 0.5 and community service in later phases.  
 
-**Module 0.2: Scripture Study on Biblical Warriors and Peace**  
-Meditate on passages like Psalm 144 and Ephesians 6, discerning spiritual warfare from physical self-defense, which prepares the mindset for practical awareness modules like 0.10 on health risks and branches into Phase 1 martial drills.  
+### Week 35 · Saturday, August 29, 2026
 
-**Module 0.3: Personal Health Audit and Prayer**  
-Conduct a prayerful inventory of your current physical condition, diet, and fitness level, identifying risks from poor health or injury, linking to gardening Module 0.15 for better nutrition and prerequisite for fitness drills in Phase 1.  
+**Body work — capacity week.** Technical rounds used as conditioning: continuous slow flow for four rounds of three minutes, with the referee keeping the pace honest. Effort is deliberately capped; anyone breathing hard is asked to slow down rather than stop.
 
-**Module 0.4: Solo Breathing and Centering Exercises**  
-Practice mindful breathing combined with short prayers of adoration to build mental resilience and body awareness, a foundation for all subsequent martial arts solo drills and stress management in threat awareness Module 0.12.  
+**Breath practice — "No Clench."** During a technical round, keep your jaw loose, your shoulders down, and your hands relaxed, and breathe four in and six out. At the end of the round, check whether your jaw aches. Almost everyone discovers they have been clenching for three minutes without noticing, which tells you what you do during a difficult conversation.
 
-**Module 0.5: Basic Bodyweight Mobility Drills**  
-Perform daily solo mobility routines focusing on joints and core strength inspired by wrestling fundamentals, while reciting Scripture, building toward heavy bag work in Phase 1 and protecting personal health as per Module 0.3.  
+**Concept.** A soft answer.
 
-**Module 0.6: Introduction to Permaculture, Gardening, Edible Landscaping Concepts**  
-Time in the garden is for contemplative prayer. Study and plan a small garden or landscaping project with prayer for stewardship of God's creation, connecting spiritual growth to self-reliance and nutrition improvements referenced in health audits.  
+**Verse.** Proverbs 15:1 — *"A gentle answer turns away wrath, but a harsh word stirs up anger."*
 
-**Module 0.7: Prayer Walking in Neighborhood**  
-Engage in prayer walks observing community needs and potential risks without intrusion, fostering relationships and intelligence gathering that feeds into news sharing modules and community helping in Phase 3.  
+**Teaching.** The proverb is not advice about being nice; it is an observation about mechanics, in the same way that a lever is a mechanical observation. A harsh word adds energy to a situation and a gentle one removes it, and this happens whether or not anybody deserves it. Notice that the gentle answer does not require you to agree, to give in, or to pretend. It requires only that you not add fuel, and that is a physical skill as much as a verbal one.
 
-**Module 0.8: Financial Viability Self-Assessment**  
-Prayerfully review personal finances and professional skills, acknowledging threats from instability, which ties into professional development branches and enables better service to others later.  
-
-**Module 0.9: Disease and Injury Prevention Basics**  
-Learn fundamental hygiene, first aid, and preventive health measures through study and prayer, prerequisite for all defense activities and adjacent to diet/nutrition modules.  
-
-**Module 0.10: Basic Nutrition and Diet Realignment**  
-Without being too zealous or rule-based about this, begin adjusting diet toward more whole foods grown locally or getting more things from a personal garden (0.6), praying for discipline, addressing bad diet risks and supporting fitness for martial lifestyle.  
-
-**Module 0.11: Solo Shadow Boxing with Prayer**  
-Incorporate simple muay thai heavy bag speed drills, shadow boxing and different movement drills while meditating on peace and protection, a gentle entry to Christian martial arts that alludes to later advanced techniques in Phase 1.  
-
-**Module 0.12: Daily News Intake with Discernment**  
-Mostly this is about learning to AVOID any need for routine news intake. Review gists or headlines of local and global news through a prayerful, biblical lens to gather intelligence on threats, sharing insights selectively as per Module 0.20, building awareness without fear.  
-
-**Module 0.13: Journaling Spiritual Insights and Observations**  
-Maintain an Examen journal of daily spiritual reflections, health progress, and observed community conditions, serving as personal knowledge base and prerequisite for intelligence sharing.  
-
-**Module 0.14: Basic Stretching Routine with Worship**  
-Daily stretching paired with worship music or psalms, enhancing flexibility for future wrestling or self-defense while recentering on God.  
-
-**Module 0.15: Starting a Small Herb or Vegetable Garden**  
-It's easy to plant things, but the real value is in tending a simple garden plot as an act of faith and stewardship, directly improving diet (0.10) and providing meditative solo activity.  
-
-**Module 0.16: Listening to Sermons on Service and Humility**  
-Regularly blog or perform deep investigations into the teachings on imitating Christ in service, applying to how one approaches helping community members in their self-defense journeys later.  
-
-**Module 0.17: Posture and Balance Awareness Drills**  
-Solo exercises improving posture and balance and gait, essential for any physical defense and tied to overall health foundation.  
-
-**Module 0.18: Budgeting for Self-Reliance Tools**  
-Create a simple budget allocating for basic tools like gardening equipment or exercise mats, linking financial module to practical preparations.  
-
-**Module 0.19: Prayer for Community Protection**  
-Dedicated prayer sessions interceding for neighbors' safety and well-being, igniting the service ethos for relationship-building through help in private journeys.  
-
-**Module 0.20: Basic Intelligence Note-Taking on Local Events**  
-Note local incidents or trends prayerfully, preparing to share curated, helpful information with trusted contacts as the tree branches out.  
-
-**Module 0.21: Solo Core Strength Building**  
-Daily planks and core exercises integrated with breath prayers, foundational for martial arts and injury prevention.  
-
-**Module 0.22: Study on Nonviolence and Just Defense**  
-Explore Christian perspectives on peace and when force may be necessary, guiding all defense modules ethically.  
-
-**Module 0.23: Hydration and Sleep Habit Formation**  
-Establish routines for proper hydration and rest, critical for health/fitness and cognitive clarity in intelligence gathering.  
-
-**Module 0.24: Mapping Personal Property or Local Area**  
-Create simple maps of home or neighborhood for awareness, aiding in landscaping plans and basic defense considerations.  
-
-**Module 0.25: Memorization of Key Bible Verses on Strength**  
-Memorize verses like Philippians 4:13 or Isaiah 40:31, to recall during physical challenges in drills.  
-
-**Module 0.26: Introduction to Home Food Preservation**  
-Learn basic methods to preserve garden produce, enhancing self-reliance and financial viability.  
-
-**Module 0.27: Mindful Walking Meditation**  
-Walk while focusing on gratitude and adoration, combining exercise with spiritual practice.  
-
-**Module 0.28: Identifying Personal Weaknesses in Character**  
-Self-examination for sins or habits hindering growth, prerequisite for true discipleship in the lifestyle.  
-
-**Module 0.29: Basic First Aid Kit Assembly and Training**  
-Assemble and learn to use a basic kit, addressing injury risks directly.  
-
-**Module 0.30: Daily Gratitude Practice for God's Provision**  
-Cultivate thankfulness, reinforcing spiritual foundation amid awareness of threats.  
-
-**Module 0.31: Light Resistance Band Exercises**  
-Incorporate bands for strength building in solo setting, preparatory for more advanced Phase 1.  
-
-**Module 0.32: Community Resource Inventory**  
-List local churches, services, and potential allies prayerfully for future collaboration.  
-
-**Module 0.33: Vocal Prayer and Declaration Drills**  
-Practice speaking prayers aloud while moving, building confidence and integrating faith with action.  
-
-**Module 0.34: Soil Testing and Garden Prep**  
-Prepare soil for planting, hands-on stewardship linking to landscaping.  
-
-**Module 0.35: Study Christian Biographies of Servants**  
-Read about figures who combined faith and practical service, modeling the lifestyle.  
-
-**Module 0.36: Balance Board or Simple Proprioception Drills**  
-Improve balance for better physical capability and injury avoidance.  
-
-**Module 0.37: Weekly Fast and Prayer Day**  
-Incorporate fasting for spiritual discipline and health benefits.  
-
-**Module 0.38: Basic Hand Tool Proficiency**  
-Practice safe use of garden or home tools, building practical skills.  
-
-**Module 0.39: Reflection on Citizenship as Service**  
-Meditate on biblical call to be salt and light in community, tying to overall mission.  
-
-**Module 0.40: Commitment Prayer and Vision Casting**  
-End Phase 0 with dedicated prayer committing to the journey, previewing Phase 1 drills and the protective tree of modules for the community.  
-
 ---
-
-## Phase 1: Personal Mastery through Solo Drills and Discipline
-
-**Module 1.1: Advanced Lectio Divina on Martial Virtues**  
-Deepen Scripture meditation on Nehemiah’s wall-building and David’s preparation, building spiritual fortitude that prerequisites all Phase 1 physical drills and branches into ethical debate in Module 1.22.  
-
-**Module 1.2: Daily Heavy-Bag Striking Routines with Prayer**  
-Execute structured solo striking sessions on a heavy bag while reciting protection psalms, progressing from Phase 0 shadow work and supporting core strength for wrestling branches.  
-
-**Module 1.3: Expanded Garden Plot Development**  
-Scale the small garden from Module 0.15 into a full edible landscape bed, performing labor as worship to improve nutrition and self-reliance while enhancing physical conditioning.  
-
-**Module 1.4: Progressive Bodyweight Strength Circuits**  
-Perform escalating circuits of push-ups, squats, and burpees integrated with breath prayers, testing personal limits from Phase 0 mobility and preparing injury-resistant fitness for later phases.  
-
-**Module 1.5: Solo Grappling Drills on Mat**  
-Practice hip escapes, bridges, and guard retention on a wrestling mat as meditative movement, adjacent to striking routines and foundational for any future partner validation.  
-
-**Module 1.6: Nutrition Tracking and Meal Prep from Garden**  
-Log and prepare meals using home-grown produce, addressing bad-diet risks identified in Phase 0 audits and fueling energy for daily drills.  
-
-**Module 1.7: Situational Awareness Drills While Gardening**  
-While tending landscaping, practice 360-degree scanning and threat assessment, combining Phase 0 prayer walks with practical intelligence gathering.  
-
-**Module 1.8: Professional Development Micro-Habits**  
-Dedicate 20 minutes daily to skill-building (e.g., online course) tied to financial viability, enabling greater capacity to help others in Phase 3.  
-
-**Module 1.9: Injury Recovery and Mobility Maintenance**  
-Implement daily foam-rolling and targeted mobility from Phase 0 stretching, preventing setbacks and supporting consistent martial arts progression.  
-
-**Module 1.10: Prayerful Debate of Self-Defense Scenarios**  
-Mentally rehearse ethical responses to common threats (disease outbreaks, financial stress, physical confrontation), recording insights in journal for later sharing.  
-
-**Module 1.11: Expanded Intelligence Notebook System**  
-Organize notes from daily news review into categorized threat logs, building a personal knowledge base that feeds curated sharing in Module 1.32.  
-
-**Module 1.12: Endurance Running or Rucking with Scripture**  
-Incorporate weighted walks or runs while memorizing and reciting verses, merging cardiovascular fitness with spiritual recentering.  
-
-**Module 1.13: Basic Weapon Familiarization (Unloaded Dry-Fire)**  
-Safe solo handling and dry-fire practice of permitted tools with prayer for stewardship, building from awareness modules and always secondary to spiritual and physical foundations.  
-
-**Module 1.14: Home Food Storage and Rotation Drills**  
-Practice preserving and rotating garden produce and staples, directly countering financial and supply risks while reinforcing self-reliance.  
-
-**Module 1.15: Solo Wrestling Flow Drills**  
-Create continuous movement sequences on the mat, improving timing and flow as an extension of Phase 0 core work.  
-
-**Module 1.16: Weekly Health Metrics Testing**  
-Track weight, blood pressure, and energy levels prayerfully, experimenting with adjustments and documenting results for personal mastery.  
-
-**Module 1.17: Edible Perennial Planting Projects**  
-Add fruit trees or berry bushes to landscaping, performing the labor as exercise and long-term community asset planning.  
 
-**Module 1.18: Breath-Controlled Striking Power Development**  
-Focus on explosive yet controlled strikes synchronized with prayerful exhales, advancing Phase 0 basics toward functional capability.  
+### Week 36 · Saturday, September 5, 2026
 
-**Module 1.19: Budget Review and Investment in Tools**  
-Reassess finances quarterly to fund mats, bags, or garden expansion, linking professional growth to practical preparedness.  
+**Body work — flow and circle week.** Full cooperative flow, slow, with a referee, ending with teach-back: each pair shows the group one thing they learned this month, in thirty seconds. The season closes with a shared meal if the group wants one, and no awards of any kind.
 
-**Module 1.20: Mental Rehearsal of De-Escalation**  
-Visualize and verbally practice Christ-like de-escalation phrases during solo drills, integrating nonviolence ethos with readiness.  
+**Breath practice — "Unclench."** Sitting still, move your attention from your jaw to your shoulders, to your hands, to your belly, to your feet, and let each one soften on a long exhale. Go around that circuit six or seven times over five minutes, one slow exhale at each stop, and do not hurry the jaw. This is the practice to use in a car before you walk into your own house.
 
-**Module 1.21: Advanced Balance and Proprioception Circuits**  
-Use balance boards or uneven surfaces during movement drills, enhancing stability for real-world defense and injury prevention.  
+**Concept.** The round has no retaliation.
 
-**Module 1.22: Internal Ethical Debate Journal**  
-Record reasoned reflections on when citizen defense aligns with faith, prerequisite for Phase 2 real-condition testing.  
+**Verse.** 1 Thessalonians 5:15 — *"Make sure that nobody pays back wrong for wrong, but always strive to do what is good for each other and for everyone else."*
 
-**Module 1.23: Sleep Optimization and Recovery Protocols**  
-Experiment with routines to maximize restorative sleep, supporting all physical and cognitive efforts.  
+**Teaching.** Paul writes this to a church that was being harassed, which means he is not describing an easy situation. The instruction is not to pretend the wrong did not happen; it is to refuse the second wrong that retaliation would add. In flow, this is the moment when your partner makes a mistake and you have a choice about whether to punish it. Everyone gets that choice many times in a three-minute round, and it is the same choice you get in traffic.
 
-**Module 1.24: Neighborhood Mapping Updates**  
-Revise personal area maps with new garden features or observed changes, sharpening intelligence capability.  
-
-**Module 1.25: Scripture Memorization for High-Stress Moments**  
-Commit additional verses on courage and wisdom to memory for instant recall during drills or real events.  
-
-**Module 1.26: Small-Group Resource Sharing Prep**  
-Organize digital or printed summaries of Phase 0-1 learnings for voluntary future sharing.  
-
-**Module 1.27: Cardio Intervals with Worship**  
-Alternate high-intensity intervals with worship music or psalms, building endurance as spiritual practice.  
-
-**Module 1.28: Soil Amendment and Composting Mastery**  
-Refine garden soil health techniques, turning labor into meditative fitness and self-sufficiency.  
-
-**Module 1.29: Curated News Summary Creation**  
-Synthesize weekly intelligence notes into concise, faith-filtered updates for personal reference.  
-
-**Module 1.30: Light Partner-Drill Simulation (Solo Visualization)**  
-Mentally rehearse controlled partner scenarios alone, preparing safely for Phase 2 testing.  
-
-**Module 1.31: Financial Goal Setting for Self-Defense Tools**  
-Set specific savings targets for protective or training equipment, tied to overall viability.  
-
-**Module 1.32: Personal Knowledge Base Refinement**  
-Organize all journals into a simple open-source-style personal wiki, ready for selective community use later.  
-
-**Module 1.33: Daily Adoration Integrated with Drills**  
-Perform every solo session with explicit Trinitarian adoration, ensuring spiritual primacy.  
-
-**Module 1.34: Advanced First-Aid Skill Drills**  
-Practice bandaging and splinting on self or dummies, reinforcing Phase 0 kits under movement.  
-
-**Module 1.35: Character Reflection on Service Readiness**  
-Weekly examen focused on readiness to help others without pride, preparing Phase 3 outreach.  
-
-**Module 1.36: Tool Maintenance and Safety Drills**  
-Regularly maintain garden and training tools safely, building practical proficiency.  
-
-**Module 1.37: Fasting Integrated with Training**  
-Occasional fasted light drills to build spiritual and physical resilience.  
-
-**Module 1.38: Vision Review and Adjustment**  
-Monthly review of personal progress against the protective tree vision.  
-
-**Module 1.39: Gratitude for Incremental Mastery**  
-Daily thanksgiving for Phase 1 gains, recentering on God’s grace.  
-
-**Module 1.40: Phase 1 Capstone Commitment**  
-Conclude with prayer committing solo mastery to future community service, bridging to Phase 2 validation.  
-
 ---
-
-## Phase 2: Practical Testing and Validation with Real Conditions
-
-**Module 2.1: Simulated Real-World Scenario Drills**  
-Run timed solo or low-partner scenarios incorporating Phase 1 skills under mild stress (e.g., fatigue, weather), validating effectiveness and linking back to spiritual centering from Phase 0.  
-
-**Module 2.2: Light Collaboration with Local LEOs for Feedback**  
-Seek voluntary, informal observation from law-enforcement contacts on citizen drills, testing practicality while maintaining open-source ethos and feeding insights into Module 2.22 ethical reviews.  
-
-**Module 2.3: Stress-Test Gardening Under Time Pressure**  
-Perform garden maintenance drills while simulating urgent conditions, reinforcing physical fitness and food security as real-risk mitigators.  
-
-**Module 2.4: Health Metrics Under Load Testing**  
-Conduct fitness tests (e.g., timed circuits) while monitoring vitals, addressing injury or disease risks identified earlier and documenting for intelligence sharing.  
-
-**Module 2.5: Live-Fire or Functional Weapon Validation (Range Safety)**  
-Safe, legal range sessions focused on accuracy and control, always secondary to unarmed foundations and integrated with prayer for responsible stewardship.  
-
-**Module 2.6: Debate and Record Ethical Case Studies**  
-Analyze recorded scenarios from drills with biblical principles, preparing principled responses for community teaching in Phase 3.  
-
-**Module 2.7: Intelligence Validation Through Local Verification**  
-Cross-check gathered news against direct observation or trusted sources, refining accuracy before broader sharing.  
-
-**Module 2.8: Professional Skill Application in Community Contexts**  
-Test new professional abilities (e.g., teaching a short workshop) to build credibility and financial viability for service.  
-
-**Module 2.9: Recovery Protocols Under Real Fatigue**  
-Apply Phase 1 recovery methods after demanding sessions, proving resilience against injury and burnout.  
-
-**Module 2.10: Partnered Light Grappling Sessions**  
-Controlled, consensual mat work with trusted individuals to validate solo drills, always voluntary and faith-centered.  
-
-**Module 2.11: Expanded News Curation for Small Networks**  
-Create and test short intelligence summaries for a few trusted contacts, practicing safe sharing.  
-
-**Module 2.12: Endurance Events with Prayer**  
-Participate in local ruck marches or runs while maintaining spiritual focus, testing holistic readiness.  
-
-**Module 2.13: Integrated Defense Drills with Tools**  
-Combine unarmed and basic tool use in scenario testing, always prioritizing de-escalation and Phase 0 nonviolence study.  
-
-**Module 2.14: Food Security Stress Tests**  
-Simulate short supply disruptions using stored garden produce, validating self-reliance practices.  
-
-**Module 2.15: Flow Drills Under Variable Conditions**  
-Perform wrestling flows outdoors or in non-ideal settings, building adaptability.  
-
-**Module 2.16: Quarterly Comprehensive Health Review**  
-Compare metrics across phases with professional input if needed, ensuring sustained capability.  
-
-**Module 2.17: Landscaping Projects with Real-World Constraints**  
-Complete larger edible landscaping tasks under time or resource limits, modeling practical service.  
-
-**Module 2.18: Power and Speed Validation Drills**  
-Measure striking or movement improvements through objective tests, documenting progress.  
-
-**Module 2.19: Financial Resilience Exercises**  
-Test budget under simulated economic stress, refining viability for long-term defense.  
-
-**Module 2.20: De-Escalation Role-Play with Feedback**  
-Practice with trusted peers, incorporating LEO insights where appropriate.  
-
-**Module 2.21: Advanced Proprioception in Dynamic Settings**  
-Balance and movement drills in varied terrain, proving real-condition utility.  
-
-**Module 2.22: Formal Ethical Review Sessions**  
-Convene small, voluntary discussions on defense principles post-testing.  
-
-**Module 2.23: Sleep and Recovery in Field Conditions**  
-Test habits during overnight or multi-day drills.  
-
-**Module 2.24: Updated Area Intelligence Mapping**  
-Incorporate new observations from testing into maps.  
-
-**Module 2.25: Scripture Recall Under Stress**  
-Practice verse recall during physically demanding sessions.  
-
-**Module 2.26: Prep Shareable Training Outlines**  
-Compile tested modules into simple guides for future community use.  
-
-**Module 2.27: Integrated Cardio-Martial Events**  
-Combine running intervals with striking or grappling drills.  
-
-**Module 2.28: Garden Yield and Preservation Testing**  
-Harvest and preserve under realistic conditions to validate self-sufficiency.  
-
-**Module 2.29: Intelligence Sharing Dry-Runs**  
-Practice disseminating curated updates safely and helpfully.  
-
-**Module 2.30: Scenario Validation with Variable Partners**  
-Test adaptability with different trusted individuals.  
-
-**Module 2.31: Tool and Equipment Durability Tests**  
-Evaluate gear performance in real use.  
-
-**Module 2.32: Personal Wiki Updates from Testing**  
-Refine knowledge base with validated lessons.  
 
-**Module 2.33: Trinitarian Prayer in Action**  
-Maintain adoration focus throughout all validation sessions.  
+## Block 10 — Power Under Authority
+**Weeks 37–40 · Autumn · September 12 to October 3 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**Module 2.34: Advanced First-Aid Scenario Drills**  
-Simulate injury response under stress.  
+**Why this block, why now.** This is the only month of the year with any striking in it, and the reason it is placed here rather than earlier is that a person should not be taught to hit something until they have spent eight months learning to stand, breathe, carry, and let go. Everything struck this month is a bag or a pad. No person is struck, no head is a target, and there is no sparring. The subject of the month is not power; it is restraint.
 
-**Module 2.35: Service Readiness Self-Evaluation**  
-Assess ability to help others post-testing.  
+**What a newcomer should expect.** Gloves if the group has them, and bare hands or wrapped hands if it does not. One-minute rounds, plenty of rest, and a hard rule that any strike above the shoulders ends the drill. If you would rather not strike anything, you may hold the pad, and holding the pad is a full participation.
 
-**Module 2.36: Maintenance Protocols Validation**  
-Prove long-term care routines for tools and gardens.  
-
-**Module 2.37: Disciplined Fasting During Training**  
-Test resilience with combined spiritual and physical stress.  
-
-**Module 2.38: Mid-Journey Vision Realignment**  
-Review progress against protective community goals.  
-
-**Module 2.39: Gratitude Journal for Validated Growth**  
-Record thanks for proven capabilities.  
-
-**Module 2.40: Phase 2 Capstone Validation Prayer**  
-Conclude with prayer committing tested skills to Phase 3 community extension.  
-
 ---
-
-## Phase 3: Community Adaptation and Extension
-
-**Module 3.1: Voluntary One-on-One Spiritual Mentoring**  
-Offer to walk a neighbor through Phase 0 adoration practices, building relationships through shared faith and helping launch their personal journey.  
-
-**Module 3.2: Group Solo-Drill Workshops (Voluntary)**  
-Host optional sessions teaching Phase 1 striking and mobility, adapting modules to participants’ needs while modeling service.  
-
-**Module 3.3: Community Garden Collaboration Projects**  
-Invite neighbors to co-create edible landscaping, fostering relationships and collective food security.  
-
-**Module 3.4: Shared Fitness Accountability Circles**  
-Form small voluntary groups for mutual encouragement on health metrics, extending Phase 2 testing benefits.  
-
-**Module 3.5: Adapted Grappling Intro for Beginners**  
-Teach safe, basic mat skills to interested community members, always emphasizing consent and spiritual foundation.  
-
-**Module 3.6: Nutrition and Garden Sharing Events**  
-Demonstrate meal prep from community plots, addressing diet risks collectively.  
-
-**Module 3.7: Neighborhood Awareness Walks Together**  
-Lead gentle prayer walks highlighting risks and opportunities, building intelligence as a group.  
-
-**Module 3.8: Professional Skill-Sharing Sessions**  
-Offer short teachings on financial or career topics drawn from personal development.  
-
-**Module 3.9: Injury Prevention Teaching Modules**  
-Share Phase 0-2 recovery knowledge in practical workshops.  
-
-**Module 3.10: Ethical Self-Defense Discussion Groups**  
-Facilitate voluntary conversations on faith and defense using tested case studies.  
-
-**Module 3.11: Local Intelligence Update Circles**  
-Curate and share verified news summaries in safe, small settings.  
-
-**Module 3.12: Community Endurance Events**  
-Organize optional group rucks or runs with prayer focus.  
-
-**Module 3.13: Safe Tool-Use Demonstrations**  
-Teach responsible basic weapon or tool handling to those ready.  
-
-**Module 3.14: Home Preservation Skill Shares**  
-Host workshops on food storage using collective gardens.  
-
-**Module 3.15: Mat-Based Community Flow Practice**  
-Offer light, voluntary flow sessions for mutual improvement.  
-
-**Module 3.16: Group Health Check-In Support**  
-Provide encouragement and basic tracking guidance to participants.  
-
-**Module 3.17: Larger Landscaping Service Projects**  
-Lead volunteer teams to improve neighbors’ edible landscapes.  
-
-**Module 3.18: Striking Technique Sharing Days**  
-Demonstrate and coach Phase 1-2 striking safely.  
-
-**Module 3.19: Financial Self-Reliance Workshops**  
-Teach budgeting and viability strategies to empower others.  
 
-**Module 3.20: De-Escalation Role-Play Groups**  
-Practice peacemaking skills together in supportive settings.  
+### Week 37 · Saturday, September 12, 2026
 
-**Module 3.21: Dynamic Balance Training Sessions**  
-Share advanced proprioception drills with community.  
+**Body work — teach week.** Bag or pad mechanics: feet planted, hips turning, weight transferring, hand returning to guard. Taught at half speed with no contact at all for the first ten minutes, then at low power. Striking a bag is not the same as being able to fight, and we say so out loud.
 
-**Module 3.22: Joint Ethical Review Gatherings**  
-Discuss defense principles as a growing network.  
+**Breath practice — "Exhale Into It."** Breathe in through the nose, and exhale sharply through the mouth as the hand lands on the bag. Never hold the breath and strain with a closed throat; that is the pattern that makes people dizzy and gives some people headaches. Ten slow strikes with a full exhale on each, then thirty seconds of normal breathing.
 
-**Module 3.23: Recovery and Rest Emphasis Teaching**  
-Highlight importance of sleep and recovery for all.  
+**Concept.** Power that obeys.
 
-**Module 3.24: Community Mapping Initiatives**  
-Collaborate on shared area awareness resources.  
+**Verse.** Luke 7:8 — *"For I myself am a man under authority, with soldiers under me. I tell this one, 'Go,' and he goes."*
 
-**Module 3.25: Scripture Memory Challenges**  
-Encourage group memorization for mutual strength.  
+**Teaching.** A centurion says this to Jesus about his own household, and it is one of the few times in the Gospels that someone's understanding of authority is praised. The point is not that he has power; it is that he is inside a chain of command and therefore knows what a single spoken word can do. Everything this month is built on that picture: strength that has a commander behaves differently from strength that does not. A punch with no one to answer to is just violence with better technique.
 
-**Module 3.26: Open-Source Module Adaptation**  
-Help neighbors customize earlier modules for their contexts.  
-
-**Module 3.27: Integrated Cardio Events**  
-Host combined fitness and faith gatherings.  
-
-**Module 3.28: Yield-Sharing and Preservation Days**  
-Distribute and teach preservation from community gardens.  
-
-**Module 3.29: Regular Intelligence Briefs**  
-Provide helpful, curated updates to local network.  
-
-**Module 3.30: Safe Partner-Drill Intro Sessions**  
-Facilitate controlled practice for those progressing.  
-
-**Module 3.31: Tool and Gear Loan/Sharing System**  
-Establish voluntary resource pools for training.  
-
-**Module 3.32: Personal Wiki Community Contributions**  
-Encourage others to add tested insights safely.  
-
-**Module 3.33: Trinitarian Focus in Group Prayer**  
-Anchor every gathering in adoration of the Holy Trinity.  
-
-**Module 3.34: First-Aid Community Training**  
-Teach practical response skills broadly.  
-
-**Module 3.35: Service Opportunity Identification**  
-Help match individuals’ strengths to community needs.  
-
-**Module 3.36: Ongoing Maintenance Clinics**  
-Offer sessions on tool and garden care.  
-
-**Module 3.37: Group Fasting and Prayer Days**  
-Invite participation in disciplined spiritual practice.  
-
-**Module 3.38: Local Network Vision Casting**  
-Review collective progress and future protection.  
-
-**Module 3.39: Gratitude Circles for Shared Growth**  
-Celebrate communal achievements in faith and capability.  
-
-**Module 3.40: Phase 3 Capstone Service Commitment**  
-Pray together committing the growing network to Phase 4 regional extension.  
-
 ---
-
-## Phase 4: Regional Scaling and Intelligence Networks
-
-**Module 4.1: Regional Spiritual Retreats**  
-Organize voluntary multi-community gatherings centered on Trinitarian adoration and Phase 0 foundations, strengthening the spiritual canopy across regions.  
-
-**Module 4.2: Scaled Martial Arts Instructor Training**  
-Train committed Phase 3 graduates to teach solo drills regionally, maintaining open-source standards.  
-
-**Module 4.3: Inter-Community Garden Networks**  
-Connect local edible landscaping projects into regional food-resilience webs.  
-
-**Module 4.4: Regional Fitness Challenge Circuits**  
-Launch voluntary large-scale events testing cumulative physical mastery.  
-
-**Module 4.5: Advanced Grappling Seminars**  
-Host safe, progressive sessions drawing on all prior phases.  
-
-**Module 4.6: Regional Nutrition and Preservation Exchanges**  
-Facilitate knowledge and produce sharing across areas.  
-
-**Module 4.7: Coordinated Awareness and Prayer Initiatives**  
-Lead larger-scale prayer walks and intelligence mapping projects.  
-
-**Module 4.8: Professional Development Summits**  
-Bring together citizens for skill-sharing and financial viability workshops.  
-
-**Module 4.9: Injury-Prevention and Recovery Networks**  
-Establish support systems for sustained health across regions.  
-
-**Module 4.10: Distributed Ethical Defense Forums**  
-Host virtual or in-person discussions refining principles from earlier testing.  
 
-**Module 4.11: Regional Intelligence Hub (Voluntary)**  
-Curate and distribute verified news and threat updates via open channels.  
+### Week 38 · Saturday, September 19, 2026
 
-**Module 4.12: Multi-Day Regional Endurance Pilgrimages**  
-Combine physical challenge with spiritual reflection and service.  
+**Body work — repetition week.** Three rounds of one minute on the bag, with two minutes of rest between, at low power and high attention. Every strike begins from a reset position and ends by returning to it. Volume is deliberately small, because the point is the return, not the strike.
 
-**Module 4.13: Responsible Tool and Defense Scaling**  
-Provide advanced, legal guidance for those who have mastered foundations.  
+**Breath practice — "Restraint Breath."** Between rounds, breathe in for four, hold for seven, out for eight, three times, and then breathe normally. The seven-count hold is the part that is uncomfortable for most people, and the discomfort is the lesson. Count how many times, in a single round, you wanted to hit harder than you agreed to.
 
-**Module 4.14: Regional Food Security Coalitions**  
-Build collaborative preservation and storage networks.  
+**Concept.** Put the sword back.
 
-**Module 4.15: Advanced Flow and Scenario Training**  
-Offer progressive, distributed practice opportunities.  
+**Verse.** Matthew 26:52 — *"Put your sword back in its place, for all who draw the sword will die by the sword."*
 
-**Module 4.16: Cross-Community Health Metric Sharing**  
-Encourage anonymous, aggregated data for collective improvement.  
+**Teaching.** Jesus says this to a disciple who is defending him, which is the hardest possible moment to hear it. The one being arrested tells the one with the weapon to put it down, and then heals the man who was struck. The instruction is not that weapons are always wrong; it is that his kingdom does not advance by them. In this drill, the moment you feel the impulse to hit harder, you have found the exact place where that verse applies to you.
 
-**Module 4.17: Large-Scale Landscaping Service Missions**  
-Coordinate volunteer teams for regional stewardship projects.  
-
-**Module 4.18: Integrated Striking and Movement Camps**  
-Host intensive yet faith-centered training events.  
-
-**Module 4.19: Sustainable Financial Models for Networks**  
-Explore open-source inventions and equity to fund citizen efforts.  
-
-**Module 4.20: Advanced De-Escalation and Peacemaking**  
-Refine and teach nonviolent strategies at scale.  
-
-**Module 4.21: Dynamic Regional Balance and Mobility**  
-Share cutting-edge proprioception methods across groups.  
-
-**Module 4.22: Ongoing Ethical Oversight Councils**  
-Maintain voluntary review bodies for network integrity.  
-
-**Module 4.23: Recovery and Longevity Programs**  
-Promote lifelong health practices regionally.  
-
-**Module 4.24: Comprehensive Regional Mapping**  
-Develop shared, privacy-respecting intelligence resources.  
-
-**Module 4.25: Scripture and Virtue Mastery Tracks**  
-Create progressive memorization and study pathways.  
-
-**Module 4.26: Open-Source Module Repository Maintenance**  
-Continuously update and distribute all prior modules.  
-
-**Module 4.27: Large Cardio-Faith Integration Events**  
-Host regional runs, rucks, and worship gatherings.  
-
-**Module 4.28: Yield Distribution and Preservation Hubs**  
-Establish regional centers for food security.  
-
-**Module 4.29: Secure Intelligence Collaboration Platforms**  
-Develop safe, decentralized sharing mechanisms.  
-
-**Module 4.30: Advanced Partner and Scenario Networks**  
-Facilitate trusted, scalable practice opportunities.  
-
-**Module 4.31: Equipment and Resource Cooperatives**  
-Build voluntary regional tool and gear sharing.  
-
-**Module 4.32: Living Knowledge-Base Evolution**  
-Maintain and expand the collective personal-knowledge engineering system.  
-
-**Module 4.33: Perpetual Trinitarian Adoration Practices**  
-Embed adoration in every regional activity.  
-
-**Module 4.34: Advanced First-Aid and Medical Networks**  
-Scale life-saving skill distribution.  
-
-**Module 4.35: Service and Mentorship Matching**  
-Connect experienced citizens with those beginning their journeys.  
-
-**Module 4.36: Long-Term Maintenance Academies**  
-Teach sustainable care of tools, gardens, and bodies.  
-
-**Module 4.37: Disciplined Regional Fasting Cycles**  
-Coordinate voluntary spiritual and physical disciplines.  
-
-**Module 4.38: Vision and Legacy Review Assemblies**  
-Regularly assess the expanding protective tree.  
-
-**Module 4.39: Celebration of Distributed Citizenship**  
-Gather to give thanks for the community-wide transformation.  
-
-**Module 4.40: Phase 4 Capstone Pilgrimage Prayer**  
-Conclude with a regional commitment to continue the pilgrimage of faith, service, and distributed defense, ensuring the tree of modules perpetually covers and protects the community.  
-
-## Contact & Collaboration {#contact}
-
-*(https://github.com/MarkBruns/Adopt-A-DOGE)*
-
-Open to conversation with anyone building practical open-source Personal Knowledge Engineering, wrestling-as-lifestyle communities, or citizen-scale defense tools ... *OPEN* does not mean that it's okay to waste my time -- if you want to discuss things, it's probably best to have something written out [with the assitance of AI, if you want] but don't waste my time by being unprepared.
-
-If you lack a sense of humor, I will likely ignore you, so don't take it personally if I offend you. I have found that I NEED to offend people in order to figure out what they are about. Most people are simply not worth my time — and I am not going to be worth their time, because our paths will never align. If you are not offended by me, it's up to you to get over yourself. The world cannot work if we expect other people to be NICE to us... so let's cut out that bullshit!
-
-I am supremely grateful for every moment of life my Creator has given me. Gratitude to my Creator demands that I prioritize valuing my own time as I wait for it to be demonstrated that I should value someone else's intrusion on my time.
-
-I live SIMPLY, remove attachments, and ditch any and all forms of addiction to comfort. I give things away to those who can best use them. I intend never to need anyone. I am not good enough at paying attention to the Lord, so I generally refuse to pay attention to people or what is important to them. If our paths align in service to Christ and the empowerment of free people, let us meet — preferably in the garden, or maybe in the gym or on the mat.
-
-*“Train. Be able. Live voluntarily.”*  
-
-
---- 
-
-# Current Projects
-
-Things that I view as important and part of the foundation for my journey.
-
-## 1. Git Your GYG Discipline
-
-### Live Prayerfully
-
-**Example SMART Goal:** Practice 15 minutes of meditation every morning at 6 AM for 90 days straight, while journaling daily energy and focus levels to intentionally optimize all 86,400 seconds in each day.
-
-***PERFECTING*** this disciplined practice creates space for mindful decision-making and heightened presence throughout your day. It transforms how you allocate time by building the mental foundation for intentional living.
-
-### Write Daily
-
-**Example SMART Goal:** Use X to write a minimum of 400 words each day. A long-winded three paragraph stream of consciousness tweet has about 133 words; instead of three of those per day, aim for 10 300-char concise-ish Grok-ifyable tweets per day. Each tweet should questioning at least one assumption and bullet-point the future-oriented ideas for potential [deeper dive](https://notebooklm.google.com/).
-
-Daily writing sharpens thinking and forces clarity on complex topics. Creating thought-provoking content builds both personal insight and a body of forward-looking work.
-
-### Ditch Backwardists
-
-**Example SMART Goal:** Lead 3 deep listening conversations or mentoring sessions each month for 6 months while adopting one new antifragile practice (such as voluntary discomfort training) weekly.
-
-Do not value being recognizable to people who knew you 10, 25, 50 years ago. Moving past nostalgia requires actively seeking forward momentum through better listening. This builds profound antifragility that turns volatility into personal advantage.
-
-### Train Martial Arts Hourly
-
-**Example SMART Goal:** Move. Incorporate 8-10 minutes of basic martial arts drills to complement every 50 minutes of focused work, 15hrs / day, 6 days per week for the next 90 days. Focus on simple flexibility drills, schrimping escape techniques, heavy bag striking, weighted yoga, discipine/toughness development.
-
-8 min/hr * 15 hrs/day * 6 days/week = 12 hrs/week; it's NOT the 12 hrs; it's the CONSISTENCY throughout the week that develops both physical capability and psychological resilience. Drilling these specific areas creates shrewd toughness that transfers to all areas of life.
-
-### Dogfood Improved Workflows
-
-**Example SMART Goal:** Use your own automation tools daily to simplify three key personal workflows and successfully monetize at least one of them within the next 60 days.
-
-Dogfooding your creations reveals real weaknesses and opportunities for improvement quickly. Simplifying workflows this way turns personal tools into valuable, monetizable assets.
-
-### Stop Begging, Start Helping
-
-**Example SMART Goal:** Optimize a skills portfolio and professional presence to be discoverable online within 30 days, then proactively offer help or value in at least 10 targeted connections per month.
-
-Shifting from seeking favors to becoming a known helper changes relationship dynamics dramatically. Making specialized skills visible attracts opportunities through genuine value exchange.
-
-### Delete Distractions
-
-**Example SMART Goal:** Eliminate all passive streaming entertainment and replace it with 40 minutes daily of walking combined with AI-assisted speedreading or learning for 75 consecutive days.
-
-This starts with simple things like rationing screen time, curating online friends/associates but it extends to removing other kinds of distractions. Removing low-value entertainment frees mental bandwidth for higher-quality inputs. Walking, deep thinking, and accelerated learning reprogram the mind for creativity and insight.
-
-### Strategize Skill Economies
-
-**Example SMART Goal:** Construct and analyze talent graphs for your network covering at least 25 individuals or skills within 50 days, identifying 4 high-potential collaboration or leverage opportunities.
-
-Moving beyond rigid org charts to dynamic talent graphs reveals superior economic possibilities. Strategic analysis of skill relationships creates new value creation pathways.
-
-### Ideate Constantly
-
-**Example SMART Goal:** Capture, categorize into an A-B-C-D system, and manage at least 7 new ideas per day from daily information inputs for the next 60 days with weekly bin reviews.
-
-Turning casual scrolling and inputs into structured ideation creates a powerful creative engine. Proper categorization and management prevents idea loss and enables future execution.
-
-### Master Critical Systems
-
-**Example SMART Goal:** Build working knowledge and basic redundancy in four critical systems—immune health, food production, home utilities, and personal finance—by completing targeted weekly projects over 120 days.
-
-Mastery over these foundational systems creates true self-reliance regardless of external conditions. Developing protocols for immunity, food, utilities, and finance ensures stability during uncertainty.
-
-### Escape the Wage-Slave Mindset
-
-**Example SMART Goal:** Develop and launch one freelance or side-hustle income stream generating at least $750 per month within 100 days by dedicating 12 focused hours weekly to client acquisition and delivery.
-
-Breaking free from traditional employment requires building alternative income vehicles through consistent action. Scaling from microwork and freelancing into startups creates lasting financial independence and optionality.
-
-### Escape Addiction
-
-**Example SMART Goal:** Disrupt attachment to affluence. Cut discretionary consumption spending by 35% over the next 75 days while publishing or sharing at least 8 open-source resources or tools during the same period.
-
-True escape of addiction to crutches or disruption of affluence comes from embracing minimalism paired with radical generosity. Open-sourcing knowledge and maximizing sharing multiplies impact while reducing personal material dependency.
-
-## 2. UNPLUGistan
-
-### Deploy Ephemerally
-
-**Example SMART Goal:** Spin up and auto-destruct at least 25 ephemeral AI agent pods daily using k3s and Firecracker microVMs for 90 days, tracking latency, success rates, and resource usage to achieve sub-5-second cold starts.
-
-***PERFECTING*** ephemeral deployment removes persistent infrastructure burdens entirely. Agents execute their tasks and vanish, creating a zero-maintenance foundation for reliable AI that frees humans from Computistan.
+---
 
-### Forge Agentic RAG
+### Week 39 · Saturday, September 26, 2026
 
-**Example SMART Goal:** Develop and iterate on Agentic RAG systems capable of multi-tool reasoning for 4 specific workflows (e.g., research, SRE tasks) weekly, measuring accuracy and loop efficiency over 75 days.
+**Body work — capacity week.** Pushing: a sled, a tire, a loaded wheelbarrow, or a car in neutral on flat ground, six pushes of fifteen to twenty meters. Or a steep hill walked with weight. Medicine balls are carried and pressed, never thrown overhead.
 
-Agentic RAG elevates simple retrieval into dynamic planning and validation loops. This builds truly autonomous agents that adapt to complex problems while maintaining high reliability.
+**Breath practice — "Push Breath."** Exhale as you drive, inhale as you reset, and never hold your breath while pushing. If you feel pressure behind your eyes or in your head, stop and stand up. This is the practical version of the instruction against straining with a closed throat, and it matters more in pushing than in almost anything else we do.
 
-### Sandbox Securely
+**Concept.** Choosing the hard thing.
 
-**Example SMART Goal:** Implement kernel-level isolation using Agent Sandbox equivalents for all test agents, achieving complete containment in 100 executions per month for the next 60 days with zero escape incidents.
+**Verse.** John 18:11 — *"Shall I not drink the cup the Father has given me?"*
 
-Secure sandboxing contains the unpredictable nature of agent execution. It allows safe scaling of powerful AI workloads in production Kubernetes environments without compromising the host system.
+**Teaching.** Jesus says this in a garden, moments before his arrest, having just asked for the cup to be taken away. Both things are true in the same prayer: he does not want it, and he accepts it. That is the shape of every genuinely hard choice a person makes, and it is worth naming plainly because a great deal of bad teaching suggests that acceptance means not minding. The cup in your life this month is probably not dramatic, and it is still a cup.
 
-### Test Ruthlessly
+---
 
-**Example SMART Goal:** Apply HALT methodologies weekly to agent systems and infrastructure by stressing with extreme loads, temperatures, and failures; fix at least 2 weaknesses per test cycle for 120 days.
+### Week 40 · Saturday, October 3, 2026
 
-Ruthless HALT testing surfaces hidden failure points rapidly. It forges antifragile AI systems engineered for real-world volatility and long-term reliability.
+**Body work — flow and circle week.** Pad rounds at low power with generous rest, then a full recovery session: easy movement, stretching, and an open circle twice as long as usual. Anyone who wants to lead a portion may lead it.
 
-### Observe Vigilantly
+**Breath practice — "Three Breaths Between."** After each round, take three slow breaths before you say anything to anybody. Not one, and not none. Three. This is a small rule with an enormous effect on how a group talks to each other, and it is worth carrying into every argument you have this year.
 
-**Example SMART Goal:** Deploy observability stacks with custom health metrics and autonomous response rules for all agent pods, reviewing and refining daily alerts for 90 consecutive days.
+**Concept.** The whole standard, in one verse.
 
-Vigilant observation establishes digital immune systems that self-diagnose and heal. This ensures continuous operation with minimal human oversight in ephemeral setups.
+**Verse.** Micah 6:8 — *"And what does the Lord require of you? To act justly and to love mercy and to walk humbly with your God."*
 
-### Minimize Footprint
+**Teaching.** Everything in this month could be summarized here, and it is worth noticing the order: justice first, mercy second, humility third. Justice without mercy becomes cruelty, and mercy without justice becomes cover-up, and both without humility become a performance. This verse has survived twenty-seven centuries because it cannot be gamed. If your training makes you harder and not more merciful, something has gone wrong with the training, not with the verse.
 
-**Example SMART Goal:** Migrate core UNPLUGistan components to Talos Linux and lightweight k3s clusters, cutting idle resource use by 70% and enabling full power-down states within 50 days.
+---
 
-Minimal footprints eliminate waste, attack surfaces, and costs. This discipline scales toward true zero-cost, self-destructing compute that disappears when idle.
+## Block 11 — Escape and Refuge
+**Weeks 41–44 · Autumn · October 10 to October 31 · Body-work rhythm: teach, repetition, capacity, flow**
 
-### Anchor GitIdentity
+**Why this block, why now.** Escape work is the most practical thing in the curriculum and the least exciting to watch, which is why it belongs in a month when the group is settled and nobody needs to be impressed. Almost nobody escapes a determined adult by force; almost everybody escapes by noticing early, moving first, and leaving. So the skill we teach is the exit and the words, in that order, and the theology we teach alongside it is that refuge is a person rather than a technique.
 
-**Example SMART Goal:** Establish a private hardened DVCS as the sole identity and configuration source for one persona and all agents, with automated pulls and validations 5 times weekly for 75 days.
+**What a newcomer should expect.** A partner will hold your wrist or wrap their arms around you, lightly, having said out loud what they are going to do. You will be shown the exit, you will practice the exit, and then you will practice the sentence you say on the way out. Nothing is applied with force, and nothing is held for longer than a few seconds.
 
-Git-anchored identity creates a tamper-proof, version-controlled digital self. Technology infrastructure becomes declarative, allowing focus to shift toward meaningful real-life pursuits.
+---
 
-### Orchestrate Silently
+### Week 41 · Saturday, October 10, 2026
 
-**Example SMART Goal:** Build and execute 8 silent, background agent orchestrations weekly that complete multi-step tasks without any browser or UI dependency over the next 100 days.
+**Body work — teach week.** The two escapes that cover most real situations: the wrist release and the bear-hug release, both taught slowly and both ending in a step away rather than a counter-attack.
 
-Silent orchestration enables agents to work invisibly and reliably in the background. It accelerates the transition away from apps toward background intelligence that supports bigger human endeavors.
+**Breath practice — "Startle Reset."** Take one sharp inhale through the nose and let it out in a long sigh, five times, then return to a smooth four in and six out. This is what to do in the first ten seconds after anything frightening. It does not erase the startle, and it does not need to; it shortens the part where your thinking stops.
 
-### Heal Autonomously
+**Concept.** Refuge is a person.
 
-**Example SMART Goal:** Integrate self-healing logic into 3 agent frameworks, targeting 90% autonomous recovery from simulated faults across 200 test scenarios in 80 days.
+**Verse.** Psalm 18:2 — *"The Lord is my rock, my fortress and my deliverer; my God is my rock, in whom I take refuge."*
 
-Autonomous healing mimics living systems for software resilience. Agents recover from disruptions independently, advancing robust SRE practices for production AI.
+**Teaching.** David piles up nouns — rock, fortress, deliverer, shield, stronghold — because one word is not enough for what he found. A fortress is not a technique or a mindset; it is a place you go. In escape work, the exit is the goal and the counter-attack is not, which is the same instinct in physical form. The moment you start trying to win the encounter, you have left the fortress to go and fight in the open.
 
-### Vanish Cleanly
+---
 
-**Example SMART Goal:** Perfect self-destruction protocols ensuring zero residual artifacts after 150 agent executions monthly, verified through forensic scans for 60 days.
+### Week 42 · Saturday, October 17, 2026
 
-Clean vanishing prevents any lingering security or resource issues. This practice realizes the UNPLUGistan dream of technology that appears precisely when useful and leaves no trace.
+**Body work — repetition week.** Escapes at thirty percent effort, ten each side, each one paired with a spoken sentence: a calm, ordinary phrase that lowers the temperature and buys a step of distance. Practiced with a partner who accepts the sentence politely.
 
-## 3. HROS.dev
+**Breath practice — "Breath Before Words."** Before you answer anything today, take one full exhale. In the drill, breathe out completely before you speak your line. It is a two-second practice, and it is the difference between responding and reacting, in a car, in a kitchen, and in a parking lot.
 
-### Swarm Autonomously
+**Concept.** Where you run.
 
-**Example SMART Goal:** Design, simulate, and test a heterogeneous swarm of 15 robots performing coordinated tasks in ROS2 for 10 weeks, achieving 85% task completion rate under simulated hostile conditions.
+**Verse.** Proverbs 18:10 — *"The name of the Lord is a strong tower; the righteous run to it and are safe."*
 
-***PERFECTING*** autonomous swarming creates collective intelligence greater than individual units. It enables robust operations where individual failures don't compromise the mission in remote or dangerous settings.
+**Teaching.** The proverb has a direction in it: the righteous run to something, not away from something. That is a meaningful difference, because running away is what fear does and running to is what faith does, and they look almost identical from the outside. The name of the Lord is the tower, which means the refuge is a relationship rather than a place you can map. In the drill, the step back is the same motion; only the destination is different.
 
-### Navigate Hostile
+---
 
-**Example SMART Goal:** Develop navigation algorithms for HARSH environments that handle jamming, obstacles, and sensor degradation; validate in 50 simulated scenarios weekly for 70 days.
+### Week 43 · Saturday, October 24, 2026
 
-Hostile navigation builds robots capable of thriving where humans cannot. Advanced pathfinding and adaptation turn adversarial conditions into operational advantages.
+**Body work — capacity week.** Escapes under light fatigue: a short circuit of get-ups, steps, and releases, three rounds, with the rule that technique is allowed to slow but not to degrade. If the escape stops working, the round ends.
 
-### Coordinate Heterogeneously
+**Breath practice — "Tired Escape Breath."** Nasal breathing only for the whole circuit. The moment your mouth opens, you have lost the pacing, and you stop and stand. A person who can escape while calm is a different thing from a person who can escape while panicking, and the difference is this practice.
 
-**Example SMART Goal:** Implement and refine coordination protocols for mixed robot types (aerial, ground, aquatic) in swarms, testing interoperability across 8 different platforms over 90 days.
+**Concept.** Being gotten out.
 
-Heterogeneous coordination maximizes the strengths of diverse robotic platforms. It creates flexible systems that adapt roles dynamically for complex missions.
+**Verse.** Psalm 34:4 — *"I sought the Lord, and he answered me; he delivered me from all my fears."*
 
-### Secure ROS2
+**Teaching.** The psalm does not say the fears went away; it says he was delivered from them, which is a subtly different and much better promise. Being delivered from a fear means it no longer decides what you do. That is what an escape is, physically: not the absence of danger, but the end of being held in place by it.
 
-**Example SMART Goal:** Harden ROS2 deployments with SROS2 security features, authentication, and encryption; conduct penetration testing on swarm communications bi-weekly for the next 60 days.
+---
 
-Securing ROS2 protects critical control data in hostile networks. Robust cybersecurity ensures swarm integrity against jamming and cyber threats common in remote operations.
+### Week 44 · Saturday, October 31, 2026
 
-### Simulate Ruthlessly
+**Body work — flow and circle week.** Slow scenario walk-throughs with no contact: a person approaches, you notice, you speak, you step off the line, you leave. Then a long circle, with the option for anyone to say something they have never said in this group before, and no requirement to.
 
-**Example SMART Goal:** Create and run high-fidelity simulations of swarm behaviors under extreme conditions for 12 hours weekly, identifying and patching 4 edge cases per session over 100 days.
+**Breath practice — "Shelter Breath."** Five minutes, sitting, hands open on your knees, four in and six out. On each inhale, picture a strong tower; on each exhale, picture walking into it. This is not visualization for its own sake; it is practice at pointing your attention somewhere on purpose.
 
-Ruthless simulation accelerates learning without physical hardware risks. It prepares robots and operators for real hostile deployments through repeated stress testing.
+**Concept.** Freedom as a fact, not a mood.
 
-### Engineer Resilience
+**Verse.** John 8:36 — *"So if the Son sets you free, you will be free indeed."*
 
-**Example SMART Goal:** Build fault-tolerant mechanisms into swarm architectures achieving 95% mission continuity despite 30% unit loss; prototype and validate in 6 field tests within 80 days.
+**Teaching.** Jesus says this to people who are arguing with him about their ancestry, and he is not talking about a feeling. The freedom he describes is a status that has been granted, which means it does not fluctuate with your mood on a Tuesday. The practical consequence is enormous: you do not have to feel free in order to act free. You can just walk out the door.
 
-Resilience engineering ensures swarms survive partial failures or attacks. It transforms potential disasters into recoverable, adaptive operations.
+---
 
-### Innovate Rurally
+## Block 12 — Endurance and Rest
+**Weeks 45–48 · Autumn · November 7 to November 28 · Body-work rhythm: teach, repetition, capacity, flow**
 
-**Example SMART Goal:** Develop one agricultural application using HARSH swarms (e.g., precision monitoring or harvesting) as part of a 10-week cohort project, targeting deployment prototypes in rural settings.
+**Why this block, why now.** November is when a group stops showing up, because the year is long and the days are short. So this block is deliberately the easiest one of the year, and it teaches the thing that almost no fitness program teaches: how to rest. Everything is repeatable rather than maximal, the sessions are shorter, and the vocabulary of the month is sustainability. A group that learns to take an easy session together will still be meeting in three years.
 
-Rural innovation leverages robotics to transform traditional processes like agriculture. It builds ecosystems that bring high-tech capabilities to underserved areas.
+**What a newcomer should expect.** Nothing in this block will leave you sore. It will probably feel too easy, and that is not a mistake. If you have been pushing hard all year, this is the month that decides whether you are still doing this in five years.
 
-### Patent Prolifically
+---
 
-**Example SMART Goal:** File or contribute to at least 3 patentable technologies or improvements in swarm adaptability or hostile navigation during an intensive 10-week training program.
+### Week 45 · Saturday, November 7, 2026
 
-Prolific patenting captures and protects breakthrough ideas from HARSH robotics development. It creates intellectual property that drives commercial and defensive applications.
+**Body work — teach week.** Pacing, taught with a scale everyone can use: rating of perceived exertion, which is how hard an effort feels on a scale from one to ten. A six is "I could still hold a conversation," an eight is "I could answer in short words," and a ten is the hardest thing you have ever done. Almost all of this program lives between four and seven.
 
-### Launch Ventures
+**Breath practice — "Pace Breath."** Walk at a steady pace and breathe three seconds in and three seconds out, keeping the pattern the same whether you are going uphill or downhill. The pace belongs to the breath, not the terrain. This is the simplest way to learn what sustainable effort feels like in your own body.
 
-**Example SMART Goal:** Form or contribute to at least 2 venture concepts or startup pitches based on HARSH robotics tech within 18 months post-training, incorporating cohort feedback and prototypes.
+**Concept.** Patient repetition.
 
-Venture launching translates training into real-world impact and economic value. It fosters a new generation of robotics entrepreneurs solving significant challenges.
+**Verse.** Hebrews 12:1 — *"Let us run with perseverance the race marked out for us."*
 
-### Adapt Dynamically
+**Teaching.** The word translated perseverance means something closer to endurance under a load, the kind that does not produce a dramatic moment. Nobody is remembered for the day they kept going at a moderate pace, and yet that is the only thing that gets anyone to the end of anything. The race marked out for you is not somebody else's race, which is why comparison destroys endurance faster than fatigue does. This month, the goal is to finish the year still wanting to come back.
 
-**Example SMART Goal:** Create courseware and demonstrate dynamic adaptation modules for swarms responding to changing mission parameters or environments, with weekly iterations for 10 weeks.
+---
 
-Dynamic adaptation equips swarms with real-time learning and reconfiguration. This core capability makes HARSH systems viable for unpredictable, evolving hostile scenarios.
+### Week 46 · Saturday, November 14, 2026
 
-# Some of my recent, still relevant curiosities ... 
+**Body work — repetition week.** A twenty-five minute steady walk or light ruck, on the same route, at the same pace, with no clock and no performance. The repetition is the point: the same route is how you notice that your breathing has changed since September.
 
-## 1. Health-Optimized Creativity
+**Breath practice — "Long Walk Breath."** Four steps in through the nose, six steps out, for the entire walk. If you lose the count, pick it up again without commentary. This is what people have done on pilgrimage for centuries, and it is still the most reliable way to pray without a plan.
 
-*Age-adaptive health and fitness protocols designed to enhance cognitive performance and creative output*
+**Concept.** Rest is strength.
 
-[Health-Optimized Recovery](https://ancientguy.github.io/#the-road-to-continuous-ressurection-and-renewal-based-on-the-beatitudes) adapts the [Eight Principles of Celebrate Recovery](https://www.celebraterecovery.ca/cr-tools/8-recovery-principles/):
+**Verse.** Isaiah 30:15 — *"In repentance and rest is your salvation, in quietness and trust is your strength."*
 
-1. Realize I'm not God.  
-2. Love God above all.  
-3. Commit life and will to Christ.  
-4. Confess hurts, hang-ups, habits.  
-5. Submit to God's changes.  
-6. Assess every relationship honestly.  
-7. Daily holy time with God + constant prayer.  
-8. Yield to serve others by example.
+**Teaching.** This is a verse spoken to a nation that wanted to solve its problem with horses and chariots, and the offer was quietness instead. Every fitness culture on earth makes the opposite offer, which is why the verse lands so strangely in a gym or a park. Rest in that sentence is not a break from strength; it is where strength is located. If you cannot take an easy session without feeling guilty, you have found the thing this month is asking you to give up.
 
-## 2. Regenerative AI Knowledge Engineering
+---
 
-*AI-enhanced learning frameworks that integrate multidisciplinary knowledge while supporting ethical stewardship*
+### Week 47 · Saturday, November 21, 2026
 
-[Regenerative AI Knowledge Systems](https://x.com/i/grok/share/PBAVsW0EoxhrjhDkKILES0Psc) + [PAAS agentic systems](https://ancientguy.github.io/D.html#part-i-foundational-ai-concepts-for-the-experienced-engineer-modules-1-30): Agentic AI for tech-economics-environment careers. Helps humans link fields, boost neuroplasticity, and drive regenerative impact across ecosystems. Focus: holistic decisions, never replace humans.
+**Body work — capacity week.** Repeatable efforts rather than maximal ones: four rounds of the same moderate task, whatever it is — a carry, a hill, a set of get-ups — with the rule that round four must be as clean as round one. Mobility work afterward, unhurried, with no clock.
 
-## 3. Transformative Discipleship Technology
+**Breath practice — "Humming Exhale."** Breathe in through the nose, then hum out on a single long note until the breath is gone, six rounds. The vibration in the face and chest is doing real work on the vagus nerve, and you do not have to believe anything about the vagus nerve for it to work. It is also slightly funny, which is worth having in a session.
 
-*Faith-aligned personal development integrating spiritual practice with modern knowledge systems*
+**Concept.** Jesus mandated rest.
 
-[Transformative Discipleship Technology](https://x.com/i/grok/share/jDQ6x3QepOu7Yc2tqtwJ0Mnia): AI-driven Christian discipleship for SERVE FIRST leadership. Blends ancient texts, spiritual disciplines, psychology, neuroscience, and habit science. Treats sin as a productivity flaw. Delivers measurable Christ-likeness tied to health and professional growth.
+**Verse.** Mark 6:31 — *"Come with me by yourselves to a quiet place and get some rest."*
 
+**Teaching.** The disciples had just come back from a mission and were so busy that they did not have time to eat, and Jesus's response was not a planning meeting. That is the only place in the Gospels where Jesus tells anyone to get some rest, and he says it to people who were doing exactly what he had sent them to do. If the work is good and it is still too much, the answer in that passage is the same for you as it was for them.
 
-# So That We May BETTER Train Ourselves
+---
 
-Sure, trending topics have ways of injecting themselves into my life ... but I have to bring things back to my main three areas of interest. My three current curiosities about knowledge engineering and improvement in health-driven creativity are really just about one thing: so that I might be a better disciple of Christ are about me taking greater responsibility for developing  better open source ways *to program me ... so that we may BETTER train ourselves.* 
+### Week 48 · Saturday, November 28, 2026
 
-# ALTERNATIVE Engineering Roadmap: Robotics, AI, Discipleship
+**Body work — flow and circle week.** An easy day, and everyone is told in advance that it is an easy day. Mobility, walking, slow movement, and a long circle on one question: what does rest look like in your actual life, this week, not in theory?
 
-**It's important to have ALTERNATIVE Plans: Integrated Systems Engineering Roadmap (2026–2058+)**
+**Breath practice — "Nothing to Do."** Six minutes of sitting with the breath as an anchor and no counting, no pattern, no technique. When you notice you have drifted, come back. That is the entire instruction, and it is the oldest one there is.
 
-The following strategic report is a serious alternate -- as with the plan above, it also delineates a comprehensive 30-year roadmap for the evolution of robotic systems designed to operate within Heterogeneous, Autonomous, Remote, Swarming, and Hostile (HARSH) environments. This roadmap represents a definitive shift in engineering priority, emphasizing hands-on multidisciplinary engineering and the architectural extension of the Robot Operating System 2 (ROS2) over the contemporary obsession with abstract compute and pure artificial intelligence technologies. Central to this mission is a professional commitment to the science of causal inference, the implementation of exhaustive Ishikawa root cause investigations, and the rigorous design of real-world experiments across the foundational domains of manufacturing, agriculture, and production. In this framework, agentic AI is strictly positioned as a technical tool for dogfooding workflows, thereby reclaiming engineering time to prioritize Christian discipleship and the pursuit of meaning that transcends materialist agendas.1
+**Concept.** Recovery as obedience.
 
-## **ALTERNATIVE 30-Year Strategic Roadmap (2026–2058+)**
+**Verse.** Psalm 127:2 — *"In vain you rise early and stay up late, toiling for food to eat — for he grants sleep to those he loves."*
 
-The following phases outline the milestones for the integration of hands-on engineering, HARSH robotics, and causal reasoning.
+**Teaching.** The psalm is addressed to people who believe that more hours will produce more security, and it names that belief as vain. Sleep in that verse is described as a gift rather than a reward, which means it is not something you earn by finishing the list. Treating rest as obedience rather than as indulgence is one of the hardest habits for a serious person to form. It is also, according to this psalm, a way of finding out whether you actually trust God or just say that you do.
 
-### **Phase I: Architectural Foundation and Technical Training (2026–2035)**
+---
 
-The initial decade is dedicated to the technical stabilization of hardware-accelerated robotics and the establishment of training ecosystems like HROS.dev.
+## Block 13 — Teaching Back and Sending
+**Weeks 49–52 · Autumn · December 5 to December 26 · Body-work rhythm: teach, repetition, capacity, flow**
 
-* **2026–2028:** Standardization of REP-2008 and REP-2014 across the ROS2 ecosystem. Development of high-speed networking kernels using RTL-native FPGA implementations. Establishment of the "Sovereign Individual" business model using Estonian e-residency and defense tech hubs.15  
-* **2029–2031:** Expansion of the Rural Computer Science Initiative to over 50 districts, using FarmBot and automated systems to revitalize local agriculture. Intensive training on fault tolerance, adaptive intelligence, and operation under uncertainty as outlined in the HROS.dev curriculum.2  
-* **2032–2035:** Adoption of autonomous de-mining and mapping platforms in post-war environments. Transition from reactive crop protection to preventive management using precision drone spraying. Deployment of the first student-teacher swarm networks in logistics and monitoring.2
+**Why this block, why now.** A year that ends with someone still being taught by the same person has produced a dependency rather than a group. So the last month is inverted: the leaders stop leading, and everybody teaches something they know. This is not a graduation and there is no certificate. It is the mechanism by which the group survives its founder, which is the only test of a ministry that matters after the founder is gone.
 
-### **Phase II: Causal Mastery and Large-Scale Production (2036–2045)**
+**What a newcomer should expect.** You will be asked to teach one small thing, and you may say no. If you say yes, the thing can be a stretch, a stance, a breathing pattern, or a sentence about a verse; five minutes is plenty. This is also the month to bring someone who has never been, because the group is not doing anything impressive and there is nothing to be intimidated by.
 
-The second decade focuses on the implementation of causal inference in manufacturing and the scaling of heterogeneous robotic cores.
+---
 
-* **2036–2038:** Integration of Bayesian network-based root cause analysis in real-time industrial fault identification. Use of the "Front-Door Criterion" to isolate causal mechanisms in zero-defect manufacturing lines.20  
-* **2039–2042:** Implementation of metamorphic robot swarms for deep-sea and subterranean passes exploration. Autonomous rendezvous and docking for remote maintenance in orbital habitats.2  
-* **2043–2045:** Maturation of Central Asian tech hubs as global leaders in nomadic knowledge engineering. Widespread adoption of mobile-centric digital governance models like Tunduk and Kaspi for decentralized economic activity.84
+### Week 49 · Saturday, December 5, 2026
 
-### **Phase III: Sovereign Integration and Universal Truth (2046–2058+)**
+**Body work — teach week, inverted.** Each person who is willing takes five minutes and teaches one thing they actually know, from any point in the year. The leader's job this week is to be a student and to say thank you.
 
-The final phase involves the full realization of the sovereign engineer model and the fundamental transformation of production environments.
+**Breath practice — "Breath With Another."** Take one person who has never done your favorite breathing practice and teach it to them in one minute, out loud, with counts. Teaching it is the test of whether you know it. If you get stuck, the answer is always the same: breathe in through the nose and out for longer than you breathed in.
 
-* **2046–2050:** Achievement of zero-supervision autonomy in remote exploration of the outer solar system. Self-repairing machines utilize in-situ resource utilization (ISRU) driven by heterogeneous robotic cores.2  
-* **2051–2055:** Transition of global agriculture to high-value intellectual products, where "digital vs unmanaged" is the primary distinction in profit. Every hectare operates as a data-rich ecosystem optimized for biodiversity and yield.46  
-* **2056–2058+:** Institutionalization of PKE workflows as the standard for multidisciplinary leadership. Technical systems operate as servants to Christian discipleship, ensuring that engineering efforts remain centered on the Purpose Principle: wealth follows meaning, never the reverse.1
+**Concept.** As I have loved you.
 
-## **Technical Implementation Modules (HROS.dev Curriculum)**
+**Verse.** John 13:34 — *"A new command I give you: love one another. As I have loved you, so you must love one another."*
 
-Hands-on engineering requires a curriculum that emphasizes the core disciplines required to build robust, intelligent robotic systems for challenging field environments. This curriculum is designed to generate more than 30 patentable technologies and transform conventional agricultural processes.2
+**Teaching.** The command is new not because love was unheard of but because the standard was new: as I have loved you. That standard is not a feeling and it is not a preference; it is a pattern that was demonstrated in a room with a basin and a towel. Five minutes of teaching somebody something is a small version of it, because it costs you the position of being the one who knows. The group that can do this in December is a group that will still exist in five years.
 
-| Module ID | Discipline | Technical Focus |
-| :---- | :---- | :---- |
-| **MOD-04** | Linear Algebra | Singular Value Decomposition (SVD), Matrix decompositions (LU, QR), and pseudo-inverse logic for sensor calibration.2 |
-| **MOD-08** | Advanced Mechanics | Lagrangian dynamics, Euler-Lagrange equations, and Hamiltonian mechanics for modeling complex mechanisms.2 |
-| **MOD-11** | Information Theory | Entropy, Mutual Information, Shannon's channel capacity, and error-correcting codes for robust comms.2 |
-| **MOD-15** | Causal Discovery | PCMCI algorithms for time-series and identifying unobserved confounders in sensor data.23 |
-| **MOD-19** | Edge Perception | Lie Neurons, Equivariant Learning, and point cloud segmentation for unstructured terrain.88 |
+---
 
-This intensive training initiative draws inspiration from Gauntlet AI and focuses on real-time performance and fault tolerance. By mastering these modules, engineers are prepared to build thinking machines that can adapt their fundamental operating principles when confronted with conditions never anticipated by their original programmers.2
+### Week 50 · Saturday, December 12, 2026
 
-## **Roadmap Conclusions and Strategic Outlook**
+**Body work — repetition week, round robin.** Different people lead each warm-up segment, ten minutes each, using the same order the group has used all year. Whoever is not leading stands at the door and greets people by name as they arrive.
 
-The refinement of this 30-year roadmap confirms a professional commitment to hands-on multidisciplinary engineering as the primary engine of human progress. Pure compute and correlational AI are insufficient to address the physical demands of HARSH environments or the ethical demands of responsible stewardship. The future belongs to the "Sovereign Engineer"—the individual who masters the Robot Operating System's nervous system, interrogates the underlying causal mechanisms of the world through Ishikawa investigations, and grounds their physical existence in the durability and respect of disciplines like Bökh.5
+**Breath practice — "Greeting Breath."** Before you greet anyone at the door, take three slow breaths and let your shoulders drop. Then walk toward them. This is the practice that decides what a new person feels in their first thirty seconds, which is the only thirty seconds most people remember.
 
-By dogfooding agentic AI workflows and treating knowledge management as an engineering project, the engineer ensures that technology remains a tool for discipleship rather than a master of the soul. The priorities remain clear: seek first the Kingdom of God, and the provisioning of material wealth and technological advancement will follow as a byproduct of a purposeful, disciplined life. The roadmap to 2058 is not merely a technical plan; it is a declaration of a return to reality, robustness, and truth in a world that demands nothing less.1
+**Concept.** The loop is not the goal.
 
+**Verse.** Matthew 28:19 — *"Therefore go and make disciples of all nations."*
 
-## **The HARSH Robotics Framework and Technical Foundations**
+**Teaching.** The Great Commission is a sending, and a program that only ever gathers has stopped short of it. Notice that the command does not say to build a group that people cannot leave; it says to send people out with what they have learned. The healthiest sign in this ministry would be somebody starting another session in another park, with no permission from us and no logo on it. We would not even need to know about it.
 
-The emergence of the HARSH acronym signifies a transition from laboratory-bound robotics to systems capable of surviving the chaotic physical reality of unstructured environments. To achieve this, engineering must prioritize the physical robustness of the "robot core" and its ability to execute deterministic logic under extreme stress. The multidisciplinary engineer in the 2026–2058 era must be as proficient in Lagrangian mechanics and information theory as they are in real-time software kernel development.2
+---
 
-### **Defining the Heterogeneous and Autonomous Pillars**
+### Week 51 · Saturday, December 19, 2026
 
-Heterogeneous computing acknowledges that the computational demands of future robotics cannot be met by single-CPU architectures. The roadmap necessitates the orchestration of diverse compute substrates—CPUs for control flow, GPUs for parallel numeric processing, and FPGAs for data-flow acceleration and real-time adaptation. This orchestration mirrors a well-trained engineering crew where each element handles specific tasks: quantum processors for intractable optimization and neuromorphic circuits for low-power perception.2 True autonomy, in this context, refers to a system’s capacity for metacognition. An autonomous robot must not only follow mission parameters but also possess the intellectual flexibility to rewrite those parameters when environmental shifts render the original plan obsolete. This requires systems to learn how to learn faster and more effectively than their creators originally programmed, maintaining a balance between the exploration of new environmental states and the exploitation of known safe paths.2
+**Body work — capacity week, group's choice.** The group votes on the session and then two people lead it together: one who has been coming for years and one who started this month. Whatever they choose, the safety rules do not move.
 
-### **Remote Operations and Hostile Environments**
+**Breath practice — "Lead Breath."** You lead the group's breath practice out loud, all the way through, with counts. Six rounds of four in and six out, said slowly enough that people can follow. This is the smallest possible public act of leadership and it is the one most people are most nervous about.
 
-The remote pillar of the HARSH framework addresses operations in locations where the communications lag makes human intervention impossible. Whether the environment is the abyssal floor of an ocean or the radioactive surface of a distant moon, the robotic system must assume a state of total self-reliance. This requires the capacity for self-diagnosis and self-repair, as even a simple hardware failure can lead to permanent mission loss if the nearest human technician is months away.2 Simultaneously, the hostile pillar mandates that security and durability be woven into the very fabric of the system. Robots must be designed to withstand corrosive atmospheres, extreme temperature fluctuations, and mechanical stresses that challenge traditional Earth-based materials. Furthermore, the threat model extends to active adversarial interference. Engineers must defend against malevolent actors who may attempt to corrupt navigation signals, poison learning algorithms, or turn the machines against their own operators. Security is no longer an afterthought but a primary constraint in the engineering of circuit pathways and logic gates.2
+**Concept.** You are the credential.
 
-| HARSH Characteristic | Engineering Objective | Primary Technical Barrier |
-| :---- | :---- | :---- |
-| **Heterogeneous** | Unified orchestration of FPGA, GPU, and CPU. | Multi-vendor toolchain silos and message-passing overhead.2 |
-| **Autonomous** | Metacognitive mission parameter adjustment. | Balancing exploration-exploitation in unmapped spaces.2 |
-| **Remote** | Zero-supervision self-repair and maintenance. | Communication latency and physics-based sensing limits.2 |
-| **Swarming** | Redundant peer-to-peer student-teacher logic. | Coordination complexity and collision avoidance in clutter.2 |
-| **Hostile** | Hardened logic and physical stress resistance. | Material degradation and active adversarial jamming.2 |
+**Verse.** Acts 1:8 — *"But you will receive power when the Holy Spirit comes on you; and you will be my witnesses."*
 
-## **Extending ROS2 for Deterministic Performance**
+**Teaching.** A witness is not an expert and does not need a case to make; a witness reports what they saw. That is why the qualification for this work is not training, ordination, or a curriculum, but having been present for something. When people ask what this group is, the best answer in the room is not the flyer and not the doctrine. It is one person saying, in a normal voice, "I come here on Saturdays and it has been good for me."
 
-The Robot Operating System 2 serves as the nervous system for these machines, providing the standard interface between high-level logic and low-level actuators. However, the standard ROS2 implementation often carries legacy baggage that impedes performance in HARSH environments. The professional commitment of this roadmap is to extend ROS2 through specific Robot Engineering Proposals (REPs) that focus on hardware acceleration and deterministic data flow.10
+---
 
-### **Hardware Acceleration Architecture (REP-2008)**
+### Week 52 · Saturday, December 26, 2026
 
-To achieve the 10x to 500x speedups required for edge perception, the roadmap prioritizes the implementation of REP-2008. This standard describes the architectural pillars required to introduce hardware acceleration in a vendor-neutral and scalable manner. Pillar I focuses on extensions to the ament build system and colcon build tools, while Pillar II introduces a firmware layer that simplifies the production of acceleration kernels. By abstracting the silicon-specific details of AMD, NVIDIA, or Microchip architectures, engineers can write a kernel once and compile it for whichever compute substrate is most appropriate for the current mission. This approach transitions the engineering workflow from traditional CPU control-driven development to a mixed control- and data-driven paradigm, further exploiting parallelism in robotic algorithms.5
+**Body work — flow and circle week, no agenda.** An open session: whatever people want to review, a slow flow, a walk, a game, and a shared meal if the group wants one. **No awards. No certificates. No speeches about the year.** Anyone who wants to say thank you may say it to a person directly.
 
-### **Benchmarking and Type Negotiation (REP-2014 and REP-2009)**
+**Breath practice — "Open Table."** Five minutes of silence together, and then, going around the circle, one word of thanks from each person who wants to give one. One word, not a testimony. Then the ordinary prayer, and out.
 
-Deterministic performance is impossible without accurate measurement. REP-2014 provides a standardized approach for performance benchmarking in ROS2, adopting a grey-box method and utilizing the Linux Tracing Toolkit next generation (LTTng) for low-overhead real-time tracing. This allows engineers to identify bottlenecks within the perception computational graph and quantify the performance-per-watt of various accelerators.14 Complementary to this is REP-2009, the Type Negotiation feature, which enables ROS2 nodes to dynamically negotiate message types. In a HARSH environment, this allows the system to adapt its communication behavior to align with available hardware accelerators, ensuring that data is passed in the most efficient format possible without unnecessary serialization or deserialization overhead.15
+**Concept.** Release the outcome.
 
-| ROS2 Enhancement | Component | Functionality in HARSH Scenarios |
-| :---- | :---- | :---- |
-| **REP-2008** | ament/colcon extensions | Hardware-agnostic kernel deployment across diverse silicon.5 |
-| **REP-2014** | LTTng Tracing | Quantifying CPU/FPGA bottlenecks in millisecond intervals.14 |
-| **REP-2009** | Type Negotiation | Dynamic message optimization for hardware-specific IPC.15 |
-| **REP-2007** | Type Adaptation | Seamless conversion between user-defined and ROS types.15 |
-| **RobotPerf** | Benchmarking Suite | Comparative analysis of robotics-specific workloads.15 |
+**Verse.** 1 Corinthians 3:6 — *"I planted the seed, Apollos watered it, but God has been making it grow."*
 
-## **The Science of Causal Inference in Complex Systems**
+**Teaching.** Paul says this to a church that had split into factions over which leader was better, and his answer is that neither of them was doing the important part. That is the sentence to end a year on, because it takes the outcome out of the leader's hands and puts it where it belongs. We do not know what any of this year did in anybody's life, and we are not going to claim that we do. We showed up, we planted and watered, and the growth was never ours to measure.
 
-A professional focus on multidisciplinary engineering demands a transition from observational pattern recognition to the study of cause-and-effect relationships. Most contemporary machine learning models identify correlations that break down under intervention or when facing distributional shifts. Causal inference provides the mathematical tools to predict the outcomes of actions and understand the mechanisms driving outcomes in manufacturing and agriculture.17
+---
 
-### **The Ladder of Causation and Do-Calculus**
+*Week 52 closes the year on December 26. December 31 is a rest day. The next full session is Saturday, January 2, 2027 — Week 1 again, the same thirteen blocks, the same shape, a different room full of people.*
 
-Causal reasoning is structured through a hierarchy known as the Ladder of Causation. The first rung, Association, involves identifying statistical patterns in historical data, such as the correlation between ambient humidity and product defects. However, association alone cannot justify an expensive engineering intervention. The second rung, Intervention, utilizes the "do-operator" to answer questions like "What will happen to the scrap rate if I fix the machine tension at a specific level?" This allows engineers to estimate the effect of a treatment before it is implemented. The third rung, Counterfactuals, involves reasoning about hypothetical scenarios: "Would the microscopic seal tear have occurred if we had utilized Supplier A instead of Supplier B?" This level of reasoning is essential for high-stakes manufacturing where deviations can lead to catastrophic failures and regulatory rejection.17
+---
 
-### **Frameworks for Causal Inference: SCM and Potential Outcomes**
+# Part Three: Tools
 
-The roadmap incorporates two foundational frameworks for causal analysis. The Structural Causal Model (SCM) framework utilizes Directed Acyclic Graphs (DAGs) to represent causal assumptions visually and mathematically. A DAG consists of nodes representing variables and directed edges representing causal influences. The acyclicity ensures that a variable cannot be its own cause, enforcing physical intuition. The second framework, Potential Outcomes, focuses on the difference between observed and hypothetical actions, utilizing concepts like exchangeability and ignorability to identify average treatment effects (ATE). By combining these frameworks, engineers can establish which causal statements are testable from observational data and adjust for external confounders—unmeasured common causes that might otherwise distort the analysis.20
+---
 
-| Causal Framework | Key Mathematical Concept | Engineering Application |
-| :---- | :---- | :---- |
-| **SCM (Pearl)** | do-operator / DAGs | Visualizing process variables and blocking confounder paths.20 |
-| **Potential Outcomes** | Average Treatment Effect (ATE) | Comparing yields in side-by-side agricultural strip trials.21 |
-| **Bayesian Networks** | Conditional Independence | real-time root cause identification of abnormal industrial events.26 |
-| **PCMCI Algorithm** | Time-Series discovery | Identifying lag-based causal links in high-dimensional data.23 |
+## Appendix A — The one-page facilitator card
 
-## **Exhaustive Ishikawa Root Cause Investigation**
+Print this on a single sheet and hand it to anyone who is leading for the first time.
 
-To complement causal inference, the roadmap mandates the use of full Ishikawa (fishbone) investigations for all system failures and process nonconformities. Developed by Kaoru Ishikawa as part of the Seven Basic Tools of Quality, this method prevents the common engineering trap of treating symptoms rather than curing the underlying disease.28
+**What to bring.** The waiver and emergency contact sheet. The injury log. Water. Tape. Whatever passed for mats. This document, open to the week.
 
-### **The 6M Methodology in Production Environments**
+**What to say at the top.** "Welcome. This is free, nobody is in charge, and nobody is keeping score. We move for about forty minutes, we breathe for ten, we read one verse and sit with it, and we pray. If you need to stop, stop. If you need to leave, leave, and come back when you can."
 
-Effective root cause analysis depends on organizational discipline and a structured interrogation of the "Five Whys." The Ishikawa diagram organizes these interrogations into six major categories, ensuring that no facet of the production ecosystem is overlooked.
+**The shape, every week.**
 
-1. **Manpower:** In HARSH robotics, this involves not just operator error, but the cognitive workload and fatigue associated with remote teleoperation. Investigation seeks the system or process that allowed the error to occur rather than assigning blame to individuals.31  
-2. **Machines:** This category covers equipment failures, software bugs, and maintenance neglect. In the context of ROS2, it includes inconsistent machine calibration or bottlenecks within the FPGA communication queue.31  
-3. **Materials:** Root causes here may stem from defects in raw components or poor storage conditions leading to material degradation, such as humidity affecting the sterility of film seals in pharmaceutical packaging.20  
-4. **Methods:** The lack of standardized tasks or reliance on inefficient paper-based SOPs can lead to process instability. Investigation focuses on the flow of information and the clarity of instructions.29  
-5. **Measurement:** Faults may arise from incorrect data capture points or sensors that fail in high-vibration or high-EMI environments. Calibration of vision systems and the reliability of digital twins are evaluated here.31  
-6. **Mother Nature:** Environment and externalities are critical in HARSH robotics. High ambient humidity, wind patterns, or terrain variability act as sources of variation that must be accounted for in the system architecture.28
+1. Door and names — 5 minutes
+2. Circle, safety sentence, prayer — 5 minutes
+3. Joints and movement preparation — 12 minutes
+4. Main body work — 23 minutes
+5. Conditioning — 7 minutes
+6. **Breath practice, taught as its own segment** — 10 minutes
+7. Verse read twice, one question, silence, one sentence each — 10 minutes
+8. Prayer requests, prayer out — 3 minutes
 
-### **Integrating Ishikawa with HACCP and FMEA**
+**The three sentences to say before any partner work.** "We are going to work at half speed. If anything feels wrong, say reset and we stop, and nobody has to explain why. I will show you what I am going to do before I do it."
 
-The roadmap integrates the fishbone diagram with Hazard Analysis and Critical Control Points (HACCP) and Failure Mode and Effects Analysis (FMEA). Simultaneously identifying risks for each operation in a technological flow allows for the calculation of a "risk class," defined as the arithmetic mean of frequency and severity. This systematic approach ensures that food safety, product quality, and robotic integrity are managed through a unified investigative lens. For example, in the spring water bottling process, concurrently using Ishikawa diagrams and HACCP principles provides a new perspective on analyzing risk factors across the product's entire technological lifecycle.38
+**The five refusals.** No money. No ranks. No photographs for promotion. No striking a person. No cutting the prayer for time.
 
-| RCA Tool | Objective | Outcome for Quality Control |
-| :---- | :---- | :---- |
-| **Ishikawa Diagram** | Categorize potential causes of a defect. | Structured visual map of process dependencies.29 |
-| **Five Whys** | Drill down to the fundamental root cause. | Elimination of superficial fixes and recurrence prevention.29 |
-| **FMEA** | Prioritize causes based on potential impact. | Data-driven decision making for preventive maintenance.31 |
-| **Pareto Analysis** | Identify high-impact 20% of defect types. | Focused intervention on the most common failure modes.29 |
+**The one question to ask at the end.** "What did you notice?"
 
-## **Real-World Experiment Design in Agriculture and Production**
+**If you are having a bad day.** Lead the session anyway, at eighty percent, and let it be a smaller session. The group does not need your best session; it needs you to be there next week.
 
-The application of HARSH robotics in agriculture provides a unique testing ground for causal models. The agricultural sector is currently facing labor shortages, rising production costs, and the intensifying impact of climate instability. Meeting the goal of a 70% increase in food production by 2050 requires jumping straight into digital and robotic farming models.46
+---
 
-### **Post-War Reconstruction and High-Tech Integration**
+## Appendix B — Injury log
 
-The reconstruction efforts in Ukraine demonstrate the potential for military drone ecosystems to transition into agricultural powerhouses. Hardened communication systems, originally built to operate under heavy jamming conditions, are now being adapted for commercial logistics. Autonomous mapping platforms and specialized robots for de-mining are essential for restoring agricultural land to safety. This transition creates a new standard for agribusiness—one that is efficient, transparent, and tech-driven, where every hectare is managed as a high-precision system and every farmer operates like a strategic investor.46
+A notebook is fine. Every entry gets five fields, and the entry is written before anyone goes home.
 
-### **Precision Agriculture and Mechanistic Reasoning**
+| Field | What to write |
+|---|---|
+| Date and time | Exact |
+| Who | Name, and age if under eighteen |
+| What happened | One plain sentence, no interpretation |
+| Who was present | Names of witnesses and who was supervising |
+| What was done | First aid given, whether a family member was called, whether they were advised to seek care, and who drove them |
 
-Precision agriculture technologies, such as machine guidance (MG), variable-rate irrigation (VRI), and controlled traffic farming (CTF), allow for significant resource savings. The application of modern ICT over millions of hectares could result in a 20% savings in fertilizer use and a 10-15% increase in fuel efficiency. However, the reliability of these results depends on the ability of farmers and engineers to interpret site-specific data without formal replication. By utilizing simple causal diagrams to structure data collection, farmers can interpret yield maps through mechanistic reasoning—checking the chain of effects from microbe presence to crop nitrogen to final yield—rather than relying on shallow correlations that might lead to misguidance.25
+Two rules. Write it even when the injury is trivial, because the pattern is the thing you want to see before it becomes a serious injury. And never write an opinion about fault, cause, or blame in the log; write what happened and stop.
 
-| Agricultural Technology | Technical Mechanism | Economic/Environmental Impact |
-| :---- | :---- | :---- |
-| **Crop-Protection Drones** | Multispectral monitoring and precision spraying. | 50% reduction in application time; 30% cut in herbicides.50 |
-| **Autonomous UGVs** | Hardened comms and RTK navigation. | 90% of logistics delivery in dangerous zones; labor shortage mitigation.46 |
-| **Variable-Rate Application** | Data-rich ecosystem and optimized intervention. | 20% fertilizer savings without productivity loss.46 |
-| **Nanobubble Technology** | Microscopic bubbles for soil improvement. | Countering salinization and farmland degradation.49 |
+---
 
-## **The Sovereign Individual and the Digital Infrastructure of Estonia**
+## Appendix C — The fifty-two verses, on one page
 
-Multidisciplinary engineering in the 30-year roadmap is supported by the global identity infrastructure provided by Estonia’s e-Residency program. This program enables the "Sovereign Engineer" to run a trusted EU company entirely online, regardless of their physical location. This is critical for engineers working in defense tech and autonomous systems, where IP protection and access to international capital are paramount.56
+1. Mark 1:17 · 2. John 1:39 · 3. Matthew 11:29–30 · 4. Philippians 2:5–8
+5. Matthew 3:17 · 6. Romans 8:15 · 7. 1 Peter 2:9 · 8. Galatians 2:20
+9. Joshua 1:9 · 10. Psalm 46:10 · 11. 2 Timothy 1:7 · 12. Mark 4:39
+13. Psalm 40:2 · 14. Micah 7:8 · 15. Proverbs 24:16 · 16. John 13:14
+17. John 10:28 · 18. Matthew 11:28 · 19. Philippians 3:13 · 20. Hebrews 12:1
+21. Galatians 6:2 · 22. Matthew 23:4 · 23. Isaiah 40:31 · 24. John 15:5
+25. Genesis 2:7 · 26. Psalm 150:6 · 27. Job 33:4 · 28. John 20:22
+29. Proverbs 4:26 · 30. Psalm 119:105 · 31. Matthew 14:29–30 · 32. Hebrews 12:2
+33. Matthew 5:9 · 34. Romans 12:18 · 35. Proverbs 15:1 · 36. 1 Thessalonians 5:15
+37. Luke 7:8 · 38. Matthew 26:52 · 39. John 18:11 · 40. Micah 6:8
+41. Psalm 18:2 · 42. Proverbs 18:10 · 43. Psalm 34:4 · 44. John 8:36
+45. Hebrews 12:1 · 46. Isaiah 30:15 · 47. Mark 6:31 · 48. Psalm 127:2
+49. John 13:34 · 50. Matthew 28:19 · 51. Acts 1:8 · 52. 1 Corinthians 3:6
 
-### **Benefits for Location-Independent Engineers**
+Note that Hebrews 12:1 appears twice, in weeks 20 and 45, and that is not an error. The first time it is about laying down what you carry; the second time it is about endurance. A single verse carrying two different weeks is a feature of a curriculum that expects people to come back next year.
 
-Estonia’s digital nation model offers an unprecedented level of flexibility and trust. E-residents receive a government-issued digital ID that allows them to sign documents with legal validity across the EU, file taxes online, and manage business banking through fintech providers like Wise or Revolut. The program’s most distinctive feature is the 0% corporate tax on retained and reinvested profits, which encourages long-term research and development. For small teams building specialized robotic hardware, this structure rewards reinvestment into tools, components, and talent rather than taxing paper profits annually.57
+---
 
-### **Defense Tech and NATO Alignment**
+## Appendix D — What to say when somebody asks about belts
 
-Estonia has positioned itself as a hub for defense technology and dual-use innovation. Through initiatives like the DIANA Accelerator and the Defence Estonia Cluster, the country provides a NATO-level security environment for startups working with sensitive technologies. This environment is particularly attractive for founders from conflict-affected regions who need to protect their intellectual property within a stable, transparent legal system. By basing operations in Estonia, engineers can access European venture capital networks and integrate with the EEA financial system while maintaining the agility to deploy systems in HARSH environments globally.58
+They will ask, usually in the first month, because every martial arts program they have ever seen has them.
 
-| E-Residency Component | Engineering Benefit | 2026 Regulatory Updates |
-| :---- | :---- | :---- |
-| **Digital ID Card** | Secure authentication and binding digital signatures. | eIDAS 2 compliance and split-key technology support.59 |
-| **OÜ Company Structure** | 0% tax on retained/reinvested profits. | Effectively 22% tax on distributed dividends.62 |
-| **Business Marketplace** | Access to EU banking and legal providers. | Additional 2% personal income tax on board member fees.64 |
-| **NATO DIANA** | Mentorship and funding for dual-use tech. | Access to 182 test centers across 32 NATO countries.58 |
+Say this: *"We don't do belts, and it isn't because we're against them. A belt tells you where you rank against the person next to you, and this group is built so that the person next to you might be here for the first time and still be completely welcome. If we ranked people, the newest person would spend every session being the lowest rank in the room, and most people don't come back from that. So we measure different things: can you stand up off the floor, can you carry something heavy without hurting yourself, can you stay calm when you're out of breath, and can you keep your mouth shut for three minutes while somebody else talks."*
 
-## **Philosophies of Mastery: Material Awareness and Physical Discipline**
+That answer usually satisfies people, and the ones it does not satisfy are usually looking for a different program, which is also fine.
 
-The hands-on engineering focus of this roadmap is grounded in a deep appreciation for the natural world and the physical limits of materials. This awareness is cultivated through the study of Isamu Noguchi’s sculptural philosophy and the rigorous training discipline of Mongolian Bökh wrestling.
+---
 
-### **Isamu Noguchi: The Sculpturing of Space**
+## Appendix E — Handing off the year
 
-Noguchi’s philosophy of "Listening to Stone" serves as a metaphor for the engineer's relationship with hardware. He viewed the artist as a shaman capable of contacting phenomena and taking the essence of nature to distill it into permanent forms. His sensory connection with stone—expressed through the feeling of weight, the integration of base and earth, and the expressive void—provides a blueprint for an engineering practice that respects materiality. For Noguchi, sculpture was not just about the final result but about the creativity of the hand and the process of engagement. This mindset is essential for building robust robotic cores that must interact with the unpredictable physical world.65
+Three things make a group survive its founder, and none of them are spiritual.
 
-### **Mongolian Bökh: The Training of the Sovereign Mind**
+**First, write down what you actually do.** This document is that. If the whole thing lives in one person's head, the group dies with the person's schedule. Keep a copy printed in a folder that at least three people know about.
 
-Mongolian wrestling, or Bökh, translates to "durability" and represents a window into the nomadic roots of Central Asia. The sport’s philosophy emphasizes strength, clear mindfulness, and respect. Training occurs in remote countryside camps away from cities, utilizing the mountains, frigid rivers, and the open steppe to build pain tolerance and mental clarity. Unlike Japanese sumo, where excessive body fat is utilized for pushing weight, Bökh wrestlers maintain a leaner, more athletic physique, relying on intricate throws, trips, and leverage to overcome their rivals. Every move in Bökh has meaning: the grip represents focus, the stance represents balance, and the throw represents wisdom—using force without losing harmony. This "warrior mindset" is the prerequisite for the long-term discipline required to sustain an engineering career in HARSH environments.67
+**Second, train the second leader before you need them.** By week twenty, someone else should have led a warm-up. By week thirty, someone else should have led a whole session with you standing in the back saying nothing. By week fifty, two people should have led together. The role is not "assistant"; it is the same role, rotated.
 
-| Philosophy of Mastery | Core Concept | Impact on Engineering Workflow |
-| :---- | :---- | :---- |
-| **Noguchi "Listening to Stone"** | Sensory connection to materiality and spatial voids. | Respect for physics-based constraints over abstract modeling.65 |
-| **Bökh "Durability"** | Mental focus, leverage, and nomadism. | Resilience in remote deployments and long-term project endurance.68 |
-| **Three Manly Skills** | Horsemanship, Archery, Wrestling. | Multidisciplinary proficiency and tactical intelligence.73 |
-| **Zasuul Mentorship** | Elder-guided on-field motivation. | Structured apprentice-master relationship in technical leadership.72 |
+**Third, keep the boring legal things boring.** One small entity or fiscal sponsor holds the insurance, the waiver file, the safeguarding policy, and the injury log. It receives nothing that buys influence, holds no fundraising, and has no logo. Practically, that means: no agency funds, no church budget line with an expectation attached, no grant that requires an institutional partnership. The group stays free, lay-led, and moneyless at the point of contact, and the entity exists only so that nobody personally owns the risk.
 
-## **Agentic AI and Personal Knowledge Engineering (PKE)**
+And one sentence for whoever inherits this: *the group does not belong to the person who started it, and it will not survive if it does.*
 
-In the 2026–2058 roadmap, artificial intelligence is utilized as a tool for dogfooding workflows, specifically through the transition from Personal Knowledge Management (PKM) to Personal Knowledge Engineering (PKE). This shift involves treating the ingestion and synthesis of knowledge as a formal engineering project with version control, issue tracking, and automated verification.75
+---
 
-### **Agentic RAG and Workflow Orchestration**
+## Appendix F — Where the design comes from
 
-Traditional RAG systems are limited to simple retrieve-and-generate pipelines. Agentic RAG introduces an intelligent orchestration layer capable of planning reasoning steps and adapting retrieval strategies in real time.
+This is a short note on why the shape is what it is, so that a future leader can change it on purpose rather than by accident.
 
-1. **Routing and Planning:** Agents determine which knowledge sources to query and break complex user instructions into step-by-step reasoning operations.  
-2. **Iterative Refinement:** Retrieval agents refine their searches based on evolving context, rewriting queries and performing multi-hop retrieval to locate deep contextual information.  
-3. **Self-Checking Loops:** Agents validate their own outputs, re-querying if the retrieved results fail to meet the intent of the engineering task. This alignment with human reasoning ensures that the system provides trustworthy, interpretable advice rather than hallucinatory patterns.76
+**The weekly, school-year rhythm is the design variable that matters.** The published work on martial arts and adolescent outcomes is genuinely mixed, and the most common explanation in the literature is pedagogy: rule-based, disciplined, non-competitive instruction behaves differently from combat-sport framing. A monthly open mat is real fellowship, but it is not a program. A weekly session that runs all year, with the same shape and no competition, is the version with the best claim to being useful.
 
-### **The PKE System on GitHub**
+**The governance spine comes from Alcoholics Anonymous, not from a church growth book.** Free, non-professional, rotating leadership, no property, no prestige, attraction rather than promotion, and one primary purpose. AA's own evidence base for alcohol use disorder is stronger than almost anything else in this space, and its structural traditions are the reason it has survived nearly a century without a headquarters.
 
-The PKE system is built on a foundation of GitHub projects and issues. Every learning module is tracked as a distinct GitHub Issue with rich metadata, including phase, priority, and technology tags. This modular approach allows for meta-tracking—managing the system before it manages knowledge. Using custom templates for "Topic Exploration," the engineer builds a systematic knowledge ingestion pipeline that guides research, synthesis, and publication. The point of this intense engineering of the self is to attain better awareness of tools and tools like AI assistants, thereby driving improvements in the optimized portfolios of time and resources.75
+**The drop-in, no-equipment, no-fee, outdoor shape comes from parkrun and from men's workout groups like F3.** Both proved that a free, repeating, volunteer-led, early-morning session in a public space can scale without money or staff. Both also demonstrate the failure mode: a group that becomes about the leader, or that starts selling something.
 
-| PKE Tool | Function | Workflow prioritized for Christian Discipleship |
-| :---- | :---- | :---- |
-| **GitHub Issues** | Modular task tracking. | Intentional focus on the "Big Why" and Kingdom goals.1 |
-| **Kanban Boards** | Visualizing knowledge flow. | Daily discovery, gratitude, and prayer re-centering.1 |
-| **Routing Agents** | Source selection. | Discerning the counterfeit from the genuine information.1 |
-| **Self-RAG** | Automated validation. | Disciplined action to make each second count toward eternal ends.1 |
+**The session order — waiver at the door, welcome and prayer, movement preparation, skill, controlled partner work, prayer out — follows the shape that already runs monthly in men's Christian jiu-jitsu ministries.** It is a proven 90-minute skeleton, shortened here to 75 minutes and stripped of the parts that require a mat, a uniform, or a monthly commitment.
 
+**What this design deliberately does not claim.** It is not evidence-based. It does not debrief trauma, and single-session debriefing does not prevent post-traumatic stress, which is settled. It is not proven to de-escalate anything, and it does not reduce anyone's liability. What it does is provide the four things that the literature and the precedents consistently point to: a sustained group, accountability, physical practice, and caring adults who are not family.
 
-#### **Works cited**
+---
 
-1. Caving In The Melons of Personal Demons: Program Yourself, accessed March 23, 2026, [https://meloncave.github.io/](https://meloncave.github.io/)  
-2. HROS dev \- GitHub, accessed March 23, 2026, [https://github.com/HROSdev](https://github.com/HROSdev)  
-3. (PDF) Robotics in Remote and Hostile Environments \- ResearchGate, accessed March 23, 2026, [https://www.researchgate.net/publication/5839808\_Robotics\_in\_Remote\_and\_Hostile\_Environments](https://www.researchgate.net/publication/5839808_Robotics_in_Remote_and_Hostile_Environments)  
-4. ROS 2 Robotic Systems Threat Model, accessed March 23, 2026, [https://design.ros2.org/articles/ros2\_threat\_model.html](https://design.ros2.org/articles/ros2_threat_model.html)  
-5. REP 2008 \-- ROS 2 Hardware Acceleration Architecture and Conventions (ROS.org), accessed March 23, 2026, [https://ros.org/reps/rep-2008.html](https://ros.org/reps/rep-2008.html)  
-6. Simplifying hardware acceleration for robots with ROS 2 \- TechTalks, accessed March 23, 2026, [https://bdtechtalks.com/2022/07/03/simplifying-hardware-acceleration-for-robots-with-ros-2/](https://bdtechtalks.com/2022/07/03/simplifying-hardware-acceleration-for-robots-with-ros-2/)  
-7. \[PDF\] Robotics in Remote and Hostile Environments | Semantic Scholar, accessed March 23, 2026, [https://www.semanticscholar.org/paper/Robotics-in-Remote-and-Hostile-Environments-Bellingham-Rajan/e825ec55b075eb2d704cc3ed45025a602ff80b65](https://www.semanticscholar.org/paper/Robotics-in-Remote-and-Hostile-Environments-Bellingham-Rajan/e825ec55b075eb2d704cc3ed45025a602ff80b65)  
-8. Swarm Robotics | MDPI, accessed March 23, 2026, [https://mdpi-res.com/bookfiles/book/1294/Swarm\_Robotics.pdf?v=1772762529](https://mdpi-res.com/bookfiles/book/1294/Swarm_Robotics.pdf?v=1772762529)  
-9. UNCLASSIFIED Supporting Data FY 2011 Budget Estimate Submitted to OSD – February 2010 DESCRIPTIVE SUMMARIES OF THE RESEARCH, D \- Army Financial Management & Comptroller, accessed March 23, 2026, [https://www.asafm.army.mil/Portals/72/Documents/BudgetMaterial/2011/base%20budget/rdte/vol1.pdf](https://www.asafm.army.mil/Portals/72/Documents/BudgetMaterial/2011/base%20budget/rdte/vol1.pdf)  
-10. What is ROS? Why Do We Use ROS2 in Robotics? | Full Beginner Explanation \- YouTube, accessed March 23, 2026, [https://www.youtube.com/watch?v=MmagLMfMZrQ](https://www.youtube.com/watch?v=MmagLMfMZrQ)  
-11. Robotics and ROS 2 Essentials | Hacker News, accessed March 23, 2026, [https://news.ycombinator.com/item?id=42744106](https://news.ycombinator.com/item?id=42744106)  
-12. Trying to understand why everyone stick to ROS 2 : r/robotics \- Reddit, accessed March 23, 2026, [https://www.reddit.com/r/robotics/comments/1m38m5c/trying\_to\_understand\_why\_everyone\_stick\_to\_ros\_2/](https://www.reddit.com/r/robotics/comments/1m38m5c/trying_to_understand_why_everyone_stick_to_ros_2/)  
-13. REP-2008 RFC \- ROS 2 Hardware Acceleration Architecture and Conventions \- Open Robotics Discourse, accessed March 23, 2026, [https://discourse.openrobotics.org/t/rep-2008-rfc-ros-2-hardware-acceleration-architecture-and-conventions/22026](https://discourse.openrobotics.org/t/rep-2008-rfc-ros-2-hardware-acceleration-architecture-and-conventions/22026)  
-14. An open architecture for Hardware Acceleration in robotics and ROS 2 \- ROSCon 2022, accessed March 23, 2026, [https://news.accelerationrobotics.com/an-open-architecture-for-hardware-acceleration-in-ros-2/](https://news.accelerationrobotics.com/an-open-architecture-for-hardware-acceleration-in-ros-2/)  
-15. ROS 2 Hardware Acceleration Working Group community governance model & list of projects \- GitHub, accessed March 23, 2026, [https://github.com/ros-acceleration/community](https://github.com/ros-acceleration/community)  
-16. ROS 2 Hardware Acceleration Working Group 2023 summary and new directions for 2024, accessed March 23, 2026, [https://discourse.openrobotics.org/t/ros-2-hardware-acceleration-working-group-2023-summary-and-new-directions-for-2024/35454](https://discourse.openrobotics.org/t/ros-2-hardware-acceleration-working-group-2023-summary-and-new-directions-for-2024/35454)  
-17. Causal Inference for Machine Learning Engineers: A Practical Guide, accessed March 23, 2026, [https://www.clcoding.com/2026/01/causal-inference-for-machine-learning.html](https://www.clcoding.com/2026/01/causal-inference-for-machine-learning.html)  
-18. Engineering Causal Inference \- Kun KUANG, accessed March 23, 2026, [https://kunkuang.github.io/papers/Engineering-Causal%20Inference.pdf](https://kunkuang.github.io/papers/Engineering-Causal%20Inference.pdf)  
-19. Machine Learning in Causal Inference: Application in Pharmacovigilance \- PMC, accessed March 23, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC9114053/](https://pmc.ncbi.nlm.nih.gov/articles/PMC9114053/)  
-20. Causal Inference for Manufacturing | by Muralidharan M \- Medium, accessed March 23, 2026, [https://medium.com/@muralim1585/causal-inference-for-manufacturing-3c1103a81365](https://medium.com/@muralim1585/causal-inference-for-manufacturing-3c1103a81365)  
-21. Causal Inference: A Tale of Three Frameworks \- arXiv.org, accessed March 23, 2026, [https://arxiv.org/html/2511.21516v1](https://arxiv.org/html/2511.21516v1)  
-22. Observational process data analytics using causal inference \- OSTI, accessed March 23, 2026, [https://www.osti.gov/servlets/purl/2418510](https://www.osti.gov/servlets/purl/2418510)  
-23. Causality-Driven AI for Manufacturing Systems \- Fraunhofer-Publica, accessed March 23, 2026, [https://publica.fraunhofer.de/bitstreams/d2982f3c-2fac-450f-a725-ec63843f1b98/download](https://publica.fraunhofer.de/bitstreams/d2982f3c-2fac-450f-a725-ec63843f1b98/download)  
-24. Experimental Design for Causal Inference Through an Optimization Lens \- PubsOnLine, accessed March 23, 2026, [https://pubsonline.informs.org/doi/10.1287/educ.2024.0277](https://pubsonline.informs.org/doi/10.1287/educ.2024.0277)  
-25. Strengthening farmer‐led experiments through agronomic and causal inference frameworks, accessed March 23, 2026, [https://www.researchgate.net/publication/398739534\_Strengthening\_farmer-led\_experiments\_through\_agronomic\_and\_causal\_inference\_frameworks](https://www.researchgate.net/publication/398739534_Strengthening_farmer-led_experiments_through_agronomic_and_causal_inference_frameworks)  
-26. Causal Models and a Prototypical Implementation of a Pipeline for Causal Analysis in Manufacturing | Request PDF \- ResearchGate, accessed March 23, 2026, [https://www.researchgate.net/publication/397842108\_Causal\_Models\_and\_a\_Prototypical\_Implementation\_of\_a\_Pipeline\_for\_Causal\_Analysis\_in\_Manufacturing](https://www.researchgate.net/publication/397842108_Causal_Models_and_a_Prototypical_Implementation_of_a_Pipeline_for_Causal_Analysis_in_Manufacturing)  
-27. Causal Discovery in Manufacturing: A Structured Literature Review \- MDPI, accessed March 23, 2026, [https://www.mdpi.com/2504-4494/6/1/10](https://www.mdpi.com/2504-4494/6/1/10)  
-28. What is a Fishbone Diagram? Ishikawa Cause & Effect Diagram | ASQ, accessed March 23, 2026, [https://asq.org/quality-resources/fishbone](https://asq.org/quality-resources/fishbone)  
-29. Understanding the Ishikawa Diagram: A Key Tool for Root Cause Analysis \- Kaizen Institute, accessed March 23, 2026, [https://kaizen.com/insights/ishikawa-diagram-root-cause-analysis/](https://kaizen.com/insights/ishikawa-diagram-root-cause-analysis/)  
-30. How to Use Fishbone Diagrams to Eliminate Maintenance Problems | Learning Center, accessed March 23, 2026, [https://www.getmaintainx.com/learning-center/how-to-use-fishbone-diagrams-to-eliminate-maintenance-problems](https://www.getmaintainx.com/learning-center/how-to-use-fishbone-diagrams-to-eliminate-maintenance-problems)  
-31. Ishikawa Fishbone Diagram: A Powerful Root Cause Analysis Tool for Manufacturing, accessed March 23, 2026, [https://scw.ai/blog/ishikawa-fishbone-diagram/](https://scw.ai/blog/ishikawa-fishbone-diagram/)  
-32. Ishikawa Root Cause Analysis Methodology \- OPM, accessed March 23, 2026, [https://www.opm.gov/policy-data-oversight/human-capital-management/closing-skills-gaps/root-cause-analysis.pdf](https://www.opm.gov/policy-data-oversight/human-capital-management/closing-skills-gaps/root-cause-analysis.pdf)  
-33. Ishikawa (fishbone diagram) Japan | Root Cause Analysis Guide \- Performance Storyboard, accessed March 23, 2026, [https://performance-storyboard.com/ishikawa-fishbone-diagram-japan-how-japanese-manufacturing-perfected-root-cause-analysis/](https://performance-storyboard.com/ishikawa-fishbone-diagram-japan-how-japanese-manufacturing-perfected-root-cause-analysis/)  
-34. \[2205.03929\] RobotCore: An Open Architecture for Hardware Acceleration in ROS 2 \- arXiv, accessed March 23, 2026, [https://arxiv.org/abs/2205.03929](https://arxiv.org/abs/2205.03929)  
-35. Root Cause Analysis: How to Use a Fishbone Diagram \- Ease.io, accessed March 23, 2026, [https://www.ease.io/blog/root-cause-analysis-how-to-use-a-fishbone-diagram/](https://www.ease.io/blog/root-cause-analysis-how-to-use-a-fishbone-diagram/)  
-36. How to Perform Root Cause Analysis in 6 Steps | Evocon, accessed March 23, 2026, [https://evocon.com/articles/perform-root-cause-analysis/](https://evocon.com/articles/perform-root-cause-analysis/)  
-37. Causal AI for Manufacturing | causaLens, accessed March 23, 2026, [https://causalai.causalens.com/industry/manufacturing/](https://causalai.causalens.com/industry/manufacturing/)  
-38. Integrated Risk Framework (IRF)—Interconnection of the Ishikawa Diagram with the Enhanced HACCP System in Risk Assessment for the Sustainable Food Industry \- MDPI, accessed March 23, 2026, [https://www.mdpi.com/2071-1050/17/2/536](https://www.mdpi.com/2071-1050/17/2/536)  
-39. Ishikawa Diagram: A Guide on How to Use It | SafetyCulture, accessed March 23, 2026, [https://safetyculture.com/topics/ishikawa-diagram](https://safetyculture.com/topics/ishikawa-diagram)  
-40. Ishikawa diagram \- Wikipedia, accessed March 23, 2026, [https://en.wikipedia.org/wiki/Ishikawa\_diagram](https://en.wikipedia.org/wiki/Ishikawa_diagram)  
-41. What is Root Cause Analysis (RCA)? \- ASQ, accessed March 23, 2026, [https://asq.org/quality-resources/root-cause-analysis](https://asq.org/quality-resources/root-cause-analysis)  
-42. Fishbone Diagram: Finding the Root Cause of a Problem \- GoLeanSixSigma.com (GLSS), accessed March 23, 2026, [https://goleansixsigma.com/fishbone-diagram/](https://goleansixsigma.com/fishbone-diagram/)  
-43. Supplementing Hazard Analysis and Critical Control Point with Root Cause Analysis \- International Association for Food Protection, accessed March 23, 2026, [https://www.foodprotection.org/members/fpt-archive-articles/2024-11-supplementing-hazard-analysis-and-critical-control-point-with-root-cause-analysis/](https://www.foodprotection.org/members/fpt-archive-articles/2024-11-supplementing-hazard-analysis-and-critical-control-point-with-root-cause-analysis/)  
-44. Cause-and-Effect (Fishbone) Diagram: A Tool for Generating and Organizing Quality Improvement Ideas \- PMC, accessed March 23, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11077513/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11077513/)  
-45. ROOT CAUSE ANALYSIS \- ASQ, accessed March 23, 2026, [https://asq.org/-/media/public/wqm/ASQ-WQM25\_RCA.pdf](https://asq.org/-/media/public/wqm/ASQ-WQM25_RCA.pdf)  
-46. Digital Agriculture in Ukraine 2025, accessed March 23, 2026, [https://itukraine.org.ua/en/digital-agriculture-in-ukraine-2025/](https://itukraine.org.ua/en/digital-agriculture-in-ukraine-2025/)  
-47. The Innovation Lifecycle of AI-Driven Agriculture: Causal Dynamics in University-Industry-Research Collaboration \- Preprints.org, accessed March 23, 2026, [https://www.preprints.org/manuscript/202509.2261](https://www.preprints.org/manuscript/202509.2261)  
-48. As Peace Talks Advance, Ukraine Prepares for a High Tech Future \- DRONELIFE, accessed March 23, 2026, [https://dronelife.com/2025/11/25/as-peace-talks-advance-ukraine-prepares-for-a-high-tech-future/](https://dronelife.com/2025/11/25/as-peace-talks-advance-ukraine-prepares-for-a-high-tech-future/)  
-49. Japanese technology contributing to Ukraine's reconstruction four years into invasion \- JICA, accessed March 23, 2026, [https://www.jica.go.jp/english/information/topics/2025/p20260209\_01.html](https://www.jica.go.jp/english/information/topics/2025/p20260209_01.html)  
-50. Agricultural Drones in Ukraine: A New Stage of Development After Post-War Recovery, accessed March 23, 2026, [https://agronews.ua/en/news/agricultural-drones-in-ukraine-a-new-stage-of-development-after-post-war-recovery/](https://agronews.ua/en/news/agricultural-drones-in-ukraine-a-new-stage-of-development-after-post-war-recovery/)  
-51. Prerequisites of post-war rebuilding of Ukraine's agricultural sector \- UkraineInvest, accessed March 23, 2026, [https://ukraineinvest.gov.ua/en/news/18-10-22-2/](https://ukraineinvest.gov.ua/en/news/18-10-22-2/)  
-52. (PDF) Using causal diagrams to interpret unreplicated on-farm experiments \- ResearchGate, accessed March 23, 2026, [https://www.researchgate.net/publication/394562295\_Using\_causal\_diagrams\_to\_interpret\_unreplicated\_on-farm\_experiments](https://www.researchgate.net/publication/394562295_Using_causal_diagrams_to_interpret_unreplicated_on-farm_experiments)  
-53. Post-war use of crop-protection drones will boost Ukraine's agricultural output, accessed March 23, 2026, [https://ukragroconsult.com/en/news/post-war-use-of-crop-protection-drones-will-boost-ukraines-agricultural-output/](https://ukragroconsult.com/en/news/post-war-use-of-crop-protection-drones-will-boost-ukraines-agricultural-output/)  
-54. Ukraine's robot army will be crucial in 2026 but drones can't replace infantry, accessed March 23, 2026, [https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-robot-army-will-be-crucial-in-2026-but-drones-cant-replace-infantry/](https://www.atlanticcouncil.org/blogs/ukrainealert/ukraines-robot-army-will-be-crucial-in-2026-but-drones-cant-replace-infantry/)  
-55. Mapping the use of artificial intelligence in priority sectors and the competitiveness of Ukraine \- UNIDO, accessed March 23, 2026, [https://www.unido.org/sites/default/files/unido-publications/2024-08/AI\_Ukraine\_0.pdf](https://www.unido.org/sites/default/files/unido-publications/2024-08/AI_Ukraine_0.pdf)  
-56. Benefits of becoming an e-resident \- Knowledge base, accessed March 23, 2026, [https://learn.e-resident.gov.ee/hc/en-gb/articles/360000625098-Benefits-of-becoming-an-e-resident](https://learn.e-resident.gov.ee/hc/en-gb/articles/360000625098-Benefits-of-becoming-an-e-resident)  
-57. Is Estonian e-Residency Still Worth It in 2026? An Honest Assessment, accessed March 23, 2026, [https://remoteworkeurope.eu/insights/estonian-e-residency-worth-it-2026/](https://remoteworkeurope.eu/insights/estonian-e-residency-worth-it-2026/)  
-58. defence tech in focus: estonia hosts its first defence week in 2025 \- e-Residency, accessed March 23, 2026, [https://www.e-resident.gov.ee/de/blog/posts/defence-tech-estonia/](https://www.e-resident.gov.ee/de/blog/posts/defence-tech-estonia/)  
-59. e-Residency \- e-Estonia, accessed March 23, 2026, [https://e-estonia.com/solutions/estonian-e-identity/e-residency/](https://e-estonia.com/solutions/estonian-e-identity/e-residency/)  
-60. Estonia vs Portugal for Digital Nomads 2026: Visa, Tax & Cost of Living Compared, accessed March 23, 2026, [https://remoteworkeurope.eu/insights/estonia-vs-portugal-digital-nomads-2026/](https://remoteworkeurope.eu/insights/estonia-vs-portugal-digital-nomads-2026/)  
-61. The Complete Guide to Estonian E-Residency (2026) \- Rozenberg Partners, accessed March 23, 2026, [https://rozenberg.ee/the-complete-guide-to-estonian-e-residency-2026/](https://rozenberg.ee/the-complete-guide-to-estonian-e-residency-2026/)  
-62. Estonia E-Residency in 2026: Is It Still Worth It? \- Enty, accessed March 23, 2026, [https://enty.io/blog/estonia-e-residency-in-2025-is-it-still-worth-it](https://enty.io/blog/estonia-e-residency-in-2025-is-it-still-worth-it)  
-63. Estonia E-Residency \- Complete Guide For Entrepreneurs \- Open a European Company, accessed March 23, 2026, [https://www.openaeuropeancompany.com/blog/estonia-e-residency-complete-guide/](https://www.openaeuropeancompany.com/blog/estonia-e-residency-complete-guide/)  
-64. Estonia Digital Nomad Visa Tax & E-Residency 2026 Updates \- Jobbatical, accessed March 23, 2026, [https://www.jobbatical.com/blog/estonia-digital-nomad-visa-e-residency-tax-income-updates](https://www.jobbatical.com/blog/estonia-digital-nomad-visa-e-residency-tax-income-updates)  
-65. Listening to Stone: The Art and Life of Isamu Noguchi \- Historical Novel Society, accessed March 23, 2026, [https://historicalnovelsociety.org/reviews/listening-to-stone-the-art-and-life-of-isamu-noguchi/](https://historicalnovelsociety.org/reviews/listening-to-stone-the-art-and-life-of-isamu-noguchi/)  
-66. Ramachandran | The Matter of Sculpture: Isamu Noguchi and Early India | Ars Orientalis, accessed March 23, 2026, [https://journals.publishing.umich.edu/ars/article/id/9311/](https://journals.publishing.umich.edu/ars/article/id/9311/)  
-67. Bökh: The Tradition and History of Mongolian Wrestling \- Apex MMA, accessed March 23, 2026, [https://www.apexmma.com.au/bokh-the-tradition-and-history-of-mongolian-wrestling/](https://www.apexmma.com.au/bokh-the-tradition-and-history-of-mongolian-wrestling/)  
-68. Team Mongolia Physical: Asia – Experience Bökh & Mongolian Wrestling on The Mongolia Tour \- Liqui Moly Extreme, accessed March 23, 2026, [https://themongoliatour.com/team-mongolia-physical-asia-wrestling-bokh/](https://themongoliatour.com/team-mongolia-physical-asia-wrestling-bokh/)  
-69. Japanese Sumo vs. Mongolian wrestling \- which is stronger? \- MMA Underground, accessed March 23, 2026, [https://mixedmartialarts.com/wrestling/japanese-sumo-vs-mongolian-wrestling-which-is-stronger/](https://mixedmartialarts.com/wrestling/japanese-sumo-vs-mongolian-wrestling-which-is-stronger/)  
-70. Bokh \- Traditional Mongolian Wrestling \- Grapplezilla, accessed March 23, 2026, [https://grapplezilla.com/bokh-mongolian-wrestling/](https://grapplezilla.com/bokh-mongolian-wrestling/)  
-71. EXHIBITION｜Tokyo Biennale 2025 — Wander for Wonder, accessed March 23, 2026, [https://tokyobiennale.jp/tb2025/exhibition/](https://tokyobiennale.jp/tb2025/exhibition/)  
-72. Mongolian Traditional Wrestling | Mongulai, accessed March 23, 2026, [https://mongolianstore.com/mongolian-traditional-wrestling/](https://mongolianstore.com/mongolian-traditional-wrestling/)  
-73. Mongolian wrestling \- Wikipedia, accessed March 23, 2026, [https://en.wikipedia.org/wiki/Mongolian\_wrestling](https://en.wikipedia.org/wiki/Mongolian_wrestling)  
-74. Understanding The History And Origin Of Bokh Wrestling \- Evolve MMA, accessed March 23, 2026, [https://evolve-mma.com/blog/understanding-the-history-and-origin-of-bokh-wrestling/](https://evolve-mma.com/blog/understanding-the-history-and-origin-of-bokh-wrestling/)  
-75. Program Yourself \-- PERSONAL Knowledge Management (PKM) \- Develop Your Life, accessed March 23, 2026, [https://ancientguy.github.io/PKM/Journal.html](https://ancientguy.github.io/PKM/Journal.html)  
-76. What is Agentic RAG? | IBM, accessed March 23, 2026, [https://www.ibm.com/think/topics/agentic-rag](https://www.ibm.com/think/topics/agentic-rag)  
-77. Agentic RAG: a comprehensive guide to intelligent retrieval and reasoning \- Kore.ai, accessed March 23, 2026, [https://www.kore.ai/blog/what-is-agentic-rag](https://www.kore.ai/blog/what-is-agentic-rag)  
-78. Agentic RAG: Architecture, Use Cases, and Limitations \- Vellum AI, accessed March 23, 2026, [https://www.vellum.ai/blog/agentic-rag](https://www.vellum.ai/blog/agentic-rag)  
-79. Pipeline RAG vs Agentic RAG vs Knowledge Graph RAG: What Actually Works (and When), accessed March 23, 2026, [https://medium.com/@Micheal-Lanham/pipeline-rag-vs-agentic-rag-vs-knowledge-graph-rag-what-actually-works-and-when-47a26649a457](https://medium.com/@Micheal-Lanham/pipeline-rag-vs-agentic-rag-vs-knowledge-graph-rag-what-actually-works-and-when-47a26649a457)  
-80. Self RAG vs Corrective RAG vs Agentic RAG: 3 Advanced RAG for AI Engineer Interview Preparation, accessed March 23, 2026, [https://www.youtube.com/watch?v=-1zMU1a625E](https://www.youtube.com/watch?v=-1zMU1a625E)  
-81. FarmBot Bridges Worlds of AI, Agriculture \- Georgia Tech, accessed March 23, 2026, [https://www.gatech.edu/news/2025/10/29/farmbot-bridges-worlds-ai-agriculture](https://www.gatech.edu/news/2025/10/29/farmbot-bridges-worlds-ai-agriculture)  
-82. Can a robot bridge the gap between agriculture of Gen X and Gen Alpha in rural Georgia?, accessed March 23, 2026, [https://www.gpb.org/news/2025/11/19/can-robot-bridge-the-gap-between-agriculture-of-gen-x-and-gen-alpha-in-rural](https://www.gpb.org/news/2025/11/19/can-robot-bridge-the-gap-between-agriculture-of-gen-x-and-gen-alpha-in-rural)  
-83. NASA Technology Roadmaps \- TA 4: Robotics and Autonomous Systems July 2015, accessed March 23, 2026, [https://www.nasa.gov/wp-content/uploads/2016/08/2015\_nasa\_technology\_roadmaps\_ta\_4\_robotics\_and\_autonomous\_systems\_final.pdf](https://www.nasa.gov/wp-content/uploads/2016/08/2015_nasa_technology_roadmaps_ta_4_robotics_and_autonomous_systems_final.pdf)  
-84. Central Asian Innovation Hubs expands regional alliance as Tajikistan joins the platform, accessed March 23, 2026, [https://itpark-uzb.de/en/posts/central-asian-innovation-hubs-expands-regional-alliance-as-t](https://itpark-uzb.de/en/posts/central-asian-innovation-hubs-expands-regional-alliance-as-t)  
-85. Charting Central Asia's Technological Renaissance and Future Potential \- Stimson Center, accessed March 23, 2026, [https://www.stimson.org/2026/charting-central-asias-technological-renaissance-and-future-potential/](https://www.stimson.org/2026/charting-central-asias-technological-renaissance-and-future-potential/)  
-86. Overview of Multi-Robot Collaborative SLAM from the Perspective of Data Fusion \- MDPI, accessed March 23, 2026, [https://www.mdpi.com/2075-1702/11/6/653](https://www.mdpi.com/2075-1702/11/6/653)  
-87. Causal Inference Meets Deep Learning: A Comprehensive Survey \- PMC, accessed March 23, 2026, [https://pmc.ncbi.nlm.nih.gov/articles/PMC11384545/](https://pmc.ncbi.nlm.nih.gov/articles/PMC11384545/)  
-88. 2025 – Lunar Lab @ Georgia Tech, accessed March 23, 2026, [https://sites.gatech.edu/lunarlab/2025/](https://sites.gatech.edu/lunarlab/2025/)  
-89. RDT\&E − Volume I, Budget Activity 1 \- Justification Book, accessed March 23, 2026, [https://www.asafm.army.mil/Portals/72/Documents/BudgetMaterial/2015/base%20budget/rdte/Budget%20Activity%201.pdf](https://www.asafm.army.mil/Portals/72/Documents/BudgetMaterial/2015/base%20budget/rdte/Budget%20Activity%201.pdf)
+*Soli Deo gloria.*
