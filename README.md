@@ -1,10 +1,10 @@
 ***You can [dance to my music](https://suno.com/playlist/38cfaa27-e3ee-42dc-a39a-31cb8bfaaff6) ... my [MZB.me](https://markbruns.github.io/) gratitude mdBook is a disorganized work in PROGRESS, but it is about making real PROGRESS.***
 
-***I need to do a better job of [microblogging on X](https://x.com/MarkBruns) ... OR maintaining my [Gist of Gists](https://gist.github.com/MarkBruns/4b3290aaff421f167b8e47ee59c7b25b), or skills templates for multi-agent harness engineering.***  
+***I need to do a better job of [microblogging on X](https://x.com/MarkBruns) ... OR maintaining my [Gist of Gists](https://gist.github.com/MarkBruns/4b3290aaff421f167b8e47ee59c7b25b) ... I'm kind of drinking from the firehose of things from Omarchy, herdr, pi.dev, openrouter, LangGraph/LangSmith, Cloudflare ... so my agentic skills templates for multi-agent harness engineering are always way behind.***  
 
 ---
 
-*My daily life is roughly defined by my prison/jail ministry and martial arts lifestyle ... I have found that planning and implementing the plan helps keep me healthier. The following gives you an idea of what this means ... my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world ... this plan currently NEEDS refactoring in order to be usable, but this offers a rough idea of kind of I am working on in my PARA system.*
+*My daily life is roughly defined by my **prison/jail ministry and ascetic martial arts lifestyle** ... I have found that planning and implementing the plan helps keep me healthier. The following gives you an idea of what this means ... my plan is to update this schedule on a weekly if not daily basis in 2027, with updates on X and outreach to training partners around the world ... this plan currently NEEDS refactoring in order to be usable, but this offers a rough idea of kind of I am working on in my PARA system.*
 
 --- 
 
