@@ -1,4 +1,4 @@
-***The best way to catch up is my CURRENT thinking ... MIGHT BE captured in my [MZB.me](https://markbruns.github.io/) gratitude book.***
+***You can [dance to my music](https://suno.com/playlist/38cfaa27-e3ee-42dc-a39a-31cb8bfaaff6) ... my [MZB.me](https://markbruns.github.io/) gratitude mdBook is a disorganized work in PROGRESS, but it is about making real PROGRESS.***
 
 ***I need to do a better job of [microblogging on X](https://x.com/MarkBruns) ... OR maintaining my [Gist of Gists](https://gist.github.com/MarkBruns/4b3290aaff421f167b8e47ee59c7b25b), or skills templates for multi-agent harness engineering.***  
 
